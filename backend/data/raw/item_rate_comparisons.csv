@@ -1,0 +1,1956 @@
+id,decision_id,estimate_item_id,offer_rate,base_estimate_rate,recommended_rate,recommended_source,remark
+1,2,8,23307.82,23979.24,23307.82,offer,Offer rate lower; offer rate recommended
+2,2,9,26193.68,26019.35,26019.35,base_estimate,Base estimate rate lower; base estimate rate recommended
+3,2,10,107021.15,106203.38,106203.38,base_estimate,Base estimate rate lower; base estimate rate recommended
+4,2,11,11307.36,11293.81,11293.81,base_estimate,Base estimate rate lower; base estimate rate recommended
+5,2,12,436.14,427.71,427.71,base_estimate,Base estimate rate lower; base estimate rate recommended
+6,2,13,458.12,434.94,434.94,base_estimate,Base estimate rate lower; base estimate rate recommended
+7,2,14,83378.35,80457.73,80457.73,base_estimate,Base estimate rate lower; base estimate rate recommended
+8,5,15,226486.53,254307.80,226486.53,offer,Offer rate lower; offer rate recommended
+9,5,16,345.09,357.49,345.09,offer,Offer rate lower; offer rate recommended
+10,5,17,1862.37,2053.78,1862.37,offer,Offer rate lower; offer rate recommended
+11,5,18,70177.63,78612.78,70177.63,offer,Offer rate lower; offer rate recommended
+12,5,19,277224.94,313851.40,277224.94,offer,Offer rate lower; offer rate recommended
+13,5,20,160257.41,181040.91,160257.41,offer,Offer rate lower; offer rate recommended
+14,5,21,15276.48,15904.72,15276.48,offer,Offer rate lower; offer rate recommended
+15,5,22,372.46,387.62,372.46,offer,Offer rate lower; offer rate recommended
+16,5,23,24645.67,26774.22,24645.67,offer,Offer rate lower; offer rate recommended
+17,5,24,6992.88,7459.07,6992.88,offer,Offer rate lower; offer rate recommended
+18,5,25,30130.19,28791.39,30130.19,offer,Credit item: higher of offer and base estimate rate recommended
+19,8,41,12507.57,10841.27,10841.27,base_estimate,Base estimate rate lower; base estimate rate recommended
+20,8,42,347.75,308.40,308.40,base_estimate,Base estimate rate lower; base estimate rate recommended
+21,8,43,7514.55,7081.18,7081.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+22,8,44,988.36,896.88,896.88,base_estimate,Base estimate rate lower; base estimate rate recommended
+23,8,45,328.45,283.51,283.51,base_estimate,Base estimate rate lower; base estimate rate recommended
+24,8,46,2382.37,2166.97,2166.97,base_estimate,Base estimate rate lower; base estimate rate recommended
+25,8,47,335.07,295.24,295.24,base_estimate,Base estimate rate lower; base estimate rate recommended
+26,8,48,836.72,745.41,745.41,base_estimate,Base estimate rate lower; base estimate rate recommended
+27,8,49,932.80,829.01,829.01,base_estimate,Base estimate rate lower; base estimate rate recommended
+28,8,50,967.31,869.10,869.10,base_estimate,Base estimate rate lower; base estimate rate recommended
+29,8,51,358.47,322.02,322.02,base_estimate,Base estimate rate lower; base estimate rate recommended
+30,8,52,1277.56,1101.25,1101.25,base_estimate,Base estimate rate lower; base estimate rate recommended
+31,8,53,2430.06,2197.96,2197.96,base_estimate,Base estimate rate lower; base estimate rate recommended
+32,8,54,12050.40,11149.52,11149.52,base_estimate,Base estimate rate lower; base estimate rate recommended
+33,8,55,2120.49,1916.91,1916.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+34,11,56,368.22,388.70,368.22,offer,Offer rate lower; offer rate recommended
+35,11,57,977.77,1056.36,977.77,offer,Offer rate lower; offer rate recommended
+36,11,58,374.11,390.27,374.11,offer,Offer rate lower; offer rate recommended
+37,11,59,7333.83,8263.47,7333.83,offer,Offer rate lower; offer rate recommended
+38,11,60,1590.64,1697.41,1590.64,offer,Offer rate lower; offer rate recommended
+39,11,61,604.83,661.23,604.83,offer,Offer rate lower; offer rate recommended
+40,11,62,5266.43,5795.56,5266.43,offer,Offer rate lower; offer rate recommended
+41,11,63,793.65,820.14,793.65,offer,Offer rate lower; offer rate recommended
+42,11,64,1736.34,1808.12,1736.34,offer,Offer rate lower; offer rate recommended
+43,11,65,846.32,943.18,846.32,offer,Offer rate lower; offer rate recommended
+44,11,66,325.41,367.45,325.41,offer,Offer rate lower; offer rate recommended
+45,11,67,1826.39,1901.10,1826.39,offer,Offer rate lower; offer rate recommended
+46,11,68,810.38,904.44,810.38,offer,Offer rate lower; offer rate recommended
+47,11,69,846.36,875.88,846.36,offer,Offer rate lower; offer rate recommended
+48,11,70,858.92,948.03,858.92,offer,Offer rate lower; offer rate recommended
+49,15,86,389.13,432.85,389.13,offer,Offer rate lower; offer rate recommended
+50,15,87,1839.85,2036.81,1839.85,offer,Offer rate lower; offer rate recommended
+51,15,88,6070.41,6491.03,6070.41,offer,Offer rate lower; offer rate recommended
+52,15,89,5460.88,6283.37,5460.88,offer,Offer rate lower; offer rate recommended
+53,15,90,1838.39,2025.10,1838.39,offer,Offer rate lower; offer rate recommended
+54,15,91,778.63,904.44,778.63,offer,Offer rate lower; offer rate recommended
+55,15,92,315.93,364.60,315.93,offer,Offer rate lower; offer rate recommended
+56,15,93,7255.33,8263.47,7255.33,offer,Offer rate lower; offer rate recommended
+57,15,94,2131.31,2308.86,2131.31,offer,Offer rate lower; offer rate recommended
+58,15,95,6287.24,7295.47,6287.24,offer,Offer rate lower; offer rate recommended
+59,15,96,90173.87,95583.92,90173.87,offer,Offer rate lower; offer rate recommended
+60,15,97,97737.30,108996.65,97737.30,offer,Offer rate lower; offer rate recommended
+61,15,98,880.74,943.18,880.74,offer,Offer rate lower; offer rate recommended
+62,15,99,927.59,1056.36,927.59,offer,Offer rate lower; offer rate recommended
+63,15,100,347.59,391.17,347.59,offer,Offer rate lower; offer rate recommended
+64,15,101,92075.23,99680.88,92075.23,offer,Offer rate lower; offer rate recommended
+65,15,102,6356.21,7123.40,6356.21,offer,Offer rate lower; offer rate recommended
+66,15,103,955.40,1056.97,955.40,offer,Offer rate lower; offer rate recommended
+67,15,104,7514.52,8069.72,7514.52,offer,Offer rate lower; offer rate recommended
+68,15,105,9534.22,10398.32,9534.22,offer,Offer rate lower; offer rate recommended
+69,15,106,8219.01,8803.57,8219.01,offer,Offer rate lower; offer rate recommended
+70,18,107,1509.78,1542.80,1509.78,offer,Offer rate lower; offer rate recommended
+71,18,108,72174.20,74024.82,72174.20,offer,Offer rate lower; offer rate recommended
+72,18,109,27688.73,27699.81,27688.73,offer,Offer rate lower; offer rate recommended
+73,18,110,289170.00,300000.00,289170.00,offer,Offer rate lower; offer rate recommended
+74,18,111,1835.00,1996.74,1835.00,offer,Offer rate lower; offer rate recommended
+75,18,112,455.88,464.95,455.88,offer,Offer rate lower; offer rate recommended
+76,18,113,91468.94,98618.80,91468.94,offer,Offer rate lower; offer rate recommended
+77,18,114,4515.40,4626.91,4515.40,offer,Offer rate lower; offer rate recommended
+78,18,115,26338.29,27432.86,27432.86,base_estimate,Credit item: higher of offer and base estimate rate recommended
+79,22,128,317.47,372.22,317.47,offer,Offer rate lower; offer rate recommended
+80,22,129,317.80,369.02,317.80,offer,Offer rate lower; offer rate recommended
+81,22,130,2546.21,2743.46,2546.21,offer,Offer rate lower; offer rate recommended
+82,22,131,703.83,815.09,703.83,offer,Offer rate lower; offer rate recommended
+83,22,132,9584.07,11206.82,9584.07,offer,Offer rate lower; offer rate recommended
+84,22,133,9073.74,10481.39,9073.74,offer,Offer rate lower; offer rate recommended
+85,22,134,448.80,506.43,448.80,offer,Offer rate lower; offer rate recommended
+86,22,135,1912.47,2140.42,1912.47,offer,Offer rate lower; offer rate recommended
+87,22,136,6577.22,7558.29,6577.22,offer,Offer rate lower; offer rate recommended
+88,22,137,271.98,295.24,271.98,offer,Offer rate lower; offer rate recommended
+89,22,138,7121.35,7617.23,7121.35,offer,Offer rate lower; offer rate recommended
+90,22,139,5983.30,6837.28,5983.30,offer,Offer rate lower; offer rate recommended
+91,22,140,8203.72,8798.50,8798.50,base_estimate,As recommended by PLTC
+92,22,141,9402.28,10195.49,9402.28,offer,Offer rate lower; offer rate recommended
+93,22,142,380.91,410.33,380.91,offer,Offer rate lower; offer rate recommended
+94,22,143,358.98,420.10,358.98,offer,Offer rate lower; offer rate recommended
+95,22,144,1930.19,2089.63,2089.63,base_estimate,As recommended by PLTC
+96,25,145,1127.21,1197.38,1127.21,offer,Offer rate lower; offer rate recommended
+97,25,146,79009.08,78993.28,78993.28,base_estimate,Base estimate rate lower; base estimate rate recommended
+98,25,147,24512.83,26019.35,24512.83,offer,Offer rate lower; offer rate recommended
+99,25,148,1503.44,1611.92,1503.44,offer,Offer rate lower; offer rate recommended
+100,25,149,344.80,357.49,344.80,offer,Offer rate lower; offer rate recommended
+101,25,150,22741.83,22280.62,22280.62,base_estimate,Base estimate rate lower; base estimate rate recommended
+102,25,151,10802.53,11293.81,10802.53,offer,Offer rate lower; offer rate recommended
+103,25,152,2228.92,2235.40,2228.92,offer,Offer rate lower; offer rate recommended
+104,25,153,525.27,558.50,525.27,offer,Offer rate lower; offer rate recommended
+105,25,154,13205.56,13379.49,13205.56,offer,Offer rate lower; offer rate recommended
+106,25,155,176898.82,179939.80,176898.82,offer,Offer rate lower; offer rate recommended
+107,25,156,5380.88,5303.45,5303.45,base_estimate,Base estimate rate lower; base estimate rate recommended
+108,25,157,32975.58,32224.74,32975.58,offer,Credit item: higher of offer and base estimate rate recommended
+109,28,158,167683.21,166418.43,166418.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+110,28,159,860.92,853.66,853.66,base_estimate,Base estimate rate lower; base estimate rate recommended
+111,28,160,313.16,317.74,313.16,offer,Offer rate lower; offer rate recommended
+112,28,161,7109.57,7616.04,7109.57,offer,Offer rate lower; offer rate recommended
+113,28,162,70048.20,69547.46,69547.46,base_estimate,Base estimate rate lower; base estimate rate recommended
+114,28,163,969.66,960.53,960.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+115,28,164,435.04,461.97,435.04,offer,Offer rate lower; offer rate recommended
+116,28,165,1132.89,1117.91,1117.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+117,28,166,434.31,430.99,430.99,base_estimate,Base estimate rate lower; base estimate rate recommended
+118,28,167,477.11,506.43,477.11,offer,Offer rate lower; offer rate recommended
+119,28,168,861.36,896.88,861.36,offer,Offer rate lower; offer rate recommended
+120,28,169,2069.24,2166.97,2069.24,offer,Offer rate lower; offer rate recommended
+121,28,170,8928.10,9199.48,8928.10,offer,Offer rate lower; offer rate recommended
+122,28,171,7726.13,7661.01,7661.01,base_estimate,Base estimate rate lower; base estimate rate recommended
+123,28,172,84326.99,83732.49,83732.49,base_estimate,Base estimate rate lower; base estimate rate recommended
+124,28,173,6750.75,7187.77,6750.75,offer,Offer rate lower; offer rate recommended
+125,28,174,1226.53,1257.08,1226.53,offer,Offer rate lower; offer rate recommended
+126,28,175,2084.77,2140.42,2084.77,offer,Offer rate lower; offer rate recommended
+127,28,176,325.11,336.59,325.11,offer,Offer rate lower; offer rate recommended
+128,28,177,336.40,339.25,336.40,offer,Offer rate lower; offer rate recommended
+129,28,178,980.34,995.37,980.34,offer,Offer rate lower; offer rate recommended
+130,31,202,451.24,465.34,451.24,offer,Offer rate lower; offer rate recommended
+131,31,203,23217.89,24768.39,23217.89,offer,Offer rate lower; offer rate recommended
+132,31,204,84734.76,84709.35,84709.35,base_estimate,Base estimate rate lower; base estimate rate recommended
+133,31,205,23452.55,25356.85,23452.55,offer,Offer rate lower; offer rate recommended
+134,31,206,16895.53,17634.41,16895.53,offer,Offer rate lower; offer rate recommended
+135,31,207,959.38,1015.00,959.38,offer,Offer rate lower; offer rate recommended
+136,31,208,342.38,336.56,336.56,base_estimate,Base estimate rate lower; base estimate rate recommended
+137,31,209,22993.32,24731.98,22993.32,offer,Offer rate lower; offer rate recommended
+138,31,210,373.93,376.95,373.93,offer,Offer rate lower; offer rate recommended
+139,31,211,22309.79,23035.41,22309.79,offer,Offer rate lower; offer rate recommended
+140,31,212,2358.10,2354.80,2354.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+141,31,213,83628.33,88692.68,83628.33,offer,Offer rate lower; offer rate recommended
+142,31,214,4966.97,4941.77,4941.77,base_estimate,Base estimate rate lower; base estimate rate recommended
+143,31,215,29355.90,27432.86,29355.90,offer,Credit item: higher of offer and base estimate rate recommended
+144,34,216,743.86,875.13,743.86,offer,Offer rate lower; offer rate recommended
+145,34,217,2093.62,2415.90,2093.62,offer,Offer rate lower; offer rate recommended
+146,34,218,2515.20,2743.46,2515.20,offer,Offer rate lower; offer rate recommended
+147,34,219,75063.11,86190.27,75063.11,offer,Offer rate lower; offer rate recommended
+148,34,220,2118.95,2459.61,2118.95,offer,Offer rate lower; offer rate recommended
+149,34,221,386.38,430.99,386.38,offer,Offer rate lower; offer rate recommended
+150,34,222,2247.66,2499.07,2247.66,offer,Offer rate lower; offer rate recommended
+151,34,223,410.58,466.67,410.58,offer,Offer rate lower; offer rate recommended
+152,34,224,6109.64,7081.18,6109.64,offer,Offer rate lower; offer rate recommended
+153,34,225,437.56,506.43,437.56,offer,Offer rate lower; offer rate recommended
+154,34,226,765.67,896.88,765.67,offer,Offer rate lower; offer rate recommended
+155,34,227,7385.72,8496.17,7385.72,offer,Offer rate lower; offer rate recommended
+156,34,228,263.11,308.74,263.11,offer,Offer rate lower; offer rate recommended
+157,34,229,858.71,960.53,858.71,offer,Offer rate lower; offer rate recommended
+158,34,230,341.45,372.68,341.45,offer,Offer rate lower; offer rate recommended
+159,34,231,700.81,815.09,700.81,offer,Offer rate lower; offer rate recommended
+160,34,232,264.82,308.40,264.82,offer,Offer rate lower; offer rate recommended
+161,34,233,6048.81,6599.90,6048.81,offer,Offer rate lower; offer rate recommended
+162,34,234,9894.08,11149.52,9894.08,offer,Offer rate lower; offer rate recommended
+163,37,235,726.52,765.64,726.52,offer,Offer rate lower; offer rate recommended
+164,37,236,2344.49,2412.03,2344.49,offer,Offer rate lower; offer rate recommended
+165,37,237,11690.38,11646.12,11646.12,base_estimate,Base estimate rate lower; base estimate rate recommended
+166,37,238,7889.58,8017.05,7889.58,offer,Offer rate lower; offer rate recommended
+167,37,239,1606.77,1697.41,1606.77,offer,Offer rate lower; offer rate recommended
+168,37,240,413.33,432.85,413.33,offer,Offer rate lower; offer rate recommended
+169,37,241,691.15,691.43,691.15,offer,Offer rate lower; offer rate recommended
+170,37,242,2585.59,2701.48,2585.59,offer,Offer rate lower; offer rate recommended
+171,37,243,465.67,495.82,465.67,offer,Offer rate lower; offer rate recommended
+172,37,244,6455.93,6687.31,6455.93,offer,Offer rate lower; offer rate recommended
+173,37,245,92992.29,99680.88,92992.29,offer,Offer rate lower; offer rate recommended
+174,37,246,2510.93,2585.92,2510.93,offer,Offer rate lower; offer rate recommended
+175,37,247,395.13,391.02,391.02,base_estimate,Base estimate rate lower; base estimate rate recommended
+176,37,248,145549.83,144351.71,144351.71,base_estimate,Base estimate rate lower; base estimate rate recommended
+177,37,249,901.97,925.95,901.97,offer,Offer rate lower; offer rate recommended
+178,37,250,904.71,904.44,904.44,base_estimate,Base estimate rate lower; base estimate rate recommended
+179,37,251,405.30,407.95,405.30,offer,Offer rate lower; offer rate recommended
+180,37,252,6689.85,6646.65,6646.65,base_estimate,Base estimate rate lower; base estimate rate recommended
+181,37,253,82025.95,82099.84,82025.95,offer,Offer rate lower; offer rate recommended
+182,40,254,2822.51,2701.48,2701.48,base_estimate,Base estimate rate lower; base estimate rate recommended
+183,40,255,353.61,347.05,347.05,base_estimate,Base estimate rate lower; base estimate rate recommended
+184,40,256,387.92,364.24,364.24,base_estimate,Base estimate rate lower; base estimate rate recommended
+185,40,257,418.29,412.15,412.15,base_estimate,Base estimate rate lower; base estimate rate recommended
+186,40,258,611.54,623.32,611.54,offer,Offer rate lower; offer rate recommended
+187,40,259,421.13,407.95,407.95,base_estimate,Base estimate rate lower; base estimate rate recommended
+188,40,260,8115.55,8263.47,8115.55,offer,Offer rate lower; offer rate recommended
+189,40,261,1896.01,1826.07,1826.07,base_estimate,Base estimate rate lower; base estimate rate recommended
+190,40,262,1133.79,1056.36,1056.36,base_estimate,Base estimate rate lower; base estimate rate recommended
+191,40,263,11076.63,10647.53,10647.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+192,40,264,2022.14,2036.81,2022.14,offer,Offer rate lower; offer rate recommended
+193,40,265,6358.62,6452.83,6358.62,offer,Offer rate lower; offer rate recommended
+194,40,266,145463.22,144351.71,144351.71,base_estimate,Base estimate rate lower; base estimate rate recommended
+195,40,267,11760.66,11925.23,11760.66,offer,Offer rate lower; offer rate recommended
+196,43,287,5948.86,6452.83,5948.86,offer,Offer rate lower; offer rate recommended
+197,43,288,6961.41,7765.10,6961.41,offer,Offer rate lower; offer rate recommended
+198,43,289,686.16,782.04,686.16,offer,Offer rate lower; offer rate recommended
+199,43,290,1638.16,1808.12,1638.16,offer,Offer rate lower; offer rate recommended
+200,43,291,1799.10,2025.10,1799.10,offer,Offer rate lower; offer rate recommended
+201,43,292,76246.12,82099.84,76246.12,offer,Offer rate lower; offer rate recommended
+202,43,293,2240.44,2585.92,2240.44,offer,Offer rate lower; offer rate recommended
+203,43,294,415.91,442.69,415.91,offer,Offer rate lower; offer rate recommended
+204,43,295,159621.11,176572.02,159621.11,offer,Offer rate lower; offer rate recommended
+205,43,296,242.33,280.61,242.33,offer,Offer rate lower; offer rate recommended
+206,43,297,2108.60,2412.03,2108.60,offer,Offer rate lower; offer rate recommended
+207,43,298,8567.20,9038.08,8567.20,offer,Offer rate lower; offer rate recommended
+208,43,299,272.17,298.82,272.17,offer,Offer rate lower; offer rate recommended
+209,43,300,984.42,1056.36,984.42,offer,Offer rate lower; offer rate recommended
+210,43,301,760.86,807.54,760.86,offer,Offer rate lower; offer rate recommended
+211,43,302,62915.09,70595.93,62915.09,offer,Offer rate lower; offer rate recommended
+212,43,303,10617.77,11646.12,10617.77,offer,Offer rate lower; offer rate recommended
+213,43,304,1681.99,1826.07,1681.99,offer,Offer rate lower; offer rate recommended
+214,43,305,465.33,495.82,465.33,offer,Offer rate lower; offer rate recommended
+215,46,306,647.31,683.61,647.31,offer,Offer rate lower; offer rate recommended
+216,46,307,7443.73,8263.47,7443.73,offer,Offer rate lower; offer rate recommended
+217,46,308,10931.05,11646.12,10931.05,offer,Offer rate lower; offer rate recommended
+218,46,309,1942.09,2001.54,1942.09,offer,Offer rate lower; offer rate recommended
+219,46,310,10377.62,11627.58,10377.62,offer,Offer rate lower; offer rate recommended
+220,46,311,6195.12,6865.16,6195.12,offer,Offer rate lower; offer rate recommended
+221,46,312,10115.20,10683.57,10115.20,offer,Offer rate lower; offer rate recommended
+222,46,313,68470.99,70595.93,68470.99,offer,Offer rate lower; offer rate recommended
+223,46,314,8308.71,9038.08,8308.71,offer,Offer rate lower; offer rate recommended
+224,46,315,8549.93,8794.41,8549.93,offer,Offer rate lower; offer rate recommended
+225,46,316,363.69,394.42,363.69,offer,Offer rate lower; offer rate recommended
+226,46,317,1925.23,2061.05,1925.23,offer,Offer rate lower; offer rate recommended
+227,50,330,68369.31,75429.51,68369.31,offer,Offer rate lower; offer rate recommended
+228,50,331,6785.08,7558.29,6785.08,offer,Offer rate lower; offer rate recommended
+229,50,332,821.72,896.88,821.72,offer,Offer rate lower; offer rate recommended
+230,50,333,438.90,476.86,438.90,offer,Offer rate lower; offer rate recommended
+231,50,334,949.09,995.37,949.09,offer,Offer rate lower; offer rate recommended
+232,50,335,152921.90,166418.43,152921.90,offer,Offer rate lower; offer rate recommended
+233,50,336,2043.66,2197.96,2043.66,offer,Offer rate lower; offer rate recommended
+234,50,337,5754.45,6599.90,5754.45,offer,Offer rate lower; offer rate recommended
+235,50,338,7919.28,8496.17,7919.28,offer,Offer rate lower; offer rate recommended
+236,50,339,5514.74,6064.82,5514.74,offer,Offer rate lower; offer rate recommended
+237,50,340,290.42,308.40,290.42,offer,Offer rate lower; offer rate recommended
+238,50,341,391.38,411.46,391.38,offer,Offer rate lower; offer rate recommended
+239,50,342,754.55,853.66,754.55,offer,Offer rate lower; offer rate recommended
+240,53,343,111420.10,105561.44,105561.44,base_estimate,Base estimate rate lower; base estimate rate recommended
+241,53,344,27157.09,26774.22,26774.22,base_estimate,Base estimate rate lower; base estimate rate recommended
+242,53,345,15209.14,14823.72,14823.72,base_estimate,Base estimate rate lower; base estimate rate recommended
+243,53,346,1688.81,1611.92,1611.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+244,53,347,211407.08,203844.45,203844.45,base_estimate,Base estimate rate lower; base estimate rate recommended
+245,53,348,183484.74,176801.64,176801.64,base_estimate,Base estimate rate lower; base estimate rate recommended
+246,53,349,26918.30,26541.41,26541.41,base_estimate,Base estimate rate lower; base estimate rate recommended
+247,53,350,440.72,434.94,434.94,base_estimate,Base estimate rate lower; base estimate rate recommended
+248,53,351,97433.34,95010.57,95010.57,base_estimate,Base estimate rate lower; base estimate rate recommended
+249,53,352,12785.82,12404.99,12404.99,base_estimate,Base estimate rate lower; base estimate rate recommended
+250,53,353,566.93,558.50,558.50,base_estimate,Base estimate rate lower; base estimate rate recommended
+251,53,354,6177.85,6312.30,6177.85,offer,Offer rate lower; offer rate recommended
+252,53,355,27050.59,29096.04,29096.04,base_estimate,Credit item: higher of offer and base estimate rate recommended
+253,56,356,26956.72,26626.55,26626.55,base_estimate,Base estimate rate lower; base estimate rate recommended
+254,56,357,548.95,558.50,548.95,offer,Offer rate lower; offer rate recommended
+255,56,358,29361.96,29181.04,29181.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+256,56,359,21905.39,23528.88,21905.39,offer,Offer rate lower; offer rate recommended
+257,56,360,24921.33,26019.35,24921.33,offer,Offer rate lower; offer rate recommended
+258,56,361,2748.16,2949.94,2748.16,offer,Offer rate lower; offer rate recommended
+259,56,362,404.58,434.94,404.58,offer,Offer rate lower; offer rate recommended
+260,56,363,75067.06,80457.73,75067.06,offer,Offer rate lower; offer rate recommended
+261,56,364,4226.36,4308.66,4226.36,offer,Offer rate lower; offer rate recommended
+262,56,365,28944.26,32224.74,32224.74,base_estimate,Credit item: higher of offer and base estimate rate recommended
+263,59,366,66694.55,65303.58,65303.58,base_estimate,Base estimate rate lower; base estimate rate recommended
+264,59,367,8539.50,8496.17,8496.17,base_estimate,Base estimate rate lower; base estimate rate recommended
+265,59,368,1008.22,981.43,981.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+266,59,369,7260.66,6995.53,6995.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+267,59,370,6551.84,6383.94,6383.94,base_estimate,Base estimate rate lower; base estimate rate recommended
+268,59,371,556.08,522.39,522.39,base_estimate,Base estimate rate lower; base estimate rate recommended
+269,59,372,9384.12,9333.72,9333.72,base_estimate,Base estimate rate lower; base estimate rate recommended
+270,59,373,1130.32,1117.91,1117.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+271,59,374,201373.26,190531.99,190531.99,base_estimate,Base estimate rate lower; base estimate rate recommended
+272,59,375,1861.14,1799.42,1799.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+273,59,376,320.23,299.87,299.87,base_estimate,Base estimate rate lower; base estimate rate recommended
+274,59,377,722.63,688.15,688.15,base_estimate,Base estimate rate lower; base estimate rate recommended
+275,59,378,7028.84,6880.23,6880.23,base_estimate,Base estimate rate lower; base estimate rate recommended
+276,59,379,1973.77,1908.68,1908.68,base_estimate,Base estimate rate lower; base estimate rate recommended
+277,59,380,9534.00,9433.07,9433.07,base_estimate,Base estimate rate lower; base estimate rate recommended
+278,59,381,903.40,919.68,903.40,offer,Offer rate lower; offer rate recommended
+279,59,382,8368.14,8278.73,8278.73,base_estimate,Base estimate rate lower; base estimate rate recommended
+280,59,383,6586.70,6599.90,6586.70,offer,Offer rate lower; offer rate recommended
+281,59,384,2849.08,2743.46,2743.46,base_estimate,Base estimate rate lower; base estimate rate recommended
+282,59,385,7347.43,7081.18,7081.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+283,59,386,781.84,734.19,734.19,base_estimate,Base estimate rate lower; base estimate rate recommended
+284,62,387,875.87,1015.85,875.87,offer,Offer rate lower; offer rate recommended
+285,62,388,253167.39,253827.34,253167.39,offer,Offer rate lower; offer rate recommended
+286,62,389,381396.25,436779.95,381396.25,offer,Offer rate lower; offer rate recommended
+287,62,390,390557.00,444724.44,390557.00,offer,Offer rate lower; offer rate recommended
+288,62,391,1861.48,1823.91,1823.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+289,62,392,1250411.62,1399610.05,1250411.62,offer,Offer rate lower; offer rate recommended
+290,62,393,353.30,383.56,353.30,offer,Offer rate lower; offer rate recommended
+291,62,394,920196.34,1054303.78,920196.34,offer,Offer rate lower; offer rate recommended
+292,62,395,556641.91,536160.58,536160.58,base_estimate,Base estimate rate lower; base estimate rate recommended
+293,65,396,94878.62,105561.44,94878.62,offer,Offer rate lower; offer rate recommended
+294,65,397,54833.01,64199.75,54833.01,offer,Offer rate lower; offer rate recommended
+295,65,398,439.30,486.70,439.30,offer,Offer rate lower; offer rate recommended
+296,65,399,18719.76,20559.87,18719.76,offer,Offer rate lower; offer rate recommended
+297,65,400,18223.72,20631.40,18223.72,offer,Offer rate lower; offer rate recommended
+298,65,401,12224.84,13379.49,12224.84,offer,Offer rate lower; offer rate recommended
+299,65,402,16105.85,18804.26,16105.85,offer,Offer rate lower; offer rate recommended
+300,65,403,12944.07,14823.72,12944.07,offer,Offer rate lower; offer rate recommended
+301,65,404,328.28,357.49,328.28,offer,Offer rate lower; offer rate recommended
+302,65,405,4546.29,5322.28,4546.29,offer,Offer rate lower; offer rate recommended
+303,65,406,27262.99,29096.04,29096.04,base_estimate,Credit item: higher of offer and base estimate rate recommended
+304,68,407,7542.44,8017.05,7542.44,offer,Offer rate lower; offer rate recommended
+305,68,408,11500.54,11646.12,11500.54,offer,Offer rate lower; offer rate recommended
+306,68,409,169950.57,176572.02,169950.57,offer,Offer rate lower; offer rate recommended
+307,68,410,619.84,661.23,619.84,offer,Offer rate lower; offer rate recommended
+308,68,411,1890.84,2025.10,1890.84,offer,Offer rate lower; offer rate recommended
+309,68,412,832.70,875.88,832.70,offer,Offer rate lower; offer rate recommended
+310,68,413,324.94,347.05,324.94,offer,Offer rate lower; offer rate recommended
+311,68,414,740.19,807.54,740.19,offer,Offer rate lower; offer rate recommended
+312,68,415,367.24,388.70,367.24,offer,Offer rate lower; offer rate recommended
+313,68,416,415.15,432.85,415.15,offer,Offer rate lower; offer rate recommended
+314,68,417,320.43,344.77,320.43,offer,Offer rate lower; offer rate recommended
+315,68,418,574.95,623.32,574.95,offer,Offer rate lower; offer rate recommended
+316,68,419,6454.68,7045.83,6454.68,offer,Offer rate lower; offer rate recommended
+317,68,420,344.26,370.25,344.26,offer,Offer rate lower; offer rate recommended
+318,68,421,852.25,927.67,852.25,offer,Offer rate lower; offer rate recommended
+319,68,422,1759.66,1818.58,1759.66,offer,Offer rate lower; offer rate recommended
+320,68,423,1728.38,1808.12,1728.38,offer,Offer rate lower; offer rate recommended
+321,68,424,781.03,846.46,781.03,offer,Offer rate lower; offer rate recommended
+322,68,425,6214.88,6283.37,6214.88,offer,Offer rate lower; offer rate recommended
+323,71,426,263.07,270.01,263.07,offer,Offer rate lower; offer rate recommended
+324,71,427,8166.81,9038.08,8166.81,offer,Offer rate lower; offer rate recommended
+325,71,428,302.36,306.47,302.36,offer,Offer rate lower; offer rate recommended
+326,71,429,8987.45,9776.41,8987.45,offer,Offer rate lower; offer rate recommended
+327,71,430,8361.06,8999.10,8361.06,offer,Offer rate lower; offer rate recommended
+328,71,431,904.75,925.95,904.75,offer,Offer rate lower; offer rate recommended
+329,71,432,868.39,927.67,868.39,offer,Offer rate lower; offer rate recommended
+330,71,433,138346.68,144351.71,138346.68,offer,Offer rate lower; offer rate recommended
+331,71,434,5975.74,6290.92,5975.74,offer,Offer rate lower; offer rate recommended
+332,71,435,8826.16,9010.88,8826.16,offer,Offer rate lower; offer rate recommended
+333,71,436,5447.77,5970.81,5447.77,offer,Offer rate lower; offer rate recommended
+334,71,437,7270.66,8017.05,7270.66,offer,Offer rate lower; offer rate recommended
+335,71,438,274.34,286.55,274.34,offer,Offer rate lower; offer rate recommended
+336,71,439,11365.96,11627.58,11365.96,offer,Offer rate lower; offer rate recommended
+337,71,440,1177.81,1195.87,1177.81,offer,Offer rate lower; offer rate recommended
+338,71,441,755.45,807.54,755.45,offer,Offer rate lower; offer rate recommended
+339,71,442,6814.02,7045.83,6814.02,offer,Offer rate lower; offer rate recommended
+340,74,456,23152.43,24593.62,23152.43,offer,Offer rate lower; offer rate recommended
+341,74,457,1558.07,1542.80,1542.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+342,74,458,1136.35,1136.80,1136.35,offer,Offer rate lower; offer rate recommended
+343,74,459,82331.18,83559.50,82331.18,offer,Offer rate lower; offer rate recommended
+344,74,460,22649.30,22019.54,22019.54,base_estimate,Base estimate rate lower; base estimate rate recommended
+345,74,461,27539.40,27223.61,27223.61,base_estimate,Base estimate rate lower; base estimate rate recommended
+346,74,462,404.70,412.20,404.70,offer,Offer rate lower; offer rate recommended
+347,74,463,93184.90,98618.80,93184.90,offer,Offer rate lower; offer rate recommended
+348,74,464,1785.76,1740.00,1740.00,base_estimate,Base estimate rate lower; base estimate rate recommended
+349,74,465,2863.23,2760.80,2760.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+350,74,466,11561.60,11533.92,11533.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+351,74,467,5018.86,4941.77,4941.77,base_estimate,Base estimate rate lower; base estimate rate recommended
+352,74,468,26682.95,27194.20,27194.20,base_estimate,Credit item: higher of offer and base estimate rate recommended
+353,78,566,1011.73,1056.97,1011.73,offer,Offer rate lower; offer rate recommended
+354,78,567,11046.34,11925.23,11046.34,offer,Offer rate lower; offer rate recommended
+355,78,568,7453.18,8034.91,7453.18,offer,Offer rate lower; offer rate recommended
+356,78,569,5811.39,5970.81,5811.39,offer,Offer rate lower; offer rate recommended
+357,78,570,2093.94,2315.02,2093.94,offer,Offer rate lower; offer rate recommended
+358,78,571,1103.31,1183.81,1103.31,offer,Offer rate lower; offer rate recommended
+359,78,572,1828.00,2045.20,1828.00,offer,Offer rate lower; offer rate recommended
+360,78,573,9459.87,10381.77,9459.87,offer,Offer rate lower; offer rate recommended
+361,78,574,333.93,347.05,333.93,offer,Offer rate lower; offer rate recommended
+362,78,575,6164.53,6491.03,6164.53,offer,Offer rate lower; offer rate recommended
+363,78,576,8495.80,9038.08,8495.80,offer,Offer rate lower; offer rate recommended
+364,78,577,386.84,432.85,386.84,offer,Offer rate lower; offer rate recommended
+365,78,578,477.08,495.82,477.08,offer,Offer rate lower; offer rate recommended
+366,78,579,2460.51,2701.48,2460.51,offer,Offer rate lower; offer rate recommended
+367,78,580,6572.35,7045.83,6572.35,offer,Offer rate lower; offer rate recommended
+368,78,581,2089.06,2308.86,2089.06,offer,Offer rate lower; offer rate recommended
+369,78,582,362.07,388.70,362.07,offer,Offer rate lower; offer rate recommended
+370,78,583,365.76,391.02,365.76,offer,Offer rate lower; offer rate recommended
+371,78,584,8232.38,8999.10,8232.38,offer,Offer rate lower; offer rate recommended
+372,78,585,2085.03,2241.73,2085.03,offer,Offer rate lower; offer rate recommended
+373,78,586,8352.15,9070.54,8352.15,offer,Offer rate lower; offer rate recommended
+374,81,587,380.37,412.15,380.37,offer,Offer rate lower; offer rate recommended
+375,81,588,7738.70,7765.10,7738.70,offer,Offer rate lower; offer rate recommended
+376,81,589,70118.50,72049.42,70118.50,offer,Offer rate lower; offer rate recommended
+377,81,590,301.09,314.29,301.09,offer,Offer rate lower; offer rate recommended
+378,81,591,348.10,364.24,348.10,offer,Offer rate lower; offer rate recommended
+379,81,592,862.98,918.55,862.98,offer,Offer rate lower; offer rate recommended
+380,81,593,5256.57,5795.56,5256.57,offer,Offer rate lower; offer rate recommended
+381,81,594,383.09,386.14,383.09,offer,Offer rate lower; offer rate recommended
+382,81,595,8499.69,8666.96,8499.69,offer,Offer rate lower; offer rate recommended
+383,81,596,397.27,432.85,397.27,offer,Offer rate lower; offer rate recommended
+384,81,597,316.02,344.77,316.02,offer,Offer rate lower; offer rate recommended
+385,81,598,1106.03,1183.81,1106.03,offer,Offer rate lower; offer rate recommended
+386,81,599,8868.27,9070.54,8868.27,offer,Offer rate lower; offer rate recommended
+387,81,600,420.94,441.75,420.94,offer,Offer rate lower; offer rate recommended
+388,81,601,7805.84,8069.72,7805.84,offer,Offer rate lower; offer rate recommended
+389,81,602,6019.21,6646.65,6019.21,offer,Offer rate lower; offer rate recommended
+390,81,603,760.28,765.64,760.28,offer,Offer rate lower; offer rate recommended
+391,81,604,8322.26,9038.08,8322.26,offer,Offer rate lower; offer rate recommended
+392,81,605,1118.50,1195.87,1118.50,offer,Offer rate lower; offer rate recommended
+393,85,622,12716.34,12374.80,12374.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+394,85,623,2071.71,2140.42,2071.71,offer,Offer rate lower; offer rate recommended
+395,85,624,6602.54,6599.90,6599.90,base_estimate,Base estimate rate lower; base estimate rate recommended
+396,85,625,323.44,308.74,308.74,base_estimate,Base estimate rate lower; base estimate rate recommended
+397,85,626,831.64,853.66,831.64,offer,Offer rate lower; offer rate recommended
+398,85,627,6805.92,6880.23,6805.92,offer,Offer rate lower; offer rate recommended
+399,85,628,2954.87,2879.15,2879.15,base_estimate,Base estimate rate lower; base estimate rate recommended
+400,85,629,6887.79,6566.68,6566.68,base_estimate,Base estimate rate lower; base estimate rate recommended
+401,85,630,326.33,338.55,326.33,offer,Offer rate lower; offer rate recommended
+402,85,631,332.29,317.74,317.74,base_estimate,Base estimate rate lower; base estimate rate recommended
+403,85,632,7465.24,7616.04,7465.24,offer,Offer rate lower; offer rate recommended
+404,85,633,1025.40,981.43,981.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+405,85,634,1885.07,1799.42,1799.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+406,85,635,9117.01,8798.50,8798.50,base_estimate,Base estimate rate lower; base estimate rate recommended
+407,85,636,1157.52,1101.25,1101.25,base_estimate,Base estimate rate lower; base estimate rate recommended
+408,85,637,393.14,372.68,372.68,base_estimate,Base estimate rate lower; base estimate rate recommended
+409,88,668,6170.88,6880.23,6170.88,offer,Offer rate lower; offer rate recommended
+410,88,669,746.38,815.09,746.38,offer,Offer rate lower; offer rate recommended
+411,88,670,11570.60,12833.41,11570.60,offer,Offer rate lower; offer rate recommended
+412,88,671,459.29,522.39,459.29,offer,Offer rate lower; offer rate recommended
+413,88,672,2003.66,2197.96,2003.66,offer,Offer rate lower; offer rate recommended
+414,88,673,283.59,299.87,283.59,offer,Offer rate lower; offer rate recommended
+415,88,674,324.83,372.68,324.83,offer,Offer rate lower; offer rate recommended
+416,88,675,899.12,995.37,899.12,offer,Offer rate lower; offer rate recommended
+417,88,676,365.03,410.33,365.03,offer,Offer rate lower; offer rate recommended
+418,88,677,166791.70,190531.99,166791.70,offer,Offer rate lower; offer rate recommended
+419,88,678,436.15,466.67,436.15,offer,Offer rate lower; offer rate recommended
+420,88,679,387.60,411.46,387.60,offer,Offer rate lower; offer rate recommended
+421,88,680,858.88,967.97,858.88,offer,Offer rate lower; offer rate recommended
+422,88,681,9940.45,11206.82,9940.45,offer,Offer rate lower; offer rate recommended
+423,88,682,6466.00,7483.80,6466.00,offer,Offer rate lower; offer rate recommended
+424,88,683,8506.75,9333.72,8506.75,offer,Offer rate lower; offer rate recommended
+425,92,697,70440.48,77169.68,70440.48,offer,Offer rate lower; offer rate recommended
+426,92,698,813.64,832.54,813.64,offer,Offer rate lower; offer rate recommended
+427,92,699,352.86,372.22,352.86,offer,Offer rate lower; offer rate recommended
+428,92,700,1148.16,1237.78,1148.16,offer,Offer rate lower; offer rate recommended
+429,92,701,397.11,414.26,397.11,offer,Offer rate lower; offer rate recommended
+430,92,702,1900.52,2089.63,1900.52,offer,Offer rate lower; offer rate recommended
+431,92,703,375.07,417.35,375.07,offer,Offer rate lower; offer rate recommended
+432,92,704,659.52,734.19,659.52,offer,Offer rate lower; offer rate recommended
+433,92,705,2076.41,2197.96,2076.41,offer,Offer rate lower; offer rate recommended
+434,92,706,965.36,991.74,965.36,offer,Offer rate lower; offer rate recommended
+435,92,707,8015.43,8798.50,8015.43,offer,Offer rate lower; offer rate recommended
+436,92,708,7194.18,7483.80,7194.18,offer,Offer rate lower; offer rate recommended
+437,92,709,2572.81,2879.15,2572.81,offer,Offer rate lower; offer rate recommended
+438,92,710,8859.62,9596.64,8859.62,offer,Offer rate lower; offer rate recommended
+439,95,711,105796.28,120675.58,105796.28,offer,Offer rate lower; offer rate recommended
+440,95,712,6254.73,6599.90,6254.73,offer,Offer rate lower; offer rate recommended
+441,95,713,796.04,853.66,796.04,offer,Offer rate lower; offer rate recommended
+442,95,714,862.36,967.97,862.36,offer,Offer rate lower; offer rate recommended
+443,95,715,870.62,960.53,870.62,offer,Offer rate lower; offer rate recommended
+444,95,716,2000.67,2204.35,2000.67,offer,Offer rate lower; offer rate recommended
+445,95,717,605.73,662.51,605.73,offer,Offer rate lower; offer rate recommended
+446,95,718,67037.30,77169.68,67037.30,offer,Offer rate lower; offer rate recommended
+447,95,719,9658.49,10841.27,9658.49,offer,Offer rate lower; offer rate recommended
+448,95,720,1731.45,1996.83,1731.45,offer,Offer rate lower; offer rate recommended
+449,95,721,1053.63,1117.91,1053.63,offer,Offer rate lower; offer rate recommended
+450,95,722,554.34,618.75,554.34,offer,Offer rate lower; offer rate recommended
+451,95,723,636.61,688.15,636.61,offer,Offer rate lower; offer rate recommended
+452,95,724,81251.57,86190.27,81251.57,offer,Offer rate lower; offer rate recommended
+453,95,725,880.07,991.74,880.07,offer,Offer rate lower; offer rate recommended
+454,95,726,852.24,982.64,852.24,offer,Offer rate lower; offer rate recommended
+455,95,727,2561.87,2879.15,2561.87,offer,Offer rate lower; offer rate recommended
+456,98,728,1199.49,1331.73,1199.49,offer,Offer rate lower; offer rate recommended
+457,98,729,1385139.84,1565660.49,1385139.84,offer,Offer rate lower; offer rate recommended
+458,98,730,125510.55,138395.14,125510.55,offer,Offer rate lower; offer rate recommended
+459,98,731,1115.14,1304.56,1115.14,offer,Offer rate lower; offer rate recommended
+460,98,732,204384.49,232837.19,204384.49,offer,Offer rate lower; offer rate recommended
+461,98,733,847.30,981.69,847.30,offer,Offer rate lower; offer rate recommended
+462,98,734,927.35,1084.37,927.35,offer,Offer rate lower; offer rate recommended
+463,98,735,1097.15,1197.76,1097.15,offer,Offer rate lower; offer rate recommended
+464,101,736,6169.79,6122.04,6122.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+465,101,737,9266.60,9710.36,9266.60,offer,Offer rate lower; offer rate recommended
+466,101,738,905.34,967.97,905.34,offer,Offer rate lower; offer rate recommended
+467,101,739,2195.31,2204.35,2195.31,offer,Offer rate lower; offer rate recommended
+468,101,740,10627.72,11149.52,10627.72,offer,Offer rate lower; offer rate recommended
+469,101,741,517.72,506.43,506.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+470,101,742,85716.95,83732.49,83732.49,base_estimate,Base estimate rate lower; base estimate rate recommended
+471,101,743,5715.49,6064.82,5715.49,offer,Offer rate lower; offer rate recommended
+472,101,744,7244.38,7616.04,7244.38,offer,Offer rate lower; offer rate recommended
+473,101,745,889.67,933.74,889.67,offer,Offer rate lower; offer rate recommended
+474,101,746,1141.95,1117.91,1117.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+475,101,747,8771.83,9333.72,8771.83,offer,Offer rate lower; offer rate recommended
+476,101,748,622.34,618.75,618.75,base_estimate,Base estimate rate lower; base estimate rate recommended
+477,101,749,163899.08,170674.87,163899.08,offer,Offer rate lower; offer rate recommended
+478,101,750,388.59,392.79,388.59,offer,Offer rate lower; offer rate recommended
+479,104,789,1336.12,1397.61,1336.12,offer,Offer rate lower; offer rate recommended
+480,104,790,368597.26,361760.00,361760.00,base_estimate,Base estimate rate lower; base estimate rate recommended
+481,104,791,1210.78,1216.62,1210.78,offer,Offer rate lower; offer rate recommended
+482,104,792,324016.65,323499.05,323499.05,base_estimate,Base estimate rate lower; base estimate rate recommended
+483,104,793,461945.79,470940.76,461945.79,offer,Offer rate lower; offer rate recommended
+484,104,794,426033.19,420482.82,420482.82,base_estimate,Base estimate rate lower; base estimate rate recommended
+485,104,795,350567.10,370500.00,350567.10,offer,Offer rate lower; offer rate recommended
+486,107,796,820.21,925.95,820.21,offer,Offer rate lower; offer rate recommended
+487,107,797,1669.63,1840.22,1669.63,offer,Offer rate lower; offer rate recommended
+488,107,798,1712.47,1808.12,1712.47,offer,Offer rate lower; offer rate recommended
+489,107,799,273.55,311.38,311.38,base_estimate,As recommended by PLTC
+490,107,800,376.49,424.40,376.49,offer,Offer rate lower; offer rate recommended
+491,107,801,391.42,421.70,391.42,offer,Offer rate lower; offer rate recommended
+492,107,802,754.45,820.14,754.45,offer,Offer rate lower; offer rate recommended
+493,107,803,743.80,782.04,743.80,offer,Offer rate lower; offer rate recommended
+494,107,804,303.19,348.45,303.19,offer,Offer rate lower; offer rate recommended
+495,107,805,6676.63,7045.83,6676.63,offer,Offer rate lower; offer rate recommended
+496,107,806,324.04,347.05,324.04,offer,Offer rate lower; offer rate recommended
+497,107,807,6054.05,6452.83,6054.05,offer,Offer rate lower; offer rate recommended
+498,107,808,5674.41,6290.92,5674.41,offer,Offer rate lower; offer rate recommended
+499,107,809,685.63,765.64,685.63,offer,Offer rate lower; offer rate recommended
+500,107,810,9280.82,10683.57,9280.82,offer,Offer rate lower; offer rate recommended
+501,107,811,758.52,807.54,758.52,offer,Offer rate lower; offer rate recommended
+502,107,812,832.07,943.18,832.07,offer,Offer rate lower; offer rate recommended
+503,107,813,5580.26,6283.37,6283.37,base_estimate,As recommended by PLTC
+504,107,814,7858.95,8803.57,7858.95,offer,Offer rate lower; offer rate recommended
+505,107,815,369.51,390.27,369.51,offer,Offer rate lower; offer rate recommended
+506,107,816,782.77,875.88,782.77,offer,Offer rate lower; offer rate recommended
+507,110,817,108571.72,106203.38,106203.38,base_estimate,Base estimate rate lower; base estimate rate recommended
+508,110,818,12223.88,12404.99,12223.88,offer,Offer rate lower; offer rate recommended
+509,110,819,91836.33,92651.66,91836.33,offer,Offer rate lower; offer rate recommended
+510,110,820,318057.01,313851.40,313851.40,base_estimate,Base estimate rate lower; base estimate rate recommended
+511,110,821,79949.10,78993.28,78993.28,base_estimate,Base estimate rate lower; base estimate rate recommended
+512,110,822,265802.51,254307.80,254307.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+513,110,823,436.90,434.94,434.94,base_estimate,Base estimate rate lower; base estimate rate recommended
+514,110,824,18433.82,18804.26,18433.82,offer,Offer rate lower; offer rate recommended
+515,110,825,12908.05,13211.92,12908.05,offer,Offer rate lower; offer rate recommended
+516,110,826,428.39,427.71,427.71,base_estimate,Base estimate rate lower; base estimate rate recommended
+517,110,827,12846.99,13379.49,12846.99,offer,Offer rate lower; offer rate recommended
+518,113,828,71688.21,75429.51,71688.21,offer,Offer rate lower; offer rate recommended
+519,113,829,844.81,861.96,844.81,offer,Offer rate lower; offer rate recommended
+520,113,830,159615.14,170674.87,159615.14,offer,Offer rate lower; offer rate recommended
+521,113,831,6776.43,6837.28,6776.43,offer,Offer rate lower; offer rate recommended
+522,113,832,325.51,339.25,325.51,offer,Offer rate lower; offer rate recommended
+523,113,833,7770.65,7616.04,7616.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+524,113,834,5962.32,6064.82,5962.32,offer,Offer rate lower; offer rate recommended
+525,113,835,1267.26,1257.08,1257.08,base_estimate,Base estimate rate lower; base estimate rate recommended
+526,113,836,378.27,372.68,372.68,base_estimate,Base estimate rate lower; base estimate rate recommended
+527,113,837,977.53,960.53,960.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+528,113,838,8947.19,8798.50,8798.50,base_estimate,Base estimate rate lower; base estimate rate recommended
+529,113,839,424.52,445.18,424.52,offer,Offer rate lower; offer rate recommended
+530,113,840,110208.51,114645.28,110208.51,offer,Offer rate lower; offer rate recommended
+531,116,841,7953.15,8803.57,7953.15,offer,Offer rate lower; offer rate recommended
+532,116,842,9186.89,9776.41,9186.89,offer,Offer rate lower; offer rate recommended
+533,116,843,278.17,298.82,278.17,offer,Offer rate lower; offer rate recommended
+534,116,844,371.20,391.02,371.20,offer,Offer rate lower; offer rate recommended
+535,116,845,716.04,782.04,716.04,offer,Offer rate lower; offer rate recommended
+536,116,846,70836.52,79067.44,70836.52,offer,Offer rate lower; offer rate recommended
+537,116,847,2208.45,2412.03,2208.45,offer,Offer rate lower; offer rate recommended
+538,116,848,323.88,364.24,323.88,offer,Offer rate lower; offer rate recommended
+539,116,849,545.41,623.32,545.41,offer,Offer rate lower; offer rate recommended
+540,116,850,9777.60,10683.57,9777.60,offer,Offer rate lower; offer rate recommended
+541,116,851,146686.75,161673.92,146686.75,offer,Offer rate lower; offer rate recommended
+542,116,852,1658.52,1901.10,1658.52,offer,Offer rate lower; offer rate recommended
+543,116,853,5884.53,6290.92,5884.53,offer,Offer rate lower; offer rate recommended
+544,116,854,6621.04,7131.67,6621.04,offer,Offer rate lower; offer rate recommended
+545,116,855,1047.82,1195.87,1047.82,offer,Offer rate lower; offer rate recommended
+546,116,856,10864.81,11627.58,10864.81,offer,Offer rate lower; offer rate recommended
+547,116,857,1038.20,1183.81,1038.20,offer,Offer rate lower; offer rate recommended
+548,116,858,2055.22,2241.73,2055.22,offer,Offer rate lower; offer rate recommended
+549,116,859,784.16,846.46,784.16,offer,Offer rate lower; offer rate recommended
+550,116,860,1871.56,2045.20,1871.56,offer,Offer rate lower; offer rate recommended
+551,116,861,718.02,765.64,718.02,offer,Offer rate lower; offer rate recommended
+552,119,862,86495.33,72049.42,72049.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+553,119,863,458.93,386.14,386.14,base_estimate,Base estimate rate lower; base estimate rate recommended
+554,119,864,754.13,661.23,661.23,base_estimate,Base estimate rate lower; base estimate rate recommended
+555,119,865,109813.97,89432.34,89432.34,base_estimate,Base estimate rate lower; base estimate rate recommended
+556,119,866,1127.21,927.67,927.67,base_estimate,Base estimate rate lower; base estimate rate recommended
+557,119,867,400.81,347.05,347.05,base_estimate,Base estimate rate lower; base estimate rate recommended
+558,119,868,8955.71,8034.91,8034.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+559,119,869,811.05,691.43,691.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+560,119,870,2806.73,2315.02,2315.02,base_estimate,Base estimate rate lower; base estimate rate recommended
+561,119,871,512.38,424.40,424.40,base_estimate,Base estimate rate lower; base estimate rate recommended
+562,119,872,2312.12,1901.10,1901.10,base_estimate,Base estimate rate lower; base estimate rate recommended
+563,119,873,988.91,807.54,807.54,base_estimate,Base estimate rate lower; base estimate rate recommended
+564,119,874,12762.59,10683.57,10683.57,base_estimate,Base estimate rate lower; base estimate rate recommended
+565,119,875,704.48,623.32,623.32,base_estimate,Base estimate rate lower; base estimate rate recommended
+566,119,876,12970.57,11627.58,11627.58,base_estimate,Base estimate rate lower; base estimate rate recommended
+567,119,877,9784.13,8666.96,8666.96,base_estimate,Base estimate rate lower; base estimate rate recommended
+568,122,899,8723.14,9070.54,8723.14,offer,Offer rate lower; offer rate recommended
+569,122,900,6981.78,7037.38,6981.78,offer,Offer rate lower; offer rate recommended
+570,122,901,2200.48,2241.73,2200.48,offer,Offer rate lower; offer rate recommended
+571,122,902,648.75,623.32,623.32,base_estimate,Base estimate rate lower; base estimate rate recommended
+572,122,903,1918.17,2025.10,1918.17,offer,Offer rate lower; offer rate recommended
+573,122,904,366.06,386.14,366.06,offer,Offer rate lower; offer rate recommended
+574,122,905,6437.31,6283.37,6283.37,base_estimate,Base estimate rate lower; base estimate rate recommended
+575,122,906,676.54,698.11,676.54,offer,Offer rate lower; offer rate recommended
+576,122,907,1149.11,1195.87,1149.11,offer,Offer rate lower; offer rate recommended
+577,122,908,844.25,820.14,820.14,base_estimate,Base estimate rate lower; base estimate rate recommended
+578,122,909,388.51,390.27,388.51,offer,Offer rate lower; offer rate recommended
+579,122,910,7158.77,7131.67,7131.67,base_estimate,Base estimate rate lower; base estimate rate recommended
+580,122,911,8526.52,9038.08,8526.52,offer,Offer rate lower; offer rate recommended
+581,122,912,1980.78,2045.20,1980.78,offer,Offer rate lower; offer rate recommended
+582,122,913,571.72,590.38,571.72,offer,Offer rate lower; offer rate recommended
+583,122,914,71880.78,70595.93,70595.93,base_estimate,Base estimate rate lower; base estimate rate recommended
+584,122,915,2264.76,2308.86,2264.76,offer,Offer rate lower; offer rate recommended
+585,122,916,2001.54,2001.54,2001.54,offer,Offer rate lower; offer rate recommended
+586,122,917,6511.73,6290.92,6290.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+587,122,918,1231.64,1183.81,1183.81,base_estimate,Base estimate rate lower; base estimate rate recommended
+588,122,919,7894.09,8263.47,7894.09,offer,Offer rate lower; offer rate recommended
+589,125,920,8288.72,8918.36,8288.72,offer,Offer rate lower; offer rate recommended
+590,125,921,260.04,280.61,260.04,offer,Offer rate lower; offer rate recommended
+591,125,922,5436.81,5795.56,5436.81,offer,Offer rate lower; offer rate recommended
+592,125,923,375.71,390.27,375.71,offer,Offer rate lower; offer rate recommended
+593,125,924,102068.12,113484.68,102068.12,offer,Offer rate lower; offer rate recommended
+594,125,925,2665.30,2738.98,2665.30,offer,Offer rate lower; offer rate recommended
+595,125,926,370.81,386.14,370.81,offer,Offer rate lower; offer rate recommended
+596,125,927,7380.50,8017.05,7380.50,offer,Offer rate lower; offer rate recommended
+597,125,928,1832.07,2061.05,1832.07,offer,Offer rate lower; offer rate recommended
+598,125,929,6749.26,7517.55,6749.26,offer,Offer rate lower; offer rate recommended
+599,125,930,74004.80,82099.84,74004.80,offer,Offer rate lower; offer rate recommended
+600,125,931,2165.04,2412.03,2165.04,offer,Offer rate lower; offer rate recommended
+601,125,932,312.73,348.45,312.73,offer,Offer rate lower; offer rate recommended
+602,125,933,926.89,948.03,926.89,offer,Offer rate lower; offer rate recommended
+603,128,934,343.93,367.45,343.93,offer,Offer rate lower; offer rate recommended
+604,128,935,319.53,344.77,319.53,offer,Offer rate lower; offer rate recommended
+605,128,936,875.65,918.55,875.65,offer,Offer rate lower; offer rate recommended
+606,128,937,366.93,390.27,366.93,offer,Offer rate lower; offer rate recommended
+607,128,938,9176.36,9038.08,9038.08,base_estimate,Base estimate rate lower; base estimate rate recommended
+608,128,939,383.93,394.42,383.93,offer,Offer rate lower; offer rate recommended
+609,128,940,652.23,683.61,652.23,offer,Offer rate lower; offer rate recommended
+610,128,941,80580.99,82099.84,80580.99,offer,Offer rate lower; offer rate recommended
+611,128,942,913.14,948.03,913.14,offer,Offer rate lower; offer rate recommended
+612,128,943,415.91,442.69,415.91,offer,Offer rate lower; offer rate recommended
+613,128,944,406.36,424.40,406.36,offer,Offer rate lower; offer rate recommended
+614,128,945,328.66,347.05,328.66,offer,Offer rate lower; offer rate recommended
+615,128,946,859.24,875.88,859.24,offer,Offer rate lower; offer rate recommended
+616,128,947,6280.85,6290.92,6280.85,offer,Offer rate lower; offer rate recommended
+617,128,948,6279.09,6646.65,6279.09,offer,Offer rate lower; offer rate recommended
+618,128,949,1771.05,1808.12,1771.05,offer,Offer rate lower; offer rate recommended
+619,128,950,98474.74,99680.88,98474.74,offer,Offer rate lower; offer rate recommended
+620,128,951,7394.40,7742.02,7394.40,offer,Offer rate lower; offer rate recommended
+621,131,952,5969.36,6646.65,5969.36,offer,Offer rate lower; offer rate recommended
+622,131,953,398.20,442.69,398.20,offer,Offer rate lower; offer rate recommended
+623,131,954,389.18,432.85,389.18,offer,Offer rate lower; offer rate recommended
+624,131,955,10365.05,11646.12,10365.05,offer,Offer rate lower; offer rate recommended
+625,131,956,5476.87,6290.92,5476.87,offer,Offer rate lower; offer rate recommended
+626,131,957,1462.66,1697.41,1462.66,offer,Offer rate lower; offer rate recommended
+627,131,958,897.91,1056.36,897.91,offer,Offer rate lower; offer rate recommended
+628,131,959,5858.73,6865.16,5858.73,offer,Offer rate lower; offer rate recommended
+629,131,960,345.90,386.14,345.90,offer,Offer rate lower; offer rate recommended
+630,131,961,160362.71,176572.02,160362.71,offer,Offer rate lower; offer rate recommended
+631,131,962,1674.18,1818.58,1674.18,offer,Offer rate lower; offer rate recommended
+632,131,963,7483.03,8803.57,7483.03,offer,Offer rate lower; offer rate recommended
+633,131,964,837.99,918.55,837.99,offer,Offer rate lower; offer rate recommended
+634,131,965,1819.08,2036.81,1819.08,offer,Offer rate lower; offer rate recommended
+635,131,966,248.41,286.55,248.41,offer,Offer rate lower; offer rate recommended
+636,131,967,8842.76,9776.41,8842.76,offer,Offer rate lower; offer rate recommended
+637,131,968,73358.77,79067.44,73358.77,offer,Offer rate lower; offer rate recommended
+638,131,969,62956.78,72049.42,62956.78,offer,Offer rate lower; offer rate recommended
+639,131,970,723.39,807.54,723.39,offer,Offer rate lower; offer rate recommended
+640,131,971,6921.12,8017.05,6921.12,offer,Offer rate lower; offer rate recommended
+641,134,972,610.11,623.32,610.11,offer,Offer rate lower; offer rate recommended
+642,134,973,2509.64,2585.92,2509.64,offer,Offer rate lower; offer rate recommended
+643,134,974,1036.15,1056.97,1036.15,offer,Offer rate lower; offer rate recommended
+644,134,975,711.43,765.64,711.43,offer,Offer rate lower; offer rate recommended
+645,134,976,11685.72,11646.12,11646.12,base_estimate,Base estimate rate lower; base estimate rate recommended
+646,134,977,10893.88,11627.58,10893.88,offer,Offer rate lower; offer rate recommended
+647,134,978,424.80,432.85,424.80,offer,Offer rate lower; offer rate recommended
+648,134,979,7263.56,7742.02,7263.56,offer,Offer rate lower; offer rate recommended
+649,134,980,807.76,820.14,807.76,offer,Offer rate lower; offer rate recommended
+650,134,981,2290.71,2315.02,2290.71,offer,Offer rate lower; offer rate recommended
+651,134,982,60557.26,61274.17,60557.26,offer,Offer rate lower; offer rate recommended
+652,134,983,370.00,386.14,370.00,offer,Offer rate lower; offer rate recommended
+653,137,991,365739.36,361760.00,361760.00,base_estimate,Base estimate rate lower; base estimate rate recommended
+654,137,992,1171.13,1247.87,1171.13,offer,Offer rate lower; offer rate recommended
+655,137,993,413.20,424.40,413.20,offer,Offer rate lower; offer rate recommended
+656,137,994,891.76,952.23,891.76,offer,Offer rate lower; offer rate recommended
+657,137,995,1032.72,1028.61,1028.61,base_estimate,Base estimate rate lower; base estimate rate recommended
+658,137,996,226426.02,237393.60,226426.02,offer,Offer rate lower; offer rate recommended
+659,137,997,284274.79,288838.44,284274.79,offer,Offer rate lower; offer rate recommended
+660,140,998,10596.42,10647.53,10596.42,offer,Offer rate lower; offer rate recommended
+661,140,999,744.59,774.40,744.59,offer,Offer rate lower; offer rate recommended
+662,140,1000,2148.03,2241.73,2148.03,offer,Offer rate lower; offer rate recommended
+663,140,1001,431.40,424.40,424.40,base_estimate,Base estimate rate lower; base estimate rate recommended
+664,140,1002,7101.49,7045.83,7045.83,base_estimate,Base estimate rate lower; base estimate rate recommended
+665,140,1003,273.10,274.03,273.10,offer,Offer rate lower; offer rate recommended
+666,140,1004,6499.94,6452.83,6452.83,base_estimate,Base estimate rate lower; base estimate rate recommended
+667,140,1005,7855.25,8263.47,7855.25,offer,Offer rate lower; offer rate recommended
+668,140,1006,7881.97,7688.98,7688.98,base_estimate,Base estimate rate lower; base estimate rate recommended
+669,140,1007,1785.90,1826.07,1785.90,offer,Offer rate lower; offer rate recommended
+670,140,1008,1729.15,1697.41,1697.41,base_estimate,Base estimate rate lower; base estimate rate recommended
+671,140,1009,687.51,683.61,683.61,base_estimate,Base estimate rate lower; base estimate rate recommended
+672,140,1010,8652.63,8999.10,8652.63,offer,Offer rate lower; offer rate recommended
+673,140,1011,866.51,875.88,866.51,offer,Offer rate lower; offer rate recommended
+674,140,1012,404.91,393.77,393.77,base_estimate,Base estimate rate lower; base estimate rate recommended
+675,140,1013,8248.95,8803.57,8248.95,offer,Offer rate lower; offer rate recommended
+676,140,1014,1854.14,1901.10,1854.14,offer,Offer rate lower; offer rate recommended
+677,140,1015,430.38,432.85,430.38,offer,Offer rate lower; offer rate recommended
+678,140,1016,916.56,948.03,916.56,offer,Offer rate lower; offer rate recommended
+679,140,1017,775.31,803.76,775.31,offer,Offer rate lower; offer rate recommended
+680,143,1018,384.22,390.27,384.22,offer,Offer rate lower; offer rate recommended
+681,143,1019,950.12,948.03,948.03,base_estimate,Base estimate rate lower; base estimate rate recommended
+682,143,1020,787.61,765.64,765.64,base_estimate,Base estimate rate lower; base estimate rate recommended
+683,143,1021,160412.86,161673.92,160412.86,offer,Offer rate lower; offer rate recommended
+684,143,1022,8305.50,8546.51,8305.50,offer,Offer rate lower; offer rate recommended
+685,143,1023,5797.06,5970.81,5797.06,offer,Offer rate lower; offer rate recommended
+686,143,1024,919.28,918.55,918.55,base_estimate,Base estimate rate lower; base estimate rate recommended
+687,143,1025,8570.28,8803.57,8570.28,offer,Offer rate lower; offer rate recommended
+688,143,1026,384.65,393.22,384.65,offer,Offer rate lower; offer rate recommended
+689,143,1027,10064.53,10398.32,10064.53,offer,Offer rate lower; offer rate recommended
+690,143,1028,2418.36,2445.51,2418.36,offer,Offer rate lower; offer rate recommended
+691,143,1029,7619.01,7688.98,7619.01,offer,Offer rate lower; offer rate recommended
+692,143,1030,176006.99,176572.02,176006.99,offer,Offer rate lower; offer rate recommended
+693,143,1031,6710.72,6687.31,6687.31,base_estimate,Base estimate rate lower; base estimate rate recommended
+694,143,1032,2600.60,2592.82,2592.82,base_estimate,Base estimate rate lower; base estimate rate recommended
+695,143,1033,275.28,280.61,275.28,offer,Offer rate lower; offer rate recommended
+696,143,1034,283.66,274.31,274.31,base_estimate,Base estimate rate lower; base estimate rate recommended
+697,146,1035,695.79,691.43,691.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+698,146,1036,151268.61,157653.58,151268.61,offer,Offer rate lower; offer rate recommended
+699,146,1037,617.83,623.32,617.83,offer,Offer rate lower; offer rate recommended
+700,146,1038,180156.43,176572.02,176572.02,base_estimate,Base estimate rate lower; base estimate rate recommended
+701,146,1039,8639.50,9038.08,8639.50,offer,Offer rate lower; offer rate recommended
+702,146,1040,140786.22,144351.71,140786.22,offer,Offer rate lower; offer rate recommended
+703,146,1041,450.81,432.85,432.85,base_estimate,Base estimate rate lower; base estimate rate recommended
+704,146,1042,294.25,298.82,294.25,offer,Offer rate lower; offer rate recommended
+705,146,1043,270.79,280.61,270.79,offer,Offer rate lower; offer rate recommended
+706,146,1044,2214.20,2308.86,2214.20,offer,Offer rate lower; offer rate recommended
+707,146,1045,10495.97,10381.77,10381.77,base_estimate,Base estimate rate lower; base estimate rate recommended
+708,146,1046,6314.16,6283.37,6283.37,base_estimate,Base estimate rate lower; base estimate rate recommended
+709,146,1047,7637.75,7533.04,7533.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+710,146,1048,8213.26,7860.33,7860.33,base_estimate,Base estimate rate lower; base estimate rate recommended
+711,146,1049,405.34,424.40,405.34,offer,Offer rate lower; offer rate recommended
+712,146,1050,918.55,948.03,918.55,offer,Offer rate lower; offer rate recommended
+713,146,1051,805.50,828.28,805.50,offer,Offer rate lower; offer rate recommended
+714,146,1052,1811.10,1826.07,1811.10,offer,Offer rate lower; offer rate recommended
+715,149,1053,10029.46,10104.23,10029.46,offer,Offer rate lower; offer rate recommended
+716,149,1054,316.44,347.05,316.44,offer,Offer rate lower; offer rate recommended
+717,149,1055,7702.24,8803.57,7702.24,offer,Offer rate lower; offer rate recommended
+718,149,1056,8569.19,8637.43,8569.19,offer,Offer rate lower; offer rate recommended
+719,149,1057,1782.19,2061.05,1782.19,offer,Offer rate lower; offer rate recommended
+720,149,1058,143081.42,161673.92,143081.42,offer,Offer rate lower; offer rate recommended
+721,149,1059,6011.22,6687.31,6011.22,offer,Offer rate lower; offer rate recommended
+722,149,1060,1102.59,1195.87,1102.59,offer,Offer rate lower; offer rate recommended
+723,149,1061,75687.84,82099.84,75687.84,offer,Offer rate lower; offer rate recommended
+724,149,1062,68252.42,72049.42,68252.42,offer,Offer rate lower; offer rate recommended
+725,149,1063,280.06,314.29,280.06,offer,Offer rate lower; offer rate recommended
+726,149,1064,597.88,691.43,597.88,offer,Offer rate lower; offer rate recommended
+727,149,1065,9729.79,10381.77,9729.79,offer,Offer rate lower; offer rate recommended
+728,149,1066,9886.58,10683.57,9886.58,offer,Offer rate lower; offer rate recommended
+729,149,1067,795.01,918.55,795.01,offer,Offer rate lower; offer rate recommended
+730,149,1068,540.29,623.32,540.29,offer,Offer rate lower; offer rate recommended
+731,149,1069,245043.79,243316.24,243316.24,base_estimate,Base estimate rate lower; base estimate rate recommended
+732,149,1070,7178.05,7860.33,7178.05,offer,Offer rate lower; offer rate recommended
+733,149,1071,7731.17,8794.41,7731.17,offer,Offer rate lower; offer rate recommended
+734,149,1072,625.59,661.23,625.59,offer,Offer rate lower; offer rate recommended
+735,149,1073,10799.49,11925.23,10799.49,offer,Offer rate lower; offer rate recommended
+736,152,1074,1094.22,1195.87,1094.22,offer,Offer rate lower; offer rate recommended
+737,152,1075,10136.45,11925.23,10136.45,offer,Offer rate lower; offer rate recommended
+738,152,1076,137205.91,157653.58,137205.91,offer,Offer rate lower; offer rate recommended
+739,152,1077,269.22,314.29,269.22,offer,Offer rate lower; offer rate recommended
+740,152,1078,353.94,407.95,353.94,offer,Offer rate lower; offer rate recommended
+741,152,1079,82498.48,95583.92,82498.48,offer,Offer rate lower; offer rate recommended
+742,152,1080,7357.57,8034.91,7357.57,offer,Offer rate lower; offer rate recommended
+743,152,1081,254.01,280.61,254.01,offer,Offer rate lower; offer rate recommended
+744,152,1082,633.00,691.43,633.00,offer,Offer rate lower; offer rate recommended
+745,152,1083,689.77,765.64,689.77,offer,Offer rate lower; offer rate recommended
+746,152,1084,338.21,390.27,338.21,offer,Offer rate lower; offer rate recommended
+747,152,1085,6081.96,7123.40,6081.96,offer,Offer rate lower; offer rate recommended
+748,152,1086,343.69,388.70,343.69,offer,Offer rate lower; offer rate recommended
+749,152,1087,5006.12,5761.45,5006.12,offer,Offer rate lower; offer rate recommended
+750,152,1088,2318.50,2592.82,2318.50,offer,Offer rate lower; offer rate recommended
+751,152,1089,7682.37,9038.08,7682.37,offer,Offer rate lower; offer rate recommended
+752,152,1090,328.25,364.60,328.25,offer,Offer rate lower; offer rate recommended
+753,152,1091,333.59,386.14,333.59,offer,Offer rate lower; offer rate recommended
+754,152,1092,2405.37,2738.98,2405.37,offer,Offer rate lower; offer rate recommended
+755,152,1093,1903.79,2061.05,1903.79,offer,Offer rate lower; offer rate recommended
+756,155,1094,2094.39,2048.90,2048.90,base_estimate,Base estimate rate lower; base estimate rate recommended
+757,155,1095,1653.98,1625.53,1625.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+758,155,1096,81604.21,83559.50,81604.21,offer,Offer rate lower; offer rate recommended
+759,155,1097,407318.98,420914.52,407318.98,offer,Offer rate lower; offer rate recommended
+760,155,1098,960.93,1028.61,960.93,offer,Offer rate lower; offer rate recommended
+761,155,1099,2156.50,2085.19,2085.19,base_estimate,Base estimate rate lower; base estimate rate recommended
+762,155,1100,71071.23,74024.82,71071.23,offer,Offer rate lower; offer rate recommended
+763,155,1101,393950.35,420482.82,393950.35,offer,Offer rate lower; offer rate recommended
+764,158,1102,374.96,424.40,374.96,offer,Offer rate lower; offer rate recommended
+765,158,1103,849.02,917.16,849.02,offer,Offer rate lower; offer rate recommended
+766,158,1104,386339.62,420482.82,386339.62,offer,Offer rate lower; offer rate recommended
+767,158,1105,292078.25,318064.09,292078.25,offer,Offer rate lower; offer rate recommended
+768,158,1106,1524936.00,1680000.00,1524936.00,offer,Offer rate lower; offer rate recommended
+769,158,1107,1894650.00,2125000.00,1894650.00,offer,Offer rate lower; offer rate recommended
+770,158,1108,925.71,1048.72,925.71,offer,Offer rate lower; offer rate recommended
+771,158,1109,886.35,1028.61,886.35,offer,Offer rate lower; offer rate recommended
+772,158,1110,323854.05,370500.00,323854.05,offer,Offer rate lower; offer rate recommended
+773,161,1111,10264.83,11627.58,10264.83,offer,Offer rate lower; offer rate recommended
+774,161,1112,6560.68,7651.83,6560.68,offer,Offer rate lower; offer rate recommended
+775,161,1113,823.55,948.03,823.55,offer,Offer rate lower; offer rate recommended
+776,161,1114,795.00,846.46,795.00,offer,Offer rate lower; offer rate recommended
+777,161,1115,123319.67,144351.71,123319.67,offer,Offer rate lower; offer rate recommended
+778,161,1116,799.05,918.55,799.05,offer,Offer rate lower; offer rate recommended
+779,161,1117,1810.72,2036.81,1810.72,offer,Offer rate lower; offer rate recommended
+780,161,1118,679.15,774.40,679.15,offer,Offer rate lower; offer rate recommended
+781,161,1119,745.12,828.28,745.12,offer,Offer rate lower; offer rate recommended
+782,161,1120,6244.53,6646.65,6244.53,offer,Offer rate lower; offer rate recommended
+783,161,1121,2204.11,2412.03,2204.11,offer,Offer rate lower; offer rate recommended
+784,161,1122,79498.57,89616.24,79498.57,offer,Offer rate lower; offer rate recommended
+785,161,1123,5444.78,5970.81,5444.78,offer,Offer rate lower; offer rate recommended
+786,161,1124,276.19,297.33,276.19,offer,Offer rate lower; offer rate recommended
+787,161,1125,2353.80,2701.48,2353.80,offer,Offer rate lower; offer rate recommended
+788,164,1126,9821.15,10381.77,9821.15,offer,Offer rate lower; offer rate recommended
+789,164,1127,373.57,423.21,373.57,offer,Offer rate lower; offer rate recommended
+790,164,1128,404.58,424.40,404.58,offer,Offer rate lower; offer rate recommended
+791,164,1129,6297.44,6687.31,6297.44,offer,Offer rate lower; offer rate recommended
+792,164,1130,858.06,948.03,858.06,offer,Offer rate lower; offer rate recommended
+793,164,1131,1802.23,2045.20,1802.23,offer,Offer rate lower; offer rate recommended
+794,164,1132,6550.56,7144.25,6550.56,offer,Offer rate lower; offer rate recommended
+795,164,1133,18942.65,19011.09,18942.65,offer,Offer rate lower; offer rate recommended
+796,164,1134,9927.28,10398.32,9927.28,offer,Offer rate lower; offer rate recommended
+797,164,1135,1935.53,2061.05,1935.53,offer,Offer rate lower; offer rate recommended
+798,164,1136,17941.51,17852.25,17852.25,base_estimate,Base estimate rate lower; base estimate rate recommended
+799,164,1137,270.24,297.33,270.24,offer,Offer rate lower; offer rate recommended
+800,164,1138,1804.97,2025.10,1804.97,offer,Offer rate lower; offer rate recommended
+801,164,1139,5152.46,5761.45,5152.46,offer,Offer rate lower; offer rate recommended
+802,164,1140,1114.09,1118.23,1114.09,offer,Offer rate lower; offer rate recommended
+803,164,1141,2549.17,2738.98,2549.17,offer,Offer rate lower; offer rate recommended
+804,164,1142,390.33,441.75,390.33,offer,Offer rate lower; offer rate recommended
+805,164,1143,6051.64,6865.16,6051.64,offer,Offer rate lower; offer rate recommended
+806,167,1144,2319.41,2459.61,2319.41,offer,Offer rate lower; offer rate recommended
+807,167,1145,1185.23,1162.67,1162.67,base_estimate,Base estimate rate lower; base estimate rate recommended
+808,167,1146,777.78,829.01,777.78,offer,Offer rate lower; offer rate recommended
+809,167,1147,6309.50,6599.90,6309.50,offer,Offer rate lower; offer rate recommended
+810,167,1148,832.69,875.13,832.69,offer,Offer rate lower; offer rate recommended
+811,167,1149,378.68,372.68,372.68,base_estimate,Base estimate rate lower; base estimate rate recommended
+812,167,1150,1229.30,1257.08,1229.30,offer,Offer rate lower; offer rate recommended
+813,167,1151,392.15,383.56,383.56,base_estimate,Base estimate rate lower; base estimate rate recommended
+814,167,1152,10947.51,10841.27,10841.27,base_estimate,Base estimate rate lower; base estimate rate recommended
+815,167,1153,340.17,339.25,339.25,base_estimate,Base estimate rate lower; base estimate rate recommended
+816,167,1154,2485.79,2627.41,2485.79,offer,Offer rate lower; offer rate recommended
+817,167,1155,2455.76,2551.44,2455.76,offer,Offer rate lower; offer rate recommended
+818,167,1156,11178.93,11078.12,11078.12,base_estimate,Base estimate rate lower; base estimate rate recommended
+819,167,1157,1844.41,1799.42,1799.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+820,167,1158,9853.10,9710.36,9710.36,base_estimate,Base estimate rate lower; base estimate rate recommended
+821,167,1159,916.25,896.88,896.88,base_estimate,Base estimate rate lower; base estimate rate recommended
+822,167,1160,96359.39,97175.67,96359.39,offer,Offer rate lower; offer rate recommended
+823,170,1161,849.90,853.66,849.90,offer,Offer rate lower; offer rate recommended
+824,170,1162,9865.48,9960.10,9865.48,offer,Offer rate lower; offer rate recommended
+825,170,1163,377.88,383.56,377.88,offer,Offer rate lower; offer rate recommended
+826,170,1164,7021.41,6995.53,6995.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+827,170,1165,6644.47,6837.28,6644.47,offer,Offer rate lower; offer rate recommended
+828,170,1166,839.29,861.96,839.29,offer,Offer rate lower; offer rate recommended
+829,170,1167,879.93,896.88,879.93,offer,Offer rate lower; offer rate recommended
+830,170,1168,1957.77,2089.63,1957.77,offer,Offer rate lower; offer rate recommended
+831,170,1169,12218.88,12374.80,12218.88,offer,Offer rate lower; offer rate recommended
+832,170,1170,446.92,445.18,445.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+833,170,1171,1825.08,1908.68,1825.08,offer,Offer rate lower; offer rate recommended
+834,170,1172,344.03,339.25,339.25,base_estimate,Base estimate rate lower; base estimate rate recommended
+835,170,1173,7983.73,8346.82,7983.73,offer,Offer rate lower; offer rate recommended
+836,170,1174,674.80,688.15,674.80,offer,Offer rate lower; offer rate recommended
+837,170,1175,437.89,430.99,430.99,base_estimate,Base estimate rate lower; base estimate rate recommended
+838,170,1176,970.58,967.97,967.97,base_estimate,Base estimate rate lower; base estimate rate recommended
+839,170,1177,367.31,372.22,367.31,offer,Offer rate lower; offer rate recommended
+840,170,1178,613.43,618.75,613.43,offer,Offer rate lower; offer rate recommended
+841,170,1179,270.59,287.52,270.59,offer,Offer rate lower; offer rate recommended
+842,173,1187,1196.07,1397.61,1196.07,offer,Offer rate lower; offer rate recommended
+843,173,1188,235850.50,255360.00,235850.50,offer,Offer rate lower; offer rate recommended
+844,173,1189,360434.26,414960.00,360434.26,offer,Offer rate lower; offer rate recommended
+845,173,1190,130012.29,148960.00,130012.29,offer,Offer rate lower; offer rate recommended
+846,173,1191,1906125.00,2125000.00,1906125.00,offer,Offer rate lower; offer rate recommended
+847,173,1192,911.97,1048.72,911.97,offer,Offer rate lower; offer rate recommended
+848,173,1193,280532.53,318064.09,280532.53,offer,Offer rate lower; offer rate recommended
+849,177,1208,2208.54,2445.51,2208.54,offer,Offer rate lower; offer rate recommended
+850,177,1209,5683.94,6283.37,5683.94,offer,Offer rate lower; offer rate recommended
+851,177,1210,7023.95,8263.47,7023.95,offer,Offer rate lower; offer rate recommended
+852,177,1211,432.00,484.79,432.00,offer,Offer rate lower; offer rate recommended
+853,177,1212,70449.87,82099.84,70449.87,offer,Offer rate lower; offer rate recommended
+854,177,1213,64304.11,72049.42,64304.11,offer,Offer rate lower; offer rate recommended
+855,177,1214,7237.04,8034.91,7237.04,offer,Offer rate lower; offer rate recommended
+856,177,1215,6910.91,8069.72,6910.91,offer,Offer rate lower; offer rate recommended
+857,177,1216,535.87,623.32,535.87,offer,Offer rate lower; offer rate recommended
+858,177,1217,2056.27,2308.86,2056.27,offer,Offer rate lower; offer rate recommended
+859,177,1218,607.05,683.61,607.05,offer,Offer rate lower; offer rate recommended
+860,177,1219,1670.49,1826.07,1670.49,offer,Offer rate lower; offer rate recommended
+861,177,1220,5109.95,5795.56,5109.95,offer,Offer rate lower; offer rate recommended
+862,177,1221,820.51,904.44,820.51,offer,Offer rate lower; offer rate recommended
+863,177,1222,854.36,948.03,854.36,offer,Offer rate lower; offer rate recommended
+864,177,1223,144762.83,161673.92,144762.83,offer,Offer rate lower; offer rate recommended
+865,177,1224,377.08,441.75,377.08,offer,Offer rate lower; offer rate recommended
+866,177,1225,5417.11,6290.92,5417.11,offer,Offer rate lower; offer rate recommended
+867,180,1226,2246.50,2315.02,2246.50,offer,Offer rate lower; offer rate recommended
+868,180,1227,1867.35,2036.81,1867.35,offer,Offer rate lower; offer rate recommended
+869,180,1228,703.44,782.04,703.44,offer,Offer rate lower; offer rate recommended
+870,180,1229,169597.43,176572.02,169597.43,offer,Offer rate lower; offer rate recommended
+871,180,1230,5564.32,6290.92,5564.32,offer,Offer rate lower; offer rate recommended
+872,180,1231,377.93,394.42,377.93,offer,Offer rate lower; offer rate recommended
+873,180,1232,800.79,904.44,800.79,offer,Offer rate lower; offer rate recommended
+874,180,1233,976.77,1073.61,976.77,offer,Offer rate lower; offer rate recommended
+875,180,1234,626.46,683.61,626.46,offer,Offer rate lower; offer rate recommended
+876,180,1235,2360.94,2585.92,2360.94,offer,Offer rate lower; offer rate recommended
+877,180,1236,5409.55,5970.81,5409.55,offer,Offer rate lower; offer rate recommended
+878,180,1237,442.97,495.82,442.97,offer,Offer rate lower; offer rate recommended
+879,180,1238,837.77,948.03,837.77,offer,Offer rate lower; offer rate recommended
+880,180,1239,422.05,441.75,422.05,offer,Offer rate lower; offer rate recommended
+881,180,1240,1703.86,1840.22,1703.86,offer,Offer rate lower; offer rate recommended
+882,183,1241,10075.67,10683.57,10075.67,offer,Offer rate lower; offer rate recommended
+883,183,1242,481.40,484.79,481.40,offer,Offer rate lower; offer rate recommended
+884,183,1243,2216.97,2308.86,2216.97,offer,Offer rate lower; offer rate recommended
+885,183,1244,5830.50,5970.81,5830.50,offer,Offer rate lower; offer rate recommended
+886,183,1245,836.71,918.55,836.71,offer,Offer rate lower; offer rate recommended
+887,183,1246,760.74,765.64,760.74,offer,Offer rate lower; offer rate recommended
+888,183,1247,1708.46,1840.22,1708.46,offer,Offer rate lower; offer rate recommended
+889,183,1248,151827.98,161673.92,151827.98,offer,Offer rate lower; offer rate recommended
+890,183,1249,405.44,423.21,405.44,offer,Offer rate lower; offer rate recommended
+891,183,1250,432.72,432.85,432.72,offer,Offer rate lower; offer rate recommended
+892,183,1251,264.05,280.61,264.05,offer,Offer rate lower; offer rate recommended
+893,183,1252,861.81,927.67,861.81,offer,Offer rate lower; offer rate recommended
+894,183,1253,8261.82,8263.47,8261.82,offer,Offer rate lower; offer rate recommended
+895,183,1254,8970.13,9104.88,8970.13,offer,Offer rate lower; offer rate recommended
+896,183,1255,1026.15,1056.36,1026.15,offer,Offer rate lower; offer rate recommended
+897,183,1256,8337.86,8803.57,8337.86,offer,Offer rate lower; offer rate recommended
+898,183,1257,7290.69,7688.98,7290.69,offer,Offer rate lower; offer rate recommended
+899,187,1280,1706.75,1799.42,1706.75,offer,Offer rate lower; offer rate recommended
+900,187,1281,7736.34,8139.23,7736.34,offer,Offer rate lower; offer rate recommended
+901,187,1282,9537.14,9596.64,9537.14,offer,Offer rate lower; offer rate recommended
+902,187,1283,8532.12,8346.82,8346.82,base_estimate,Base estimate rate lower; base estimate rate recommended
+903,187,1284,425.19,437.26,425.19,offer,Offer rate lower; offer rate recommended
+904,187,1285,995.30,960.53,960.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+905,187,1286,1119.31,1101.25,1101.25,base_estimate,Base estimate rate lower; base estimate rate recommended
+906,187,1287,515.80,506.43,506.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+907,187,1288,1004.69,981.43,981.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+908,187,1289,1892.11,1958.10,1892.11,offer,Offer rate lower; offer rate recommended
+909,187,1290,2084.34,2140.42,2084.34,offer,Offer rate lower; offer rate recommended
+910,187,1291,5833.08,6122.04,5833.08,offer,Offer rate lower; offer rate recommended
+911,187,1292,466.75,476.86,466.75,offer,Offer rate lower; offer rate recommended
+912,187,1293,1187.44,1257.08,1187.44,offer,Offer rate lower; offer rate recommended
+913,187,1294,2590.99,2551.44,2551.44,base_estimate,Base estimate rate lower; base estimate rate recommended
+914,187,1295,10697.31,10481.39,10481.39,base_estimate,Base estimate rate lower; base estimate rate recommended
+915,190,1296,355.66,372.22,355.66,offer,Offer rate lower; offer rate recommended
+916,190,1297,2858.09,2790.83,2790.83,base_estimate,Base estimate rate lower; base estimate rate recommended
+917,190,1298,1830.61,1908.68,1830.61,offer,Offer rate lower; offer rate recommended
+918,190,1299,12277.04,12374.80,12277.04,offer,Offer rate lower; offer rate recommended
+919,190,1300,2563.69,2551.44,2551.44,base_estimate,Base estimate rate lower; base estimate rate recommended
+920,190,1301,833.27,815.09,815.09,base_estimate,Base estimate rate lower; base estimate rate recommended
+921,190,1302,392.77,410.33,392.77,offer,Offer rate lower; offer rate recommended
+922,190,1303,303.48,295.24,295.24,base_estimate,Base estimate rate lower; base estimate rate recommended
+923,190,1304,682.72,662.51,662.51,base_estimate,Base estimate rate lower; base estimate rate recommended
+924,190,1305,8612.96,8404.53,8404.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+925,190,1306,89568.93,86190.27,86190.27,base_estimate,Base estimate rate lower; base estimate rate recommended
+926,190,1307,7728.52,7483.80,7483.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+927,190,1308,6258.56,6122.04,6122.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+928,190,1309,11188.54,11149.52,11149.52,base_estimate,Base estimate rate lower; base estimate rate recommended
+929,190,1310,347.29,338.39,338.39,base_estimate,Base estimate rate lower; base estimate rate recommended
+930,190,1311,7989.67,7661.01,7661.01,base_estimate,Base estimate rate lower; base estimate rate recommended
+931,190,1312,753.64,746.70,746.70,base_estimate,Base estimate rate lower; base estimate rate recommended
+932,194,1320,613.95,661.23,613.95,offer,Offer rate lower; offer rate recommended
+933,194,1321,168414.39,176572.02,168414.39,offer,Offer rate lower; offer rate recommended
+934,194,1322,3012.70,2973.74,2973.74,base_estimate,Base estimate rate lower; base estimate rate recommended
+935,194,1323,6139.87,6452.83,6139.87,offer,Offer rate lower; offer rate recommended
+936,194,1324,1171.83,1195.87,1171.83,offer,Offer rate lower; offer rate recommended
+937,194,1325,1041.86,1056.97,1041.86,offer,Offer rate lower; offer rate recommended
+938,194,1326,491.86,490.39,490.39,base_estimate,Base estimate rate lower; base estimate rate recommended
+939,194,1327,388.04,407.95,388.04,offer,Offer rate lower; offer rate recommended
+940,194,1328,788.54,834.35,788.54,offer,Offer rate lower; offer rate recommended
+941,194,1329,5721.83,5970.81,5721.83,offer,Offer rate lower; offer rate recommended
+942,194,1330,7645.86,8017.05,7645.86,offer,Offer rate lower; offer rate recommended
+943,194,1331,10563.41,10647.53,10563.41,offer,Offer rate lower; offer rate recommended
+944,194,1332,341.24,348.45,341.24,offer,Offer rate lower; offer rate recommended
+945,194,1333,8476.08,8803.57,8476.08,offer,Offer rate lower; offer rate recommended
+946,194,1334,555.31,590.38,555.31,offer,Offer rate lower; offer rate recommended
+947,194,1335,2156.54,2241.73,2156.54,offer,Offer rate lower; offer rate recommended
+948,197,1356,7101.54,7688.98,7101.54,offer,Offer rate lower; offer rate recommended
+949,197,1357,308.22,344.77,308.22,offer,Offer rate lower; offer rate recommended
+950,197,1358,69751.04,72049.42,69751.04,offer,Offer rate lower; offer rate recommended
+951,197,1359,9748.48,10381.77,9748.48,offer,Offer rate lower; offer rate recommended
+952,197,1360,78413.56,82099.84,78413.56,offer,Offer rate lower; offer rate recommended
+953,197,1361,1924.17,2036.81,1924.17,offer,Offer rate lower; offer rate recommended
+954,197,1362,591.09,623.32,591.09,offer,Offer rate lower; offer rate recommended
+955,197,1363,2362.84,2592.82,2362.84,offer,Offer rate lower; offer rate recommended
+956,197,1364,2016.53,2061.05,2016.53,offer,Offer rate lower; offer rate recommended
+957,197,1365,323.69,347.05,323.69,offer,Offer rate lower; offer rate recommended
+958,197,1366,355.86,364.24,355.86,offer,Offer rate lower; offer rate recommended
+959,197,1367,2646.95,2738.98,2646.95,offer,Offer rate lower; offer rate recommended
+960,197,1368,773.78,807.54,773.78,offer,Offer rate lower; offer rate recommended
+961,197,1369,866.35,927.67,866.35,offer,Offer rate lower; offer rate recommended
+962,197,1370,280.63,314.29,280.63,offer,Offer rate lower; offer rate recommended
+963,197,1371,302.54,328.74,302.54,offer,Offer rate lower; offer rate recommended
+964,197,1372,75359.18,79067.44,75359.18,offer,Offer rate lower; offer rate recommended
+965,197,1373,720.81,782.04,720.81,offer,Offer rate lower; offer rate recommended
+966,197,1374,696.96,774.40,696.96,offer,Offer rate lower; offer rate recommended
+967,197,1375,2265.62,2412.03,2265.62,offer,Offer rate lower; offer rate recommended
+968,200,1376,82832.41,87997.89,82832.41,offer,Offer rate lower; offer rate recommended
+969,200,1377,10255.16,10683.57,10255.16,offer,Offer rate lower; offer rate recommended
+970,200,1378,7308.73,7587.18,7308.73,offer,Offer rate lower; offer rate recommended
+971,200,1379,2276.54,2308.86,2276.54,offer,Offer rate lower; offer rate recommended
+972,200,1380,436.18,442.69,436.18,offer,Offer rate lower; offer rate recommended
+973,200,1381,1168.42,1183.81,1168.42,offer,Offer rate lower; offer rate recommended
+974,200,1382,98325.22,99680.88,98325.22,offer,Offer rate lower; offer rate recommended
+975,200,1383,1768.45,1840.22,1768.45,offer,Offer rate lower; offer rate recommended
+976,200,1384,9662.31,10381.77,9662.31,offer,Offer rate lower; offer rate recommended
+977,200,1385,6288.40,6290.92,6288.40,offer,Offer rate lower; offer rate recommended
+978,200,1386,878.50,927.67,878.50,offer,Offer rate lower; offer rate recommended
+979,200,1387,1691.67,1826.07,1691.67,offer,Offer rate lower; offer rate recommended
+980,200,1388,163894.15,176572.02,163894.15,offer,Offer rate lower; offer rate recommended
+981,200,1389,843.82,875.88,843.82,offer,Offer rate lower; offer rate recommended
+982,200,1390,373.41,390.27,373.41,offer,Offer rate lower; offer rate recommended
+983,200,1391,1862.51,1901.10,1862.51,offer,Offer rate lower; offer rate recommended
+984,203,1392,74481.53,79067.44,74481.53,offer,Offer rate lower; offer rate recommended
+985,203,1393,388.97,393.22,388.97,offer,Offer rate lower; offer rate recommended
+986,203,1394,627.27,691.43,627.27,offer,Offer rate lower; offer rate recommended
+987,203,1395,567.91,623.32,567.91,offer,Offer rate lower; offer rate recommended
+988,203,1396,9801.05,10647.53,9801.05,offer,Offer rate lower; offer rate recommended
+989,203,1397,10107.17,10398.32,10107.17,offer,Offer rate lower; offer rate recommended
+990,203,1398,333.77,344.77,333.77,offer,Offer rate lower; offer rate recommended
+991,203,1399,572.14,590.38,572.14,offer,Offer rate lower; offer rate recommended
+992,203,1400,6898.57,7045.83,6898.57,offer,Offer rate lower; offer rate recommended
+993,203,1401,151650.14,161673.92,151650.14,offer,Offer rate lower; offer rate recommended
+994,203,1402,709.14,765.64,709.14,offer,Offer rate lower; offer rate recommended
+995,203,1403,6541.12,6865.16,6541.12,offer,Offer rate lower; offer rate recommended
+996,203,1404,988.06,1056.97,988.06,offer,Offer rate lower; offer rate recommended
+997,203,1405,732.27,774.40,732.27,offer,Offer rate lower; offer rate recommended
+998,203,1406,7772.20,8546.51,7772.20,offer,Offer rate lower; offer rate recommended
+999,206,1407,464638.55,474459.87,464638.55,offer,Offer rate lower; offer rate recommended
+1000,206,1408,813.65,850.21,813.65,offer,Offer rate lower; offer rate recommended
+1001,206,1409,874.00,897.88,874.00,offer,Offer rate lower; offer rate recommended
+1002,206,1410,247035.26,255360.00,247035.26,offer,Offer rate lower; offer rate recommended
+1003,206,1411,265500.29,288838.44,265500.29,offer,Offer rate lower; offer rate recommended
+1004,206,1412,126642.60,133000.00,126642.60,offer,Offer rate lower; offer rate recommended
+1005,206,1413,316220.32,323499.05,316220.32,offer,Offer rate lower; offer rate recommended
+1006,206,1414,908.52,912.35,908.52,offer,Offer rate lower; offer rate recommended
+1007,206,1415,1326.05,1397.61,1326.05,offer,Offer rate lower; offer rate recommended
+1008,206,1416,1426.52,1436.43,1426.52,offer,Offer rate lower; offer rate recommended
+1009,206,1417,1480650.00,1500000.00,1480650.00,offer,Offer rate lower; offer rate recommended
+1010,209,1418,704.86,774.40,704.86,offer,Offer rate lower; offer rate recommended
+1011,209,1419,639.81,620.75,620.75,base_estimate,Base estimate rate lower; base estimate rate recommended
+1012,209,1420,5484.91,6452.83,5484.91,offer,Offer rate lower; offer rate recommended
+1013,209,1421,314.05,344.77,314.05,offer,Offer rate lower; offer rate recommended
+1014,209,1422,86991.50,99680.88,86991.50,offer,Offer rate lower; offer rate recommended
+1015,209,1423,3623.49,3627.12,3623.49,offer,Offer rate lower; offer rate recommended
+1016,209,1424,2304.24,2592.82,2304.24,offer,Offer rate lower; offer rate recommended
+1017,209,1425,734.47,846.46,734.47,offer,Offer rate lower; offer rate recommended
+1018,209,1426,335.26,394.42,335.26,offer,Offer rate lower; offer rate recommended
+1019,209,1427,8851.56,9776.41,8851.56,offer,Offer rate lower; offer rate recommended
+1020,209,1428,369.13,432.85,369.13,offer,Offer rate lower; offer rate recommended
+1021,209,1429,1671.43,1808.12,1671.43,offer,Offer rate lower; offer rate recommended
+1022,209,1430,362.79,407.95,362.79,offer,Offer rate lower; offer rate recommended
+1023,209,1431,137422.83,161673.92,137422.83,offer,Offer rate lower; offer rate recommended
+1024,212,1432,1154.23,1237.78,1154.23,offer,Offer rate lower; offer rate recommended
+1025,212,1433,1630.09,1799.42,1630.09,offer,Offer rate lower; offer rate recommended
+1026,212,1434,351.55,372.68,351.55,offer,Offer rate lower; offer rate recommended
+1027,212,1435,7680.06,8404.53,7680.06,offer,Offer rate lower; offer rate recommended
+1028,212,1436,6246.23,6566.68,6246.23,offer,Offer rate lower; offer rate recommended
+1029,212,1437,9811.35,10841.27,9811.35,offer,Offer rate lower; offer rate recommended
+1030,212,1438,781.35,815.09,781.35,offer,Offer rate lower; offer rate recommended
+1031,212,1439,1840.28,1996.83,1840.28,offer,Offer rate lower; offer rate recommended
+1032,212,1440,346.29,369.02,346.29,offer,Offer rate lower; offer rate recommended
+1033,212,1441,8699.35,9596.64,8699.35,offer,Offer rate lower; offer rate recommended
+1034,212,1442,2554.73,2790.83,2554.73,offer,Offer rate lower; offer rate recommended
+1035,212,1443,811.39,869.10,811.39,offer,Offer rate lower; offer rate recommended
+1036,212,1444,6428.20,6880.23,6428.20,offer,Offer rate lower; offer rate recommended
+1037,212,1445,2134.90,2166.97,2134.90,offer,Offer rate lower; offer rate recommended
+1038,212,1446,765.01,829.01,765.01,offer,Offer rate lower; offer rate recommended
+1039,212,1447,7319.61,8139.23,7319.61,offer,Offer rate lower; offer rate recommended
+1040,212,1448,9857.75,10481.39,9857.75,offer,Offer rate lower; offer rate recommended
+1041,215,1449,10753.70,12374.80,10753.70,offer,Offer rate lower; offer rate recommended
+1042,215,1450,9851.72,11149.52,9851.72,offer,Offer rate lower; offer rate recommended
+1043,215,1451,148744.79,166418.43,148744.79,offer,Offer rate lower; offer rate recommended
+1044,215,1452,910.02,982.64,910.02,offer,Offer rate lower; offer rate recommended
+1045,215,1453,92127.54,105072.47,92127.54,offer,Offer rate lower; offer rate recommended
+1046,215,1454,2568.96,2790.83,2568.96,offer,Offer rate lower; offer rate recommended
+1047,215,1455,984.33,1138.87,984.33,offer,Offer rate lower; offer rate recommended
+1048,215,1456,1821.11,2089.63,1821.11,offer,Offer rate lower; offer rate recommended
+1049,215,1457,851.61,960.53,851.61,offer,Offer rate lower; offer rate recommended
+1050,215,1458,671.73,746.70,671.73,offer,Offer rate lower; offer rate recommended
+1051,215,1459,5765.01,6599.90,5765.01,offer,Offer rate lower; offer rate recommended
+1052,215,1460,355.88,410.33,355.88,offer,Offer rate lower; offer rate recommended
+1053,215,1461,474.43,522.39,474.43,offer,Offer rate lower; offer rate recommended
+1054,215,1462,6153.68,6880.23,6153.68,offer,Offer rate lower; offer rate recommended
+1055,218,1463,307.25,327.18,307.25,offer,Offer rate lower; offer rate recommended
+1056,218,1464,6484.86,6995.53,6484.86,offer,Offer rate lower; offer rate recommended
+1057,218,1465,730.39,832.54,730.39,offer,Offer rate lower; offer rate recommended
+1058,218,1466,2203.56,2459.61,2203.56,offer,Offer rate lower; offer rate recommended
+1059,218,1467,462.89,522.39,462.89,offer,Offer rate lower; offer rate recommended
+1060,218,1468,2344.44,2627.41,2344.44,offer,Offer rate lower; offer rate recommended
+1061,218,1469,799.30,897.69,799.30,offer,Offer rate lower; offer rate recommended
+1062,218,1470,10470.53,11206.82,10470.53,offer,Offer rate lower; offer rate recommended
+1063,218,1471,8915.37,9749.97,8915.37,offer,Offer rate lower; offer rate recommended
+1064,218,1472,60798.97,68855.00,60798.97,offer,Offer rate lower; offer rate recommended
+1065,218,1473,1007.22,1138.87,1007.22,offer,Offer rate lower; offer rate recommended
+1066,218,1474,1735.72,1799.42,1735.72,offer,Offer rate lower; offer rate recommended
+1067,218,1475,1907.33,2140.42,1907.33,offer,Offer rate lower; offer rate recommended
+1068,218,1476,455.94,506.43,455.94,offer,Offer rate lower; offer rate recommended
+1069,218,1477,2246.55,2415.90,2246.55,offer,Offer rate lower; offer rate recommended
+1070,218,1478,7277.29,8139.23,7277.29,offer,Offer rate lower; offer rate recommended
+1071,218,1479,9381.89,10481.39,9381.89,offer,Offer rate lower; offer rate recommended
+1072,218,1480,10933.14,12374.80,10933.14,offer,Offer rate lower; offer rate recommended
+1073,218,1481,8511.67,8798.50,8511.67,offer,Offer rate lower; offer rate recommended
+1074,218,1482,8706.49,9333.72,8706.49,offer,Offer rate lower; offer rate recommended
+1075,218,1483,1163.68,1257.08,1163.68,offer,Offer rate lower; offer rate recommended
+1076,222,1501,658.28,688.15,658.28,offer,Offer rate lower; offer rate recommended
+1077,222,1502,2336.14,2459.61,2336.14,offer,Offer rate lower; offer rate recommended
+1078,222,1503,2463.63,2743.46,2463.63,offer,Offer rate lower; offer rate recommended
+1079,222,1504,1762.60,1996.83,1762.60,offer,Offer rate lower; offer rate recommended
+1080,222,1505,882.95,991.74,882.95,offer,Offer rate lower; offer rate recommended
+1081,222,1506,2580.12,2790.83,2580.12,offer,Offer rate lower; offer rate recommended
+1082,222,1507,256.47,289.37,256.47,offer,Offer rate lower; offer rate recommended
+1083,222,1508,108164.92,120036.53,108164.92,offer,Offer rate lower; offer rate recommended
+1084,222,1509,71952.21,75429.51,71952.21,offer,Offer rate lower; offer rate recommended
+1085,222,1510,6849.17,7483.80,6849.17,offer,Offer rate lower; offer rate recommended
+1086,222,1511,848.96,875.13,848.96,offer,Offer rate lower; offer rate recommended
+1087,222,1512,352.83,372.22,352.83,offer,Offer rate lower; offer rate recommended
+1088,222,1513,1931.73,2140.42,1931.73,offer,Offer rate lower; offer rate recommended
+1089,222,1514,6045.66,6880.23,6045.66,offer,Offer rate lower; offer rate recommended
+1090,225,1515,6948.11,7616.04,6948.11,offer,Offer rate lower; offer rate recommended
+1091,225,1516,1873.56,1908.68,1873.56,offer,Offer rate lower; offer rate recommended
+1092,225,1517,998.28,1101.25,998.28,offer,Offer rate lower; offer rate recommended
+1093,225,1518,2058.01,2140.42,2058.01,offer,Offer rate lower; offer rate recommended
+1094,225,1519,149572.91,151866.09,149572.91,offer,Offer rate lower; offer rate recommended
+1095,225,1520,284.90,308.40,284.90,offer,Offer rate lower; offer rate recommended
+1096,225,1521,99587.69,105072.47,99587.69,offer,Offer rate lower; offer rate recommended
+1097,225,1522,335.86,372.68,335.86,offer,Offer rate lower; offer rate recommended
+1098,225,1523,2087.18,2197.96,2087.18,offer,Offer rate lower; offer rate recommended
+1099,225,1524,1236.84,1257.08,1236.84,offer,Offer rate lower; offer rate recommended
+1100,225,1525,282.98,288.02,282.98,offer,Offer rate lower; offer rate recommended
+1101,225,1526,381.57,410.33,381.57,offer,Offer rate lower; offer rate recommended
+1102,225,1527,83449.42,86190.27,83449.42,offer,Offer rate lower; offer rate recommended
+1103,225,1528,1855.14,1914.88,1855.14,offer,Offer rate lower; offer rate recommended
+1104,225,1529,9995.65,10841.27,9995.65,offer,Offer rate lower; offer rate recommended
+1105,225,1530,641.57,662.51,641.57,offer,Offer rate lower; offer rate recommended
+1106,225,1531,793.31,875.13,793.31,offer,Offer rate lower; offer rate recommended
+1107,225,1532,2697.10,2743.46,2697.10,offer,Offer rate lower; offer rate recommended
+1108,225,1533,2106.94,2166.97,2106.94,offer,Offer rate lower; offer rate recommended
+1109,225,1534,7644.36,8139.23,7644.36,offer,Offer rate lower; offer rate recommended
+1110,225,1535,154336.45,166418.43,154336.45,offer,Offer rate lower; offer rate recommended
+1111,228,1536,2585.71,2743.46,2585.71,offer,Offer rate lower; offer rate recommended
+1112,228,1537,2620.87,2790.83,2620.87,offer,Offer rate lower; offer rate recommended
+1113,228,1538,656.81,734.19,656.81,offer,Offer rate lower; offer rate recommended
+1114,228,1539,351.67,372.22,351.67,offer,Offer rate lower; offer rate recommended
+1115,228,1540,403.54,430.99,403.54,offer,Offer rate lower; offer rate recommended
+1116,228,1541,130665.58,151866.09,130665.58,offer,Offer rate lower; offer rate recommended
+1117,228,1542,741.72,861.96,741.72,offer,Offer rate lower; offer rate recommended
+1118,228,1543,105530.98,114645.28,105530.98,offer,Offer rate lower; offer rate recommended
+1119,228,1544,8383.47,9039.76,8383.47,offer,Offer rate lower; offer rate recommended
+1120,228,1545,11283.13,12833.41,11283.13,offer,Offer rate lower; offer rate recommended
+1121,228,1546,886.05,982.64,886.05,offer,Offer rate lower; offer rate recommended
+1122,228,1547,897.92,991.74,897.92,offer,Offer rate lower; offer rate recommended
+1123,228,1548,1711.90,1908.68,1711.90,offer,Offer rate lower; offer rate recommended
+1124,228,1549,248.56,288.02,248.56,offer,Offer rate lower; offer rate recommended
+1125,228,1550,67639.22,77169.68,67639.22,offer,Offer rate lower; offer rate recommended
+1126,228,1551,814.05,875.13,814.05,offer,Offer rate lower; offer rate recommended
+1127,228,1552,8382.95,9710.36,8382.95,offer,Offer rate lower; offer rate recommended
+1128,228,1553,1907.41,2089.63,1907.41,offer,Offer rate lower; offer rate recommended
+1129,228,1554,435.80,476.86,435.80,offer,Offer rate lower; offer rate recommended
+1130,232,1576,270.48,280.61,270.48,offer,Offer rate lower; offer rate recommended
+1131,232,1577,364.49,364.60,364.49,offer,Offer rate lower; offer rate recommended
+1132,232,1578,7653.03,7614.20,7614.20,base_estimate,Base estimate rate lower; base estimate rate recommended
+1133,232,1579,1955.21,2045.20,1955.21,offer,Offer rate lower; offer rate recommended
+1134,232,1580,142807.15,144351.71,142807.15,offer,Offer rate lower; offer rate recommended
+1135,232,1581,165004.40,161673.92,161673.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+1136,232,1582,326.88,344.77,326.88,offer,Offer rate lower; offer rate recommended
+1137,232,1583,93670.58,95087.38,93670.58,offer,Offer rate lower; offer rate recommended
+1138,232,1584,733.87,765.64,733.87,offer,Offer rate lower; offer rate recommended
+1139,232,1585,10237.60,10647.53,10237.60,offer,Offer rate lower; offer rate recommended
+1140,232,1586,346.71,348.45,346.71,offer,Offer rate lower; offer rate recommended
+1141,232,1587,1895.46,2001.54,1895.46,offer,Offer rate lower; offer rate recommended
+1142,232,1588,478.15,484.79,478.15,offer,Offer rate lower; offer rate recommended
+1143,232,1589,8555.45,9038.08,8555.45,offer,Offer rate lower; offer rate recommended
+1144,232,1590,439.68,424.40,424.40,base_estimate,Base estimate rate lower; base estimate rate recommended
+1145,232,1591,1961.55,1901.10,1901.10,base_estimate,Base estimate rate lower; base estimate rate recommended
+1146,232,1592,7754.49,8034.91,7754.49,offer,Offer rate lower; offer rate recommended
+1147,232,1593,5972.97,6283.37,5972.97,offer,Offer rate lower; offer rate recommended
+1148,235,1594,77897.24,79067.44,77897.24,offer,Offer rate lower; offer rate recommended
+1149,235,1595,72424.08,72049.42,72049.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+1150,235,1596,894.04,904.44,894.04,offer,Offer rate lower; offer rate recommended
+1151,235,1597,695.99,691.43,691.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+1152,235,1598,110678.30,115337.95,110678.30,offer,Offer rate lower; offer rate recommended
+1153,235,1599,268.53,275.59,268.53,offer,Offer rate lower; offer rate recommended
+1154,235,1600,662.83,683.61,662.83,offer,Offer rate lower; offer rate recommended
+1155,235,1601,8687.40,9038.08,8687.40,offer,Offer rate lower; offer rate recommended
+1156,235,1602,8677.68,8803.57,8677.68,offer,Offer rate lower; offer rate recommended
+1157,235,1603,821.11,807.54,807.54,base_estimate,Base estimate rate lower; base estimate rate recommended
+1158,235,1604,814.94,828.28,814.94,offer,Offer rate lower; offer rate recommended
+1159,235,1605,1918.06,1840.22,1840.22,base_estimate,Base estimate rate lower; base estimate rate recommended
+1160,235,1606,1993.25,2045.20,1993.25,offer,Offer rate lower; offer rate recommended
+1161,235,1607,332.76,320.33,320.33,base_estimate,Base estimate rate lower; base estimate rate recommended
+1162,235,1608,2492.31,2585.92,2492.31,offer,Offer rate lower; offer rate recommended
+1163,235,1609,2531.89,2592.82,2531.89,offer,Offer rate lower; offer rate recommended
+1164,235,1610,392.00,407.95,392.00,offer,Offer rate lower; offer rate recommended
+1165,235,1611,6474.65,6687.31,6474.65,offer,Offer rate lower; offer rate recommended
+1166,235,1612,169544.45,176572.02,169544.45,offer,Offer rate lower; offer rate recommended
+1167,235,1613,445.66,442.69,442.69,base_estimate,Base estimate rate lower; base estimate rate recommended
+1168,238,1614,817.10,828.28,817.10,offer,Offer rate lower; offer rate recommended
+1169,238,1615,2632.73,2585.92,2585.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+1170,238,1616,353.08,348.45,348.45,base_estimate,Base estimate rate lower; base estimate rate recommended
+1171,238,1617,8515.68,9038.08,8515.68,offer,Offer rate lower; offer rate recommended
+1172,238,1618,9894.70,9776.41,9776.41,base_estimate,Base estimate rate lower; base estimate rate recommended
+1173,238,1619,342.12,344.77,342.12,offer,Offer rate lower; offer rate recommended
+1174,238,1620,5940.45,5795.56,5795.56,base_estimate,Base estimate rate lower; base estimate rate recommended
+1175,238,1621,853.96,835.50,835.50,base_estimate,Base estimate rate lower; base estimate rate recommended
+1176,238,1622,6222.95,6491.03,6222.95,offer,Offer rate lower; offer rate recommended
+1177,238,1623,6643.29,7037.38,6643.29,offer,Offer rate lower; offer rate recommended
+1178,238,1624,1769.00,1840.22,1769.00,offer,Offer rate lower; offer rate recommended
+1179,238,1625,319.10,314.29,314.29,base_estimate,Base estimate rate lower; base estimate rate recommended
+1180,241,1638,310.64,344.77,310.64,offer,Offer rate lower; offer rate recommended
+1181,241,1639,1905.47,2241.73,1905.47,offer,Offer rate lower; offer rate recommended
+1182,241,1640,5812.50,6646.65,5812.50,offer,Offer rate lower; offer rate recommended
+1183,241,1641,1507.30,1697.41,1507.30,offer,Offer rate lower; offer rate recommended
+1184,241,1642,5708.44,6283.37,5708.44,offer,Offer rate lower; offer rate recommended
+1185,241,1643,5487.17,5970.81,5487.17,offer,Offer rate lower; offer rate recommended
+1186,241,1644,312.72,364.60,312.72,offer,Offer rate lower; offer rate recommended
+1187,241,1645,2079.58,2315.02,2079.58,offer,Offer rate lower; offer rate recommended
+1188,241,1646,736.24,835.50,736.24,offer,Offer rate lower; offer rate recommended
+1189,241,1647,6230.13,6865.16,6230.13,offer,Offer rate lower; offer rate recommended
+1190,241,1648,610.12,661.23,610.12,offer,Offer rate lower; offer rate recommended
+1191,241,1649,678.89,765.64,678.89,offer,Offer rate lower; offer rate recommended
+1192,245,1672,281.02,292.24,281.02,offer,Offer rate lower; offer rate recommended
+1193,245,1673,2403523.19,2484518.49,2403523.19,offer,Offer rate lower; offer rate recommended
+1194,245,1674,861.36,896.50,861.36,offer,Offer rate lower; offer rate recommended
+1195,245,1675,450477.50,443907.67,443907.67,base_estimate,Base estimate rate lower; base estimate rate recommended
+1196,245,1676,334.26,338.39,334.26,offer,Offer rate lower; offer rate recommended
+1197,245,1677,458.05,445.18,445.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+1198,245,1678,1244915.92,1282360.86,1244915.92,offer,Offer rate lower; offer rate recommended
+1199,245,1679,214139.75,212461.31,212461.31,base_estimate,Base estimate rate lower; base estimate rate recommended
+1200,245,1680,1048.69,1084.37,1048.69,offer,Offer rate lower; offer rate recommended
+1201,248,1681,8297.17,8999.10,8297.17,offer,Offer rate lower; offer rate recommended
+1202,248,1682,351.26,364.60,351.26,offer,Offer rate lower; offer rate recommended
+1203,248,1683,626.25,623.32,623.32,base_estimate,Base estimate rate lower; base estimate rate recommended
+1204,248,1684,281.37,298.82,281.37,offer,Offer rate lower; offer rate recommended
+1205,248,1685,1105.71,1109.70,1105.71,offer,Offer rate lower; offer rate recommended
+1206,248,1686,1981.41,2036.81,1981.41,offer,Offer rate lower; offer rate recommended
+1207,248,1687,682.72,683.61,682.72,offer,Offer rate lower; offer rate recommended
+1208,248,1688,8998.21,9776.41,8998.21,offer,Offer rate lower; offer rate recommended
+1209,248,1689,79579.37,82099.84,82099.84,base_estimate,As recommended by PLTC
+1210,248,1690,1105.56,1183.81,1105.56,offer,Offer rate lower; offer rate recommended
+1211,248,1691,1557.20,1697.41,1697.41,base_estimate,As recommended by PLTC
+1212,248,1692,2368.85,2412.03,2368.85,offer,Offer rate lower; offer rate recommended
+1213,248,1693,385.25,389.97,385.25,offer,Offer rate lower; offer rate recommended
+1214,248,1694,6206.62,6290.92,6206.62,offer,Offer rate lower; offer rate recommended
+1215,248,1695,770.86,782.04,770.86,offer,Offer rate lower; offer rate recommended
+1216,248,1696,78498.15,79067.44,78498.15,offer,Offer rate lower; offer rate recommended
+1217,248,1697,8459.35,8803.57,8459.35,offer,Offer rate lower; offer rate recommended
+1218,248,1698,6309.00,6646.65,6309.00,offer,Offer rate lower; offer rate recommended
+1219,248,1699,174806.30,176572.02,174806.30,offer,Offer rate lower; offer rate recommended
+1220,248,1700,750.25,765.64,750.25,offer,Offer rate lower; offer rate recommended
+1221,248,1701,791.36,846.46,791.36,offer,Offer rate lower; offer rate recommended
+1222,248,1702,907.83,948.03,907.83,offer,Offer rate lower; offer rate recommended
+1223,253,1725,413.41,430.99,413.41,offer,Offer rate lower; offer rate recommended
+1224,253,1726,7156.01,7483.80,7156.01,offer,Offer rate lower; offer rate recommended
+1225,253,1727,8644.65,9596.64,8644.65,offer,Offer rate lower; offer rate recommended
+1226,253,1728,2589.84,2627.41,2589.84,offer,Offer rate lower; offer rate recommended
+1227,253,1729,1086.43,1172.49,1086.43,offer,Offer rate lower; offer rate recommended
+1228,253,1730,881.86,960.53,881.86,offer,Offer rate lower; offer rate recommended
+1229,253,1731,1132.32,1237.78,1132.32,offer,Offer rate lower; offer rate recommended
+1230,253,1732,278.02,308.40,278.02,offer,Offer rate lower; offer rate recommended
+1231,253,1733,764.55,815.09,764.55,offer,Offer rate lower; offer rate recommended
+1232,253,1734,5738.52,6383.94,5738.52,offer,Offer rate lower; offer rate recommended
+1233,253,1735,893.20,981.43,893.20,offer,Offer rate lower; offer rate recommended
+1234,253,1736,742.30,829.01,742.30,offer,Offer rate lower; offer rate recommended
+1235,253,1737,6550.93,7187.77,6550.93,offer,Offer rate lower; offer rate recommended
+1236,253,1738,9459.75,9567.87,9459.75,offer,Offer rate lower; offer rate recommended
+1237,253,1739,73002.52,77169.68,73002.52,offer,Offer rate lower; offer rate recommended
+1238,253,1740,286.38,317.74,286.38,offer,Offer rate lower; offer rate recommended
+1239,253,1741,850.33,896.88,850.33,offer,Offer rate lower; offer rate recommended
+1240,253,1742,181291.19,190531.99,181291.19,offer,Offer rate lower; offer rate recommended
+1241,253,1743,807.99,853.66,807.99,offer,Offer rate lower; offer rate recommended
+1242,253,1744,314.35,339.25,314.35,offer,Offer rate lower; offer rate recommended
+1243,253,1745,10374.01,10841.27,10374.01,offer,Offer rate lower; offer rate recommended
+1244,256,1746,887.36,1021.83,887.36,offer,Offer rate lower; offer rate recommended
+1245,256,1747,422696.30,474459.87,422696.30,offer,Offer rate lower; offer rate recommended
+1246,256,1748,1971150.00,2125000.00,1971150.00,offer,Offer rate lower; offer rate recommended
+1247,256,1749,66007.93,74024.82,66007.93,offer,Offer rate lower; offer rate recommended
+1248,259,1767,867.54,846.46,846.46,base_estimate,Base estimate rate lower; base estimate rate recommended
+1249,259,1768,9575.29,10003.44,9575.29,offer,Offer rate lower; offer rate recommended
+1250,259,1769,846.19,807.97,807.97,base_estimate,Base estimate rate lower; base estimate rate recommended
+1251,259,1770,7955.24,8263.47,7955.24,offer,Offer rate lower; offer rate recommended
+1252,259,1771,185224.05,176572.02,176572.02,base_estimate,Base estimate rate lower; base estimate rate recommended
+1253,259,1772,428.61,442.69,428.61,offer,Offer rate lower; offer rate recommended
+1254,259,1773,2341.09,2445.51,2341.09,offer,Offer rate lower; offer rate recommended
+1255,259,1774,7721.76,7641.52,7641.52,base_estimate,Base estimate rate lower; base estimate rate recommended
+1256,259,1775,6802.04,7045.83,6802.04,offer,Offer rate lower; offer rate recommended
+1257,259,1776,838.04,875.88,838.04,offer,Offer rate lower; offer rate recommended
+1258,259,1777,72078.44,70595.93,70595.93,base_estimate,Base estimate rate lower; base estimate rate recommended
+1259,259,1778,166216.96,161673.92,161673.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+1260,259,1779,6576.30,6687.31,6576.30,offer,Offer rate lower; offer rate recommended
+1261,259,1780,63418.85,62946.75,62946.75,base_estimate,Base estimate rate lower; base estimate rate recommended
+1262,259,1781,438.39,432.85,432.85,base_estimate,Base estimate rate lower; base estimate rate recommended
+1263,259,1782,677.24,698.11,677.24,offer,Offer rate lower; offer rate recommended
+1264,259,1783,1694.18,1697.41,1694.18,offer,Offer rate lower; offer rate recommended
+1265,262,1784,441.85,432.85,432.85,base_estimate,Base estimate rate lower; base estimate rate recommended
+1266,262,1785,970.53,943.18,943.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+1267,262,1786,2316.25,2308.86,2308.86,base_estimate,Base estimate rate lower; base estimate rate recommended
+1268,262,1787,6729.14,7037.38,6729.14,offer,Offer rate lower; offer rate recommended
+1269,262,1788,794.43,765.64,765.64,base_estimate,Base estimate rate lower; base estimate rate recommended
+1270,262,1789,1844.70,1826.07,1826.07,base_estimate,Base estimate rate lower; base estimate rate recommended
+1271,262,1790,2436.63,2412.03,2412.03,base_estimate,Base estimate rate lower; base estimate rate recommended
+1272,262,1791,345.11,344.77,344.77,base_estimate,Base estimate rate lower; base estimate rate recommended
+1273,262,1792,358.22,370.25,358.22,offer,Offer rate lower; offer rate recommended
+1274,262,1793,1055.60,1056.97,1055.60,offer,Offer rate lower; offer rate recommended
+1275,262,1794,922.04,918.55,918.55,base_estimate,Base estimate rate lower; base estimate rate recommended
+1276,262,1795,8895.61,8999.10,8895.61,offer,Offer rate lower; offer rate recommended
+1277,262,1796,7736.45,8017.05,7736.45,offer,Offer rate lower; offer rate recommended
+1278,262,1797,64602.25,62946.75,62946.75,base_estimate,Base estimate rate lower; base estimate rate recommended
+1279,262,1798,620.70,623.32,620.70,offer,Offer rate lower; offer rate recommended
+1280,262,1799,11881.37,11646.12,11646.12,base_estimate,Base estimate rate lower; base estimate rate recommended
+1281,262,1800,1757.04,1840.22,1757.04,offer,Offer rate lower; offer rate recommended
+1282,262,1801,2026.11,2025.10,2025.10,base_estimate,Base estimate rate lower; base estimate rate recommended
+1283,262,1802,169067.71,176572.02,169067.71,offer,Offer rate lower; offer rate recommended
+1284,265,1803,1427569.23,1565660.49,1427569.23,offer,Offer rate lower; offer rate recommended
+1285,265,1804,56489.36,64199.75,56489.36,offer,Offer rate lower; offer rate recommended
+1286,265,1805,74511.90,80457.73,74511.90,offer,Offer rate lower; offer rate recommended
+1287,265,1806,91031.62,101495.84,91031.62,offer,Offer rate lower; offer rate recommended
+1288,270,1836,7864.32,7616.04,7616.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+1289,270,1837,7099.71,6880.23,6880.23,base_estimate,Base estimate rate lower; base estimate rate recommended
+1290,270,1838,1266.89,1257.08,1257.08,base_estimate,Base estimate rate lower; base estimate rate recommended
+1291,270,1839,6699.33,6566.68,6566.68,base_estimate,Base estimate rate lower; base estimate rate recommended
+1292,270,1840,161276.10,166418.43,161276.10,offer,Offer rate lower; offer rate recommended
+1293,270,1841,1778.19,1799.42,1778.19,offer,Offer rate lower; offer rate recommended
+1294,270,1842,312.01,295.24,295.24,base_estimate,Base estimate rate lower; base estimate rate recommended
+1295,270,1843,298.25,308.40,298.25,offer,Offer rate lower; offer rate recommended
+1296,270,1844,6081.63,6122.04,6081.63,offer,Offer rate lower; offer rate recommended
+1297,270,1845,678.38,688.15,678.38,offer,Offer rate lower; offer rate recommended
+1298,270,1846,1869.11,1914.88,1869.11,offer,Offer rate lower; offer rate recommended
+1299,270,1847,901.89,853.66,853.66,base_estimate,Base estimate rate lower; base estimate rate recommended
+1300,270,1848,727.22,745.41,727.22,offer,Offer rate lower; offer rate recommended
+1301,270,1849,2530.31,2499.07,2499.07,base_estimate,Base estimate rate lower; base estimate rate recommended
+1302,270,1850,433.64,413.82,413.82,base_estimate,Base estimate rate lower; base estimate rate recommended
+1303,270,1851,407.78,423.32,407.78,offer,Offer rate lower; offer rate recommended
+1304,270,1852,909.37,933.74,909.37,offer,Offer rate lower; offer rate recommended
+1305,270,1853,9310.39,9333.72,9310.39,offer,Offer rate lower; offer rate recommended
+1306,270,1854,360.83,369.02,360.83,offer,Offer rate lower; offer rate recommended
+1307,270,1855,8191.57,8346.82,8191.57,offer,Offer rate lower; offer rate recommended
+1308,273,1856,10968.96,9596.64,9596.64,base_estimate,Base estimate rate lower; base estimate rate recommended
+1309,273,1857,9435.85,8496.17,8496.17,base_estimate,Base estimate rate lower; base estimate rate recommended
+1310,273,1858,400.36,348.47,348.47,base_estimate,Base estimate rate lower; base estimate rate recommended
+1311,273,1859,416.37,369.02,369.02,base_estimate,Base estimate rate lower; base estimate rate recommended
+1312,273,1860,2317.19,2089.63,2089.63,base_estimate,Base estimate rate lower; base estimate rate recommended
+1313,273,1861,6894.49,6064.82,6064.82,base_estimate,Base estimate rate lower; base estimate rate recommended
+1314,273,1862,1920.52,1799.42,1799.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+1315,273,1863,2192.95,1916.91,1916.91,base_estimate,Base estimate rate lower; base estimate rate recommended
+1316,273,1864,116441.31,105072.47,105072.47,base_estimate,Base estimate rate lower; base estimate rate recommended
+1317,273,1865,187087.60,166418.43,166418.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+1318,273,1866,8421.52,7483.80,7483.80,base_estimate,Base estimate rate lower; base estimate rate recommended
+1319,273,1867,571.86,506.43,506.43,base_estimate,Base estimate rate lower; base estimate rate recommended
+1320,273,1868,12004.34,10481.39,10481.39,base_estimate,Base estimate rate lower; base estimate rate recommended
+1321,273,1869,714.78,662.51,662.51,base_estimate,Base estimate rate lower; base estimate rate recommended
+1322,273,1870,9677.10,8629.48,8629.48,base_estimate,Base estimate rate lower; base estimate rate recommended
+1323,273,1871,12056.30,11206.82,11206.82,base_estimate,Base estimate rate lower; base estimate rate recommended
+1324,273,1872,8322.81,7616.04,7616.04,base_estimate,Base estimate rate lower; base estimate rate recommended
+1325,273,1873,7702.20,7081.18,7081.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+1326,276,1874,324356.11,342943.66,324356.11,offer,Offer rate lower; offer rate recommended
+1327,276,1875,100842.84,105561.44,100842.84,offer,Offer rate lower; offer rate recommended
+1328,276,1876,1510.13,1504.11,1504.11,base_estimate,Base estimate rate lower; base estimate rate recommended
+1329,276,1877,273595.18,290255.87,273595.18,offer,Offer rate lower; offer rate recommended
+1330,279,1894,7849.61,8496.17,7849.61,offer,Offer rate lower; offer rate recommended
+1331,279,1895,670.46,746.70,670.46,offer,Offer rate lower; offer rate recommended
+1332,279,1896,10663.80,11078.12,10663.80,offer,Offer rate lower; offer rate recommended
+1333,279,1897,9336.51,9710.36,9336.51,offer,Offer rate lower; offer rate recommended
+1334,279,1898,7084.90,7661.01,7084.90,offer,Offer rate lower; offer rate recommended
+1335,279,1899,6276.39,6995.53,6276.39,offer,Offer rate lower; offer rate recommended
+1336,279,1900,327.49,338.39,327.49,offer,Offer rate lower; offer rate recommended
+1337,279,1901,400.45,417.35,400.45,offer,Offer rate lower; offer rate recommended
+1338,279,1902,1766.10,1908.68,1766.10,offer,Offer rate lower; offer rate recommended
+1339,279,1903,838.49,896.88,838.49,offer,Offer rate lower; offer rate recommended
+1340,279,1904,311.33,339.25,311.33,offer,Offer rate lower; offer rate recommended
+1341,279,1905,5914.17,6599.90,5914.17,offer,Offer rate lower; offer rate recommended
+1342,279,1906,8270.59,8798.50,8270.59,offer,Offer rate lower; offer rate recommended
+1343,279,1907,7891.01,8404.53,7891.01,offer,Offer rate lower; offer rate recommended
+1344,279,1908,1166.07,1257.08,1166.07,offer,Offer rate lower; offer rate recommended
+1345,279,1909,302.58,317.74,302.58,offer,Offer rate lower; offer rate recommended
+1346,282,1910,758.36,832.54,758.36,offer,Offer rate lower; offer rate recommended
+1347,282,1911,418.14,466.67,418.14,offer,Offer rate lower; offer rate recommended
+1348,282,1912,8145.28,8496.17,8145.28,offer,Offer rate lower; offer rate recommended
+1349,282,1913,149510.32,166418.43,149510.32,offer,Offer rate lower; offer rate recommended
+1350,282,1914,1919.75,1996.83,1919.75,offer,Offer rate lower; offer rate recommended
+1351,282,1915,861.12,960.53,861.12,offer,Offer rate lower; offer rate recommended
+1352,282,1916,8063.86,8346.82,8063.86,offer,Offer rate lower; offer rate recommended
+1353,282,1917,309.69,338.39,309.69,offer,Offer rate lower; offer rate recommended
+1354,282,1918,69817.55,75429.51,69817.55,offer,Offer rate lower; offer rate recommended
+1355,282,1919,791.21,875.13,791.21,offer,Offer rate lower; offer rate recommended
+1356,282,1920,306.02,317.74,306.02,offer,Offer rate lower; offer rate recommended
+1357,282,1921,430.41,476.86,430.41,offer,Offer rate lower; offer rate recommended
+1358,282,1922,7231.23,7661.01,7231.23,offer,Offer rate lower; offer rate recommended
+1359,282,1923,357.23,406.68,357.23,offer,Offer rate lower; offer rate recommended
+1360,282,1924,6571.34,7081.18,6571.34,offer,Offer rate lower; offer rate recommended
+1361,282,1925,161270.68,170674.87,161270.68,offer,Offer rate lower; offer rate recommended
+1362,282,1926,10309.15,11206.82,10309.15,offer,Offer rate lower; offer rate recommended
+1363,282,1927,80656.85,86190.27,80656.85,offer,Offer rate lower; offer rate recommended
+1364,282,1928,9136.61,9644.90,9136.61,offer,Offer rate lower; offer rate recommended
+1365,282,1929,1927.89,2089.63,1927.89,offer,Offer rate lower; offer rate recommended
+1366,285,1937,431382.71,444724.44,431382.71,offer,Offer rate lower; offer rate recommended
+1367,285,1938,1204.06,1231.15,1204.06,offer,Offer rate lower; offer rate recommended
+1368,285,1939,1021.04,1084.37,1021.04,offer,Offer rate lower; offer rate recommended
+1369,285,1940,956.31,995.64,956.31,offer,Offer rate lower; offer rate recommended
+1370,285,1941,64987.46,72120.14,64987.46,offer,Offer rate lower; offer rate recommended
+1371,285,1942,476921.68,501284.09,476921.68,offer,Offer rate lower; offer rate recommended
+1372,285,1943,2119879.57,2261204.87,2119879.57,offer,Offer rate lower; offer rate recommended
+1373,288,1944,1426.07,1491.24,1426.07,offer,Offer rate lower; offer rate recommended
+1374,288,1945,302471.42,305218.39,302471.42,offer,Offer rate lower; offer rate recommended
+1375,288,1946,266828.20,269441.79,266828.20,offer,Offer rate lower; offer rate recommended
+1376,288,1947,269560.63,290255.87,269560.63,offer,Offer rate lower; offer rate recommended
+1377,288,1948,924.56,981.69,924.56,offer,Offer rate lower; offer rate recommended
+1378,288,1949,1110.64,1105.00,1105.00,base_estimate,Base estimate rate lower; base estimate rate recommended
+1379,293,1983,167827.42,183297.75,167827.42,offer,Offer rate lower; offer rate recommended
+1380,293,1984,190515.58,202160.00,190515.58,offer,Offer rate lower; offer rate recommended
+1381,293,1985,1192.96,1247.87,1192.96,offer,Offer rate lower; offer rate recommended
+1382,293,1986,954.02,1048.72,954.02,offer,Offer rate lower; offer rate recommended
+1383,293,1987,398195.62,414960.00,398195.62,offer,Offer rate lower; offer rate recommended
+1384,293,1988,243536.83,255360.00,243536.83,offer,Offer rate lower; offer rate recommended
+1385,293,1989,436313.30,474459.87,436313.30,offer,Offer rate lower; offer rate recommended
+1386,293,1990,459261.52,471424.27,459261.52,offer,Offer rate lower; offer rate recommended
+1387,293,1991,1618512.00,1680000.00,1618512.00,offer,Offer rate lower; offer rate recommended
+1388,293,1992,258722.05,275500.00,258722.05,offer,Offer rate lower; offer rate recommended
+1389,293,1993,785750.00,875000.00,785750.00,offer,Offer rate lower; offer rate recommended
+1390,293,1994,912968.00,980000.00,912968.00,offer,Offer rate lower; offer rate recommended
+1391,296,1995,752237.50,875000.00,752237.50,offer,Offer rate lower; offer rate recommended
+1392,296,1996,225559.49,255360.00,225559.49,offer,Offer rate lower; offer rate recommended
+1393,296,1997,407228.91,474459.87,407228.91,offer,Offer rate lower; offer rate recommended
+1394,296,1998,1449504.00,1680000.00,1449504.00,offer,Offer rate lower; offer rate recommended
+1395,296,1999,1105.54,1216.62,1105.54,offer,Offer rate lower; offer rate recommended
+1396,296,2000,1039.86,1146.23,1039.86,offer,Offer rate lower; offer rate recommended
+1397,300,2015,658.80,662.51,658.80,offer,Offer rate lower; offer rate recommended
+1398,300,2016,952.87,967.97,952.87,offer,Offer rate lower; offer rate recommended
+1399,300,2017,2363.93,2459.61,2363.93,offer,Offer rate lower; offer rate recommended
+1400,300,2018,306.52,308.40,306.52,offer,Offer rate lower; offer rate recommended
+1401,300,2019,369.37,383.56,369.37,offer,Offer rate lower; offer rate recommended
+1402,300,2020,329.44,342.52,329.44,offer,Offer rate lower; offer rate recommended
+1403,300,2021,102773.83,113436.90,102773.83,offer,Offer rate lower; offer rate recommended
+1404,300,2022,372.33,392.79,372.33,offer,Offer rate lower; offer rate recommended
+1405,300,2023,388.52,427.60,388.52,offer,Offer rate lower; offer rate recommended
+1406,300,2024,104032.25,105072.47,104032.25,offer,Offer rate lower; offer rate recommended
+1407,300,2025,9816.77,10841.27,9816.77,offer,Offer rate lower; offer rate recommended
+1408,300,2026,278.09,297.80,278.09,offer,Offer rate lower; offer rate recommended
+1409,300,2027,506.08,506.43,506.08,offer,Offer rate lower; offer rate recommended
+1410,300,2028,7045.45,7187.77,7045.45,offer,Offer rate lower; offer rate recommended
+1411,300,2029,12534.39,12833.41,12534.39,offer,Offer rate lower; offer rate recommended
+1412,300,2030,2137.30,2197.96,2137.30,offer,Offer rate lower; offer rate recommended
+1413,303,2031,383.58,430.99,383.58,offer,Offer rate lower; offer rate recommended
+1414,303,2032,846.06,995.37,846.06,offer,Offer rate lower; offer rate recommended
+1415,303,2033,5375.76,6122.04,5375.76,offer,Offer rate lower; offer rate recommended
+1416,303,2034,145073.64,170674.87,145073.64,offer,Offer rate lower; offer rate recommended
+1417,303,2035,443.53,506.43,443.53,offer,Offer rate lower; offer rate recommended
+1418,303,2036,2401.19,2627.41,2401.19,offer,Offer rate lower; offer rate recommended
+1419,303,2037,10525.52,12382.96,10525.52,offer,Offer rate lower; offer rate recommended
+1420,303,2038,460.07,522.39,460.07,offer,Offer rate lower; offer rate recommended
+1421,303,2039,320.21,372.68,320.21,offer,Offer rate lower; offer rate recommended
+1422,303,2040,771.14,896.88,771.14,offer,Offer rate lower; offer rate recommended
+1423,303,2041,2493.61,2790.83,2493.61,offer,Offer rate lower; offer rate recommended
+1424,303,2042,69668.79,77169.68,69668.79,offer,Offer rate lower; offer rate recommended
+1425,303,2043,272.13,297.80,272.13,offer,Offer rate lower; offer rate recommended
+1426,303,2044,7579.03,8798.50,7579.03,offer,Offer rate lower; offer rate recommended
+1427,303,2045,1868.27,2197.96,1868.27,offer,Offer rate lower; offer rate recommended
+1428,303,2046,75485.44,86190.27,75485.44,offer,Offer rate lower; offer rate recommended
+1429,303,2047,853.24,960.53,853.24,offer,Offer rate lower; offer rate recommended
+1430,303,2048,1801.14,1996.83,1801.14,offer,Offer rate lower; offer rate recommended
+1431,303,2049,61714.30,68313.37,61714.30,offer,Offer rate lower; offer rate recommended
+1432,303,2050,2245.38,2459.61,2245.38,offer,Offer rate lower; offer rate recommended
+1433,303,2051,1776.19,2089.63,1776.19,offer,Offer rate lower; offer rate recommended
+1434,307,2067,1531152.00,1680000.00,1531152.00,offer,Offer rate lower; offer rate recommended
+1435,307,2068,304153.81,323499.05,304153.81,offer,Offer rate lower; offer rate recommended
+1436,307,2069,289.28,315.02,289.28,offer,Offer rate lower; offer rate recommended
+1437,307,2070,457613.14,470940.76,457613.14,offer,Offer rate lower; offer rate recommended
+1438,307,2071,1103.19,1152.04,1103.19,offer,Offer rate lower; offer rate recommended
+1439,307,2072,1159853.77,1226450.00,1159853.77,offer,Offer rate lower; offer rate recommended
+1440,311,2105,959.16,1073.61,959.16,offer,Offer rate lower; offer rate recommended
+1441,311,2106,250.81,280.61,250.81,offer,Offer rate lower; offer rate recommended
+1442,311,2107,390.82,432.85,390.82,offer,Offer rate lower; offer rate recommended
+1443,311,2108,8178.56,9038.08,8178.56,offer,Offer rate lower; offer rate recommended
+1444,311,2109,5353.43,5970.81,5353.43,offer,Offer rate lower; offer rate recommended
+1445,311,2110,558.37,623.32,558.37,offer,Offer rate lower; offer rate recommended
+1446,311,2111,11240.38,11627.58,11240.38,offer,Offer rate lower; offer rate recommended
+1447,311,2112,10906.59,11646.12,10906.59,offer,Offer rate lower; offer rate recommended
+1448,311,2113,6083.73,6452.83,6083.73,offer,Offer rate lower; offer rate recommended
+1449,311,2114,332.04,364.24,332.04,offer,Offer rate lower; offer rate recommended
+1450,311,2115,103197.26,115951.98,103197.26,offer,Offer rate lower; offer rate recommended
+1451,311,2116,674.14,691.43,674.14,offer,Offer rate lower; offer rate recommended
+1452,311,2117,362.99,407.95,362.99,offer,Offer rate lower; offer rate recommended
+1453,314,2118,133453.16,144351.71,133453.16,offer,Offer rate lower; offer rate recommended
+1454,314,2119,876.74,948.03,876.74,offer,Offer rate lower; offer rate recommended
+1455,314,2120,620.27,698.11,620.27,offer,Offer rate lower; offer rate recommended
+1456,314,2121,8349.36,8999.10,8349.36,offer,Offer rate lower; offer rate recommended
+1457,314,2122,1710.74,1818.58,1710.74,offer,Offer rate lower; offer rate recommended
+1458,314,2123,776.05,807.54,776.05,offer,Offer rate lower; offer rate recommended
+1459,314,2124,2269.48,2412.03,2269.48,offer,Offer rate lower; offer rate recommended
+1460,314,2125,2273.35,2445.51,2273.35,offer,Offer rate lower; offer rate recommended
+1461,314,2126,7196.07,8034.91,7196.07,offer,Offer rate lower; offer rate recommended
+1462,314,2127,933.41,1056.97,933.41,offer,Offer rate lower; offer rate recommended
+1463,314,2128,550.53,590.38,550.53,offer,Offer rate lower; offer rate recommended
+1464,314,2129,292.79,314.29,292.79,offer,Offer rate lower; offer rate recommended
+1465,314,2130,266.97,280.61,266.97,offer,Offer rate lower; offer rate recommended
+1466,314,2131,8332.79,9104.88,8332.79,offer,Offer rate lower; offer rate recommended
+1467,314,2132,431.46,484.79,431.46,offer,Offer rate lower; offer rate recommended
+1468,314,2133,2450.84,2738.98,2450.84,offer,Offer rate lower; offer rate recommended
+1469,314,2134,5481.20,5970.81,5481.20,offer,Offer rate lower; offer rate recommended
+1470,314,2135,368.30,407.95,368.30,offer,Offer rate lower; offer rate recommended
+1471,314,2136,689.76,774.40,689.76,offer,Offer rate lower; offer rate recommended
+1472,317,2137,326.46,348.45,326.46,offer,Offer rate lower; offer rate recommended
+1473,317,2138,10711.33,11627.58,10711.33,offer,Offer rate lower; offer rate recommended
+1474,317,2139,5715.35,6283.37,5715.35,offer,Offer rate lower; offer rate recommended
+1475,317,2140,664.88,765.64,664.88,offer,Offer rate lower; offer rate recommended
+1476,317,2141,8077.33,9038.08,8077.33,offer,Offer rate lower; offer rate recommended
+1477,317,2142,386.08,407.95,386.08,offer,Offer rate lower; offer rate recommended
+1478,317,2143,2238.13,2445.51,2238.13,offer,Offer rate lower; offer rate recommended
+1479,317,2144,2101.06,2308.86,2101.06,offer,Offer rate lower; offer rate recommended
+1480,317,2145,691.15,803.76,691.15,offer,Offer rate lower; offer rate recommended
+1481,317,2146,800.97,904.44,800.97,offer,Offer rate lower; offer rate recommended
+1482,317,2147,6346.18,7045.83,6346.18,offer,Offer rate lower; offer rate recommended
+1483,317,2148,359.64,393.22,359.64,offer,Offer rate lower; offer rate recommended
+1484,317,2149,267.64,286.55,267.64,offer,Offer rate lower; offer rate recommended
+1485,317,2150,7058.58,7860.33,7058.58,offer,Offer rate lower; offer rate recommended
+1486,317,2151,602.53,683.61,602.53,offer,Offer rate lower; offer rate recommended
+1487,317,2152,9172.36,10398.32,9172.36,offer,Offer rate lower; offer rate recommended
+1488,317,2153,606.73,698.11,606.73,offer,Offer rate lower; offer rate recommended
+1489,317,2154,6973.23,8017.05,6973.23,offer,Offer rate lower; offer rate recommended
+1490,317,2155,522.01,590.38,522.01,offer,Offer rate lower; offer rate recommended
+1491,317,2156,747.62,807.54,747.62,offer,Offer rate lower; offer rate recommended
+1492,317,2157,2004.11,2241.73,2004.11,offer,Offer rate lower; offer rate recommended
+1493,320,2158,413802.44,446533.33,413802.44,offer,Offer rate lower; offer rate recommended
+1494,320,2159,295.12,325.06,295.12,offer,Offer rate lower; offer rate recommended
+1495,320,2160,338231.72,390567.81,338231.72,offer,Offer rate lower; offer rate recommended
+1496,320,2161,402667.44,436779.95,402667.44,offer,Offer rate lower; offer rate recommended
+1497,320,2162,481482.92,506344.43,481482.92,offer,Offer rate lower; offer rate recommended
+1498,320,2163,393.09,445.18,393.09,offer,Offer rate lower; offer rate recommended
+1499,323,2164,187254.84,190531.99,187254.84,offer,Offer rate lower; offer rate recommended
+1500,323,2165,10039.08,10481.39,10039.08,offer,Offer rate lower; offer rate recommended
+1501,323,2166,2210.79,2415.90,2210.79,offer,Offer rate lower; offer rate recommended
+1502,323,2167,969.33,991.74,969.33,offer,Offer rate lower; offer rate recommended
+1503,323,2168,6475.74,7081.18,6475.74,offer,Offer rate lower; offer rate recommended
+1504,323,2169,11322.94,12374.80,11322.94,offer,Offer rate lower; offer rate recommended
+1505,323,2170,893.87,960.53,893.87,offer,Offer rate lower; offer rate recommended
+1506,323,2171,8092.84,8139.23,8092.84,offer,Offer rate lower; offer rate recommended
+1507,323,2172,5930.18,6064.82,5930.18,offer,Offer rate lower; offer rate recommended
+1508,323,2173,104739.93,114645.28,104739.93,offer,Offer rate lower; offer rate recommended
+1509,323,2174,740.86,745.41,740.86,offer,Offer rate lower; offer rate recommended
+1510,323,2175,6749.51,6880.23,6749.51,offer,Offer rate lower; offer rate recommended
+1511,323,2176,900.03,933.74,900.03,offer,Offer rate lower; offer rate recommended
+1512,323,2177,6873.12,7483.80,6873.12,offer,Offer rate lower; offer rate recommended
+1513,323,2178,644.66,688.15,644.66,offer,Offer rate lower; offer rate recommended
+1514,326,2179,1104.69,1197.76,1104.69,offer,Offer rate lower; offer rate recommended
+1515,326,2180,205088.90,212461.31,205088.90,offer,Offer rate lower; offer rate recommended
+1516,326,2181,1021.73,1064.30,1021.73,offer,Offer rate lower; offer rate recommended
+1517,326,2182,68261.71,72120.14,68261.71,offer,Offer rate lower; offer rate recommended
+1518,326,2183,352565.56,390567.81,352565.56,offer,Offer rate lower; offer rate recommended
+1519,329,2184,2320.83,2592.82,2320.83,offer,Offer rate lower; offer rate recommended
+1520,329,2185,1629.27,1818.58,1629.27,offer,Offer rate lower; offer rate recommended
+1521,329,2186,7659.99,8803.57,7659.99,offer,Offer rate lower; offer rate recommended
+1522,329,2187,598.71,683.61,598.71,offer,Offer rate lower; offer rate recommended
+1523,329,2188,296.18,348.45,296.18,offer,Offer rate lower; offer rate recommended
+1524,329,2189,1769.38,2036.81,1769.38,offer,Offer rate lower; offer rate recommended
+1525,329,2190,972.59,1056.36,972.59,offer,Offer rate lower; offer rate recommended
+1526,329,2191,6640.33,7742.02,6640.33,offer,Offer rate lower; offer rate recommended
+1527,329,2192,952.94,1077.99,952.94,offer,Offer rate lower; offer rate recommended
+1528,329,2193,705.79,782.04,705.79,offer,Offer rate lower; offer rate recommended
+1529,329,2194,6437.77,7045.83,6437.77,offer,Offer rate lower; offer rate recommended
+1530,329,2195,5484.91,6452.83,5484.91,offer,Offer rate lower; offer rate recommended
+1531,329,2196,82231.04,91878.26,82231.04,offer,Offer rate lower; offer rate recommended
+1532,329,2197,158579.33,176572.02,158579.33,offer,Offer rate lower; offer rate recommended
+1533,329,2198,6052.15,7037.38,6052.15,offer,Offer rate lower; offer rate recommended
+1534,329,2199,1701.31,2001.54,1701.31,offer,Offer rate lower; offer rate recommended
+1535,332,2200,145782.27,157653.58,145782.27,offer,Offer rate lower; offer rate recommended
+1536,332,2201,340.27,364.24,340.27,offer,Offer rate lower; offer rate recommended
+1537,332,2202,646.01,683.61,646.01,offer,Offer rate lower; offer rate recommended
+1538,332,2203,158596.99,176572.02,158596.99,offer,Offer rate lower; offer rate recommended
+1539,332,2204,330.53,347.05,330.53,offer,Offer rate lower; offer rate recommended
+1540,332,2205,5984.36,6865.16,5984.36,offer,Offer rate lower; offer rate recommended
+1541,332,2206,7563.75,8069.72,7563.75,offer,Offer rate lower; offer rate recommended
+1542,332,2207,5296.11,5970.81,5296.11,offer,Offer rate lower; offer rate recommended
+1543,332,2208,9834.65,10381.77,9834.65,offer,Offer rate lower; offer rate recommended
+1544,332,2209,6631.54,7045.83,6631.54,offer,Offer rate lower; offer rate recommended
+1545,332,2210,324.58,348.45,324.58,offer,Offer rate lower; offer rate recommended
+1546,332,2211,262.80,286.55,262.80,offer,Offer rate lower; offer rate recommended
+1547,332,2212,381.69,432.85,381.69,offer,Offer rate lower; offer rate recommended
+1548,332,2213,955.16,1056.36,955.16,offer,Offer rate lower; offer rate recommended
+1549,332,2214,794.91,918.55,794.91,offer,Offer rate lower; offer rate recommended
+1550,332,2215,5370.75,5795.56,5370.75,offer,Offer rate lower; offer rate recommended
+1551,332,2216,10408.34,11925.23,10408.34,offer,Offer rate lower; offer rate recommended
+1552,332,2217,7318.96,8263.47,7318.96,offer,Offer rate lower; offer rate recommended
+1553,332,2218,5557.64,6283.37,5557.64,offer,Offer rate lower; offer rate recommended
+1554,332,2219,773.45,828.28,773.45,offer,Offer rate lower; offer rate recommended
+1555,332,2220,2074.97,2308.86,2074.97,offer,Offer rate lower; offer rate recommended
+1556,332,2221,844.92,927.67,844.92,offer,Offer rate lower; offer rate recommended
+1557,336,2236,787.34,850.26,787.34,offer,Offer rate lower; offer rate recommended
+1558,336,2237,882.73,960.53,882.73,offer,Offer rate lower; offer rate recommended
+1559,336,2238,929.16,991.74,929.16,offer,Offer rate lower; offer rate recommended
+1560,336,2239,384.11,410.33,384.11,offer,Offer rate lower; offer rate recommended
+1561,336,2240,380.35,427.60,380.35,offer,Offer rate lower; offer rate recommended
+1562,336,2241,410.32,445.18,410.32,offer,Offer rate lower; offer rate recommended
+1563,336,2242,831.46,875.13,831.46,offer,Offer rate lower; offer rate recommended
+1564,336,2243,428.68,466.67,428.68,offer,Offer rate lower; offer rate recommended
+1565,336,2244,8586.46,8798.50,8586.46,offer,Offer rate lower; offer rate recommended
+1566,336,2245,888.19,981.43,888.19,offer,Offer rate lower; offer rate recommended
+1567,336,2246,7895.49,8496.17,7895.49,offer,Offer rate lower; offer rate recommended
+1568,336,2247,81518.76,86190.27,81518.76,offer,Offer rate lower; offer rate recommended
+1569,336,2248,1174.24,1257.08,1174.24,offer,Offer rate lower; offer rate recommended
+1570,336,2249,2432.90,2743.46,2432.90,offer,Offer rate lower; offer rate recommended
+1571,336,2250,154918.92,166418.43,154918.92,offer,Offer rate lower; offer rate recommended
+1572,339,2251,371781.50,390567.81,371781.50,offer,Offer rate lower; offer rate recommended
+1573,339,2252,57989.33,64763.60,57989.33,offer,Offer rate lower; offer rate recommended
+1574,339,2253,1298.09,1373.50,1298.09,offer,Offer rate lower; offer rate recommended
+1575,339,2254,311221.37,342943.66,311221.37,offer,Offer rate lower; offer rate recommended
+1576,342,2255,836.54,875.13,836.54,offer,Offer rate lower; offer rate recommended
+1577,342,2256,378.57,383.56,378.57,offer,Offer rate lower; offer rate recommended
+1578,342,2257,6015.52,6122.04,6015.52,offer,Offer rate lower; offer rate recommended
+1579,342,2258,2059.93,2197.96,2059.93,offer,Offer rate lower; offer rate recommended
+1580,342,2259,72306.73,75429.51,72306.73,offer,Offer rate lower; offer rate recommended
+1581,342,2260,1011.30,995.37,995.37,base_estimate,Base estimate rate lower; base estimate rate recommended
+1582,342,2261,1043.46,1117.91,1043.46,offer,Offer rate lower; offer rate recommended
+1583,342,2262,1757.49,1799.42,1757.49,offer,Offer rate lower; offer rate recommended
+1584,342,2263,6933.18,7081.18,6933.18,offer,Offer rate lower; offer rate recommended
+1585,342,2264,620.90,662.51,620.90,offer,Offer rate lower; offer rate recommended
+1586,342,2265,110362.76,113436.90,110362.76,offer,Offer rate lower; offer rate recommended
+1587,342,2266,8487.73,8404.53,8404.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+1588,345,2267,287.56,306.66,287.56,offer,Offer rate lower; offer rate recommended
+1589,345,2268,7277.62,7688.98,7277.62,offer,Offer rate lower; offer rate recommended
+1590,345,2269,6040.55,6491.03,6040.55,offer,Offer rate lower; offer rate recommended
+1591,345,2270,331.57,344.77,331.57,offer,Offer rate lower; offer rate recommended
+1592,345,2271,1142.14,1183.81,1142.14,offer,Offer rate lower; offer rate recommended
+1593,345,2272,8252.47,8803.57,8252.47,offer,Offer rate lower; offer rate recommended
+1594,345,2273,1641.63,1818.58,1641.63,offer,Offer rate lower; offer rate recommended
+1595,345,2274,290.40,314.29,290.40,offer,Offer rate lower; offer rate recommended
+1596,345,2275,373.63,386.14,373.63,offer,Offer rate lower; offer rate recommended
+1597,345,2276,279.33,286.55,279.33,offer,Offer rate lower; offer rate recommended
+1598,345,2277,372.87,407.95,372.87,offer,Offer rate lower; offer rate recommended
+1599,345,2278,6305.06,6452.83,6305.06,offer,Offer rate lower; offer rate recommended
+1600,349,2305,79822.71,78993.28,78993.28,base_estimate,Base estimate rate lower; base estimate rate recommended
+1601,349,2306,1425.45,1504.11,1425.45,offer,Offer rate lower; offer rate recommended
+1602,349,2307,100521.50,106203.38,100521.50,offer,Offer rate lower; offer rate recommended
+1603,349,2308,88773.32,91068.24,88773.32,offer,Offer rate lower; offer rate recommended
+1604,349,2309,1065.88,1105.00,1065.88,offer,Offer rate lower; offer rate recommended
+1605,352,2310,5872.29,5970.81,5872.29,offer,Offer rate lower; offer rate recommended
+1606,352,2311,9984.86,10683.57,9984.86,offer,Offer rate lower; offer rate recommended
+1607,352,2312,9935.59,10398.32,9935.59,offer,Offer rate lower; offer rate recommended
+1608,352,2313,145908.39,157653.58,145908.39,offer,Offer rate lower; offer rate recommended
+1609,352,2314,6096.31,6646.65,6096.31,offer,Offer rate lower; offer rate recommended
+1610,352,2315,778.74,774.40,774.40,base_estimate,Base estimate rate lower; base estimate rate recommended
+1611,352,2316,690.92,683.61,683.61,base_estimate,Base estimate rate lower; base estimate rate recommended
+1612,352,2317,9048.60,8999.10,8999.10,base_estimate,Base estimate rate lower; base estimate rate recommended
+1613,352,2318,6737.90,7158.08,6737.90,offer,Offer rate lower; offer rate recommended
+1614,352,2319,6532.16,6687.31,6532.16,offer,Offer rate lower; offer rate recommended
+1615,352,2320,2643.39,2738.98,2643.39,offer,Offer rate lower; offer rate recommended
+1616,352,2321,637.89,661.23,637.89,offer,Offer rate lower; offer rate recommended
+1617,352,2322,414.76,432.85,414.76,offer,Offer rate lower; offer rate recommended
+1618,352,2323,6918.02,6865.16,6865.16,base_estimate,Base estimate rate lower; base estimate rate recommended
+1619,355,2324,1238.16,1450.18,1238.16,offer,Offer rate lower; offer rate recommended
+1620,355,2325,1148805.34,1296473.69,1148805.34,offer,Offer rate lower; offer rate recommended
+1621,355,2326,328641.86,365360.60,328641.86,offer,Offer rate lower; offer rate recommended
+1622,355,2327,400.71,445.18,400.71,offer,Offer rate lower; offer rate recommended
+1623,355,2328,368.15,430.99,368.15,offer,Offer rate lower; offer rate recommended
+1624,355,2329,414705.54,444724.44,414705.54,offer,Offer rate lower; offer rate recommended
+1625,355,2330,340.70,397.64,340.70,offer,Offer rate lower; offer rate recommended
+1626,358,2331,1801.34,1996.83,1801.34,offer,Offer rate lower; offer rate recommended
+1627,358,2332,779.01,832.54,779.01,offer,Offer rate lower; offer rate recommended
+1628,358,2333,10026.74,11206.82,10026.74,offer,Offer rate lower; offer rate recommended
+1629,358,2334,353.15,372.68,353.15,offer,Offer rate lower; offer rate recommended
+1630,358,2335,783.95,815.09,783.95,offer,Offer rate lower; offer rate recommended
+1631,358,2336,385.05,430.99,385.05,offer,Offer rate lower; offer rate recommended
+1632,358,2337,631.90,662.51,631.90,offer,Offer rate lower; offer rate recommended
+1633,358,2338,330.79,369.02,330.79,offer,Offer rate lower; offer rate recommended
+1634,358,2339,1017.89,1101.25,1017.89,offer,Offer rate lower; offer rate recommended
+1635,358,2340,7556.77,7839.79,7556.77,offer,Offer rate lower; offer rate recommended
+1636,358,2341,8441.55,9530.94,8441.55,offer,Offer rate lower; offer rate recommended
+1637,358,2342,6276.05,7081.18,6276.05,offer,Offer rate lower; offer rate recommended
+1638,358,2343,9386.03,9710.36,9386.03,offer,Offer rate lower; offer rate recommended
+1639,361,2344,326.08,348.45,326.08,offer,Offer rate lower; offer rate recommended
+1640,361,2345,1116.33,1183.81,1116.33,offer,Offer rate lower; offer rate recommended
+1641,361,2346,1957.59,2061.05,1957.59,offer,Offer rate lower; offer rate recommended
+1642,361,2347,1824.21,2025.10,1824.21,offer,Offer rate lower; offer rate recommended
+1643,361,2348,10890.39,11627.58,10890.39,offer,Offer rate lower; offer rate recommended
+1644,361,2349,434.66,484.79,434.66,offer,Offer rate lower; offer rate recommended
+1645,361,2350,374.70,393.22,374.70,offer,Offer rate lower; offer rate recommended
+1646,361,2351,9271.20,10683.57,9271.20,offer,Offer rate lower; offer rate recommended
+1647,361,2352,257.82,280.61,257.82,offer,Offer rate lower; offer rate recommended
+1648,361,2353,452.83,495.82,452.83,offer,Offer rate lower; offer rate recommended
+1649,361,2354,68223.60,72049.42,68223.60,offer,Offer rate lower; offer rate recommended
+1650,361,2355,5293.12,5970.81,5293.12,offer,Offer rate lower; offer rate recommended
+1651,361,2356,137915.35,157653.58,137915.35,offer,Offer rate lower; offer rate recommended
+1652,361,2357,722.76,765.64,722.76,offer,Offer rate lower; offer rate recommended
+1653,361,2358,696.03,774.40,696.03,offer,Offer rate lower; offer rate recommended
+1654,364,2359,86610.50,92641.46,86610.50,offer,Offer rate lower; offer rate recommended
+1655,364,2360,1785.17,2001.54,1785.17,offer,Offer rate lower; offer rate recommended
+1656,364,2361,403.94,432.85,403.94,offer,Offer rate lower; offer rate recommended
+1657,364,2362,337.60,344.77,337.60,offer,Offer rate lower; offer rate recommended
+1658,364,2363,2318.44,2412.03,2318.44,offer,Offer rate lower; offer rate recommended
+1659,364,2364,1722.90,1826.07,1722.90,offer,Offer rate lower; offer rate recommended
+1660,364,2365,704.24,774.40,704.24,offer,Offer rate lower; offer rate recommended
+1661,364,2366,5797.04,6283.37,5797.04,offer,Offer rate lower; offer rate recommended
+1662,364,2367,2696.80,2738.98,2696.80,offer,Offer rate lower; offer rate recommended
+1663,364,2368,5994.62,6290.92,5994.62,offer,Offer rate lower; offer rate recommended
+1664,364,2369,161916.54,176572.02,161916.54,offer,Offer rate lower; offer rate recommended
+1665,364,2370,1955.95,2036.81,1955.95,offer,Offer rate lower; offer rate recommended
+1666,364,2371,2082.82,2315.02,2082.82,offer,Offer rate lower; offer rate recommended
+1667,364,2372,6154.13,6646.65,6154.13,offer,Offer rate lower; offer rate recommended
+1668,364,2373,272.70,298.82,272.70,offer,Offer rate lower; offer rate recommended
+1669,364,2374,317.40,325.50,317.40,offer,Offer rate lower; offer rate recommended
+1670,364,2375,349.71,364.24,349.71,offer,Offer rate lower; offer rate recommended
+1671,364,2376,5599.43,5970.81,5599.43,offer,Offer rate lower; offer rate recommended
+1672,364,2377,750.53,807.54,750.53,offer,Offer rate lower; offer rate recommended
+1673,370,2439,20072.61,22280.62,20072.61,offer,Offer rate lower; offer rate recommended
+1674,370,2440,19285.68,20055.82,19285.68,offer,Offer rate lower; offer rate recommended
+1675,370,2441,2238.76,2508.42,2238.76,offer,Offer rate lower; offer rate recommended
+1676,370,2442,359.79,387.62,359.79,offer,Offer rate lower; offer rate recommended
+1677,370,2443,10873.68,11293.81,10873.68,offer,Offer rate lower; offer rate recommended
+1678,370,2444,398.71,427.71,398.71,offer,Offer rate lower; offer rate recommended
+1679,370,2445,96796.58,101495.84,96796.58,offer,Offer rate lower; offer rate recommended
+1680,373,2446,474596.63,506344.43,474596.63,offer,Offer rate lower; offer rate recommended
+1681,373,2447,1057572.12,1054303.78,1054303.78,base_estimate,Base estimate rate lower; base estimate rate recommended
+1682,373,2448,477673.61,501284.09,477673.61,offer,Offer rate lower; offer rate recommended
+1683,373,2449,1780676.13,1932576.65,1780676.13,offer,Offer rate lower; offer rate recommended
+1684,373,2450,2083474.17,2261204.87,2083474.17,offer,Offer rate lower; offer rate recommended
+1685,373,2451,227252.60,242687.53,227252.60,offer,Offer rate lower; offer rate recommended
+1686,373,2452,433984.56,436779.95,433984.56,offer,Offer rate lower; offer rate recommended
+1687,377,2468,357.23,411.46,357.23,offer,Offer rate lower; offer rate recommended
+1688,377,2469,2313.39,2499.07,2313.39,offer,Offer rate lower; offer rate recommended
+1689,377,2470,6217.98,7081.18,6217.98,offer,Offer rate lower; offer rate recommended
+1690,377,2471,1796.87,2089.63,1796.87,offer,Offer rate lower; offer rate recommended
+1691,377,2472,7799.40,8404.53,7799.40,offer,Offer rate lower; offer rate recommended
+1692,377,2473,409.08,466.67,409.08,offer,Offer rate lower; offer rate recommended
+1693,377,2474,101719.19,115249.48,101719.19,offer,Offer rate lower; offer rate recommended
+1694,377,2475,1895.96,2204.35,1895.96,offer,Offer rate lower; offer rate recommended
+1695,377,2476,595.13,662.51,595.13,offer,Offer rate lower; offer rate recommended
+1696,377,2477,9511.67,11078.12,9511.67,offer,Offer rate lower; offer rate recommended
+1697,377,2478,311.60,348.47,311.60,offer,Offer rate lower; offer rate recommended
+1698,377,2479,459.48,506.43,459.48,offer,Offer rate lower; offer rate recommended
+1699,377,2480,766.59,853.66,766.59,offer,Offer rate lower; offer rate recommended
+1700,377,2481,348.78,410.33,348.78,offer,Offer rate lower; offer rate recommended
+1701,377,2482,6361.23,7483.80,6361.23,offer,Offer rate lower; offer rate recommended
+1702,377,2483,1022.66,1117.91,1022.66,offer,Offer rate lower; offer rate recommended
+1703,377,2484,312.21,339.25,312.21,offer,Offer rate lower; offer rate recommended
+1704,377,2485,360.80,423.32,360.80,offer,Offer rate lower; offer rate recommended
+1705,377,2486,9050.49,10361.18,9050.49,offer,Offer rate lower; offer rate recommended
+1706,377,2487,69306.09,77169.68,69306.09,offer,Offer rate lower; offer rate recommended
+1707,377,2488,5596.77,6122.04,5596.77,offer,Offer rate lower; offer rate recommended
+1708,377,2489,60162.88,65344.72,60162.88,offer,Offer rate lower; offer rate recommended
+1709,381,2508,1051562.59,1054303.78,1051562.59,offer,Offer rate lower; offer rate recommended
+1710,381,2509,316938.78,305218.39,305218.39,base_estimate,Base estimate rate lower; base estimate rate recommended
+1711,381,2510,404419.19,392792.53,392792.53,base_estimate,Base estimate rate lower; base estimate rate recommended
+1712,381,2511,377600.96,390567.81,377600.96,offer,Offer rate lower; offer rate recommended
+1713,381,2512,195976.86,193232.95,193232.95,base_estimate,Base estimate rate lower; base estimate rate recommended
+1714,381,2513,908.87,896.50,896.50,base_estimate,Base estimate rate lower; base estimate rate recommended
+1715,381,2514,1355.30,1331.73,1331.73,base_estimate,Base estimate rate lower; base estimate rate recommended
+1716,381,2515,359679.31,342943.66,342943.66,base_estimate,Base estimate rate lower; base estimate rate recommended
+1717,381,2516,451.72,445.18,445.18,base_estimate,Base estimate rate lower; base estimate rate recommended
+1718,381,2517,144166.22,138395.14,138395.14,base_estimate,Base estimate rate lower; base estimate rate recommended
+1719,384,2518,2096.11,2166.97,2096.11,offer,Offer rate lower; offer rate recommended
+1720,384,2519,134933.02,151866.09,134933.02,offer,Offer rate lower; offer rate recommended
+1721,384,2520,1868.97,2089.63,1868.97,offer,Offer rate lower; offer rate recommended
+1722,384,2521,11546.93,12374.80,11546.93,offer,Offer rate lower; offer rate recommended
+1723,384,2522,418.51,445.18,418.51,offer,Offer rate lower; offer rate recommended
+1724,384,2523,358.19,392.79,358.19,offer,Offer rate lower; offer rate recommended
+1725,384,2524,5798.01,6599.90,5798.01,offer,Offer rate lower; offer rate recommended
+1726,384,2525,157635.31,170674.87,157635.31,offer,Offer rate lower; offer rate recommended
+1727,384,2526,8852.54,9960.10,8852.54,offer,Offer rate lower; offer rate recommended
+1728,384,2527,379.57,430.99,379.57,offer,Offer rate lower; offer rate recommended
+1729,384,2528,1776.58,1958.10,1776.58,offer,Offer rate lower; offer rate recommended
+1730,384,2529,977.91,1101.25,977.91,offer,Offer rate lower; offer rate recommended
+1731,384,2530,7454.72,8139.23,7454.72,offer,Offer rate lower; offer rate recommended
+1732,384,2531,320.83,339.25,320.83,offer,Offer rate lower; offer rate recommended
+1733,384,2532,146414.93,166418.43,146414.93,offer,Offer rate lower; offer rate recommended
+1734,384,2533,806.52,875.13,806.52,offer,Offer rate lower; offer rate recommended
+1735,384,2534,429.94,466.67,429.94,offer,Offer rate lower; offer rate recommended
+1736,384,2535,580.16,662.51,580.16,offer,Offer rate lower; offer rate recommended
+1737,384,2536,1186.05,1257.08,1186.05,offer,Offer rate lower; offer rate recommended
+1738,387,2537,6820.98,7201.20,6820.98,offer,Offer rate lower; offer rate recommended
+1739,387,2538,7422.10,7546.62,7422.10,offer,Offer rate lower; offer rate recommended
+1740,387,2539,1785.28,2000.54,1785.28,offer,Offer rate lower; offer rate recommended
+1741,387,2540,82628.76,89784.59,82628.76,offer,Offer rate lower; offer rate recommended
+1742,387,2541,5728.02,6350.35,5728.02,offer,Offer rate lower; offer rate recommended
+1743,387,2542,811.70,894.34,811.70,offer,Offer rate lower; offer rate recommended
+1744,387,2543,402.03,441.50,402.03,offer,Offer rate lower; offer rate recommended
+1745,387,2544,12935.11,13628.82,12935.11,offer,Offer rate lower; offer rate recommended
+1746,387,2545,362.05,395.34,362.05,offer,Offer rate lower; offer rate recommended
+1747,387,2546,862.48,905.40,862.48,offer,Offer rate lower; offer rate recommended
+1748,387,2547,749.93,781.58,749.93,offer,Offer rate lower; offer rate recommended
+1749,387,2548,416.20,448.49,416.20,offer,Offer rate lower; offer rate recommended
+1750,387,2549,7988.38,8492.86,7988.38,offer,Offer rate lower; offer rate recommended
+1751,387,2550,1181.75,1309.13,1181.75,offer,Offer rate lower; offer rate recommended
+1752,387,2551,351.86,366.18,351.86,offer,Offer rate lower; offer rate recommended
+1753,387,2552,845.44,909.47,845.44,offer,Offer rate lower; offer rate recommended
+1754,390,2553,5193.37,5761.45,5193.37,offer,Offer rate lower; offer rate recommended
+1755,390,2554,6418.05,7045.83,6418.05,offer,Offer rate lower; offer rate recommended
+1756,390,2555,1606.70,1840.22,1606.70,offer,Offer rate lower; offer rate recommended
+1757,390,2556,1112.43,1183.81,1112.43,offer,Offer rate lower; offer rate recommended
+1758,390,2557,1783.41,2045.20,1783.41,offer,Offer rate lower; offer rate recommended
+1759,390,2558,1949.18,2241.73,1949.18,offer,Offer rate lower; offer rate recommended
+1760,390,2559,376.71,432.85,376.71,offer,Offer rate lower; offer rate recommended
+1761,390,2560,992.34,1056.36,992.34,offer,Offer rate lower; offer rate recommended
+1762,390,2561,147374.57,157653.58,147374.57,offer,Offer rate lower; offer rate recommended
+1763,390,2562,246.03,286.55,246.03,offer,Offer rate lower; offer rate recommended
+1764,390,2563,66364.72,72049.42,66364.72,offer,Offer rate lower; offer rate recommended
+1765,390,2564,99455.91,115337.95,99455.91,offer,Offer rate lower; offer rate recommended
+1766,390,2565,1756.54,2036.81,1756.54,offer,Offer rate lower; offer rate recommended
+1767,390,2566,8432.15,9776.41,8432.15,offer,Offer rate lower; offer rate recommended
+1768,393,2567,1066.23,925.95,925.95,base_estimate,Base estimate rate lower; base estimate rate recommended
+1769,393,2568,324.89,280.61,280.61,base_estimate,Base estimate rate lower; base estimate rate recommended
+1770,393,2569,8936.61,8017.05,8017.05,base_estimate,Base estimate rate lower; base estimate rate recommended
+1771,393,2570,484.71,432.85,432.85,base_estimate,Base estimate rate lower; base estimate rate recommended
+1772,393,2571,1058.19,948.03,948.03,base_estimate,Base estimate rate lower; base estimate rate recommended
+1773,393,2572,7885.38,7037.38,7037.38,base_estimate,Base estimate rate lower; base estimate rate recommended
+1774,393,2573,9444.47,8803.57,8803.57,base_estimate,Base estimate rate lower; base estimate rate recommended
+1775,393,2574,3039.45,2738.98,2738.98,base_estimate,Base estimate rate lower; base estimate rate recommended
+1776,393,2575,355.98,320.33,320.33,base_estimate,Base estimate rate lower; base estimate rate recommended
+1777,393,2576,84492.35,72049.42,72049.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+1778,393,2577,335.25,314.29,314.29,base_estimate,Base estimate rate lower; base estimate rate recommended
+1779,393,2578,451.71,412.07,412.07,base_estimate,Base estimate rate lower; base estimate rate recommended
+1780,393,2579,2039.17,1826.07,1826.07,base_estimate,Base estimate rate lower; base estimate rate recommended
+1781,396,2580,21939.84,24768.39,21939.84,offer,Offer rate lower; offer rate recommended
+1782,396,2581,24759.14,27822.38,24759.14,offer,Offer rate lower; offer rate recommended
+1783,396,2582,88793.02,94874.47,88793.02,offer,Offer rate lower; offer rate recommended
+1784,396,2583,13553.92,14120.14,13553.92,offer,Offer rate lower; offer rate recommended
+1785,396,2584,21293.24,21958.59,21293.24,offer,Offer rate lower; offer rate recommended
+1786,396,2585,1687.80,1740.00,1687.80,offer,Offer rate lower; offer rate recommended
+1787,396,2586,19318.33,20639.24,19318.33,offer,Offer rate lower; offer rate recommended
+1788,396,2587,464.93,477.64,464.93,offer,Offer rate lower; offer rate recommended
+1789,396,2588,175655.20,196000.00,175655.20,offer,Offer rate lower; offer rate recommended
+1790,396,2589,5943.47,6669.81,5943.47,offer,Offer rate lower; offer rate recommended
+1791,396,2590,24096.78,27194.20,27194.20,base_estimate,Credit item: higher of offer and base estimate rate recommended
+1792,399,2591,332.62,364.24,332.62,offer,Offer rate lower; offer rate recommended
+1793,399,2592,360.51,407.95,360.51,offer,Offer rate lower; offer rate recommended
+1794,399,2593,6428.62,7045.83,6428.62,offer,Offer rate lower; offer rate recommended
+1795,399,2594,1641.11,1840.22,1641.11,offer,Offer rate lower; offer rate recommended
+1796,399,2595,333.68,390.27,333.68,offer,Offer rate lower; offer rate recommended
+1797,399,2596,86652.59,99680.88,86652.59,offer,Offer rate lower; offer rate recommended
+1798,399,2597,1787.71,2045.20,1787.71,offer,Offer rate lower; offer rate recommended
+1799,399,2598,7235.39,8017.05,7235.39,offer,Offer rate lower; offer rate recommended
+1800,399,2599,2050.18,2315.02,2050.18,offer,Offer rate lower; offer rate recommended
+1801,399,2600,57719.41,64606.46,57719.41,offer,Offer rate lower; offer rate recommended
+1802,399,2601,8319.45,9205.99,8319.45,offer,Offer rate lower; offer rate recommended
+1803,399,2602,135818.56,157653.58,135818.56,offer,Offer rate lower; offer rate recommended
+1804,399,2603,5303.52,5795.56,5303.52,offer,Offer rate lower; offer rate recommended
+1805,399,2604,827.45,943.18,827.45,offer,Offer rate lower; offer rate recommended
+1806,402,2605,743.11,774.40,743.11,offer,Offer rate lower; offer rate recommended
+1807,402,2606,620.96,661.23,620.96,offer,Offer rate lower; offer rate recommended
+1808,402,2607,1739.77,1808.12,1739.77,offer,Offer rate lower; offer rate recommended
+1809,402,2608,329.78,364.24,329.78,offer,Offer rate lower; offer rate recommended
+1810,402,2609,809.11,837.07,809.11,offer,Offer rate lower; offer rate recommended
+1811,402,2610,365.49,388.70,365.49,offer,Offer rate lower; offer rate recommended
+1812,402,2611,7331.35,8263.47,7331.35,offer,Offer rate lower; offer rate recommended
+1813,402,2612,6106.18,6687.31,6106.18,offer,Offer rate lower; offer rate recommended
+1814,402,2613,5828.94,6491.03,5828.94,offer,Offer rate lower; offer rate recommended
+1815,402,2614,79213.38,88328.92,79213.38,offer,Offer rate lower; offer rate recommended
+1816,402,2615,1922.88,2001.54,1922.88,offer,Offer rate lower; offer rate recommended
+1817,402,2616,267.69,277.83,267.69,offer,Offer rate lower; offer rate recommended
+1818,402,2617,10206.66,11646.12,10206.66,offer,Offer rate lower; offer rate recommended
+1819,402,2618,276.44,311.38,276.44,offer,Offer rate lower; offer rate recommended
+1820,402,2619,130017.59,144351.71,130017.59,offer,Offer rate lower; offer rate recommended
+1821,402,2620,8775.15,9205.99,8775.15,offer,Offer rate lower; offer rate recommended
+1822,402,2621,644.00,691.43,644.00,offer,Offer rate lower; offer rate recommended
+1823,402,2622,577.94,623.32,577.94,offer,Offer rate lower; offer rate recommended
+1824,402,2623,276.92,297.70,276.92,offer,Offer rate lower; offer rate recommended
+1825,402,2624,789.55,820.14,789.55,offer,Offer rate lower; offer rate recommended
+1826,402,2625,689.46,765.64,689.46,offer,Offer rate lower; offer rate recommended
+1827,402,2626,7122.95,8034.91,7122.95,offer,Offer rate lower; offer rate recommended
+1828,405,2627,797.69,807.54,797.69,offer,Offer rate lower; offer rate recommended
+1829,405,2628,1866.13,2025.10,1866.13,offer,Offer rate lower; offer rate recommended
+1830,405,2629,776.25,782.04,776.25,offer,Offer rate lower; offer rate recommended
+1831,405,2630,308.88,314.29,308.88,offer,Offer rate lower; offer rate recommended
+1832,405,2631,1956.15,2036.81,1956.15,offer,Offer rate lower; offer rate recommended
+1833,405,2632,366.39,388.70,366.39,offer,Offer rate lower; offer rate recommended
+1834,405,2633,989.96,1056.97,989.96,offer,Offer rate lower; offer rate recommended
+1835,405,2634,73422.02,79067.44,73422.02,offer,Offer rate lower; offer rate recommended
+1836,405,2635,6570.28,6687.31,6570.28,offer,Offer rate lower; offer rate recommended
+1837,405,2636,2200.81,2308.86,2200.81,offer,Offer rate lower; offer rate recommended
+1838,405,2637,2510.15,2585.92,2510.15,offer,Offer rate lower; offer rate recommended
+1839,405,2638,605.49,623.32,605.49,offer,Offer rate lower; offer rate recommended
+1840,408,2639,869487.50,875000.00,869487.50,offer,Offer rate lower; offer rate recommended
+1841,408,2640,138067.30,133000.00,133000.00,base_estimate,Base estimate rate lower; base estimate rate recommended
+1842,408,2641,332247.72,343870.54,332247.72,offer,Offer rate lower; offer rate recommended
+1843,408,2642,1304863.00,1330000.00,1304863.00,offer,Offer rate lower; offer rate recommended
+1844,408,2643,1027.96,1048.72,1027.96,offer,Offer rate lower; offer rate recommended
+1845,408,2644,443026.90,423624.88,423624.88,base_estimate,Base estimate rate lower; base estimate rate recommended
+1846,408,2645,1334.46,1282.52,1282.52,base_estimate,Base estimate rate lower; base estimate rate recommended
+1847,411,2646,320.47,347.05,320.47,offer,Offer rate lower; offer rate recommended
+1848,411,2647,7092.98,7037.38,7037.38,base_estimate,Base estimate rate lower; base estimate rate recommended
+1849,411,2648,8909.74,9038.08,8909.74,offer,Offer rate lower; offer rate recommended
+1850,411,2649,9167.34,9776.41,9167.34,offer,Offer rate lower; offer rate recommended
+1851,411,2650,817.37,875.88,817.37,offer,Offer rate lower; offer rate recommended
+1852,411,2651,10609.20,10647.53,10609.20,offer,Offer rate lower; offer rate recommended
+1853,411,2652,2518.77,2738.98,2518.77,offer,Offer rate lower; offer rate recommended
+1854,411,2653,633.57,683.61,633.57,offer,Offer rate lower; offer rate recommended
+1855,411,2654,10476.31,10683.57,10476.31,offer,Offer rate lower; offer rate recommended
+1856,411,2655,321.69,348.45,348.45,base_estimate,As recommended by PLTC
+1857,411,2656,2367.01,2445.51,2367.01,offer,Offer rate lower; offer rate recommended
+1858,411,2657,8549.15,8803.57,8803.57,base_estimate,As recommended by PLTC
+1859,411,2658,7581.73,8263.47,7581.73,offer,Offer rate lower; offer rate recommended
+1860,411,2659,1939.25,2036.81,1939.25,offer,Offer rate lower; offer rate recommended
+1861,411,2660,850.49,925.95,850.49,offer,Offer rate lower; offer rate recommended
+1862,411,2661,854.08,846.46,846.46,base_estimate,Base estimate rate lower; base estimate rate recommended
+1863,414,2662,1090.14,1282.52,1090.14,offer,Offer rate lower; offer rate recommended
+1864,414,2663,1064.16,1146.23,1064.16,offer,Offer rate lower; offer rate recommended
+1865,414,2664,874.32,1028.61,874.32,offer,Offer rate lower; offer rate recommended
+1866,414,2665,346.76,407.95,346.76,offer,Offer rate lower; offer rate recommended
+1867,414,2666,297877.93,323499.05,297877.93,offer,Offer rate lower; offer rate recommended
+1868,414,2667,393335.70,423624.88,393335.70,offer,Offer rate lower; offer rate recommended
+1869,414,2668,961.47,1048.72,961.47,offer,Offer rate lower; offer rate recommended
+1870,414,2669,246754.68,288838.44,246754.68,offer,Offer rate lower; offer rate recommended
+1871,414,2670,880726.00,980000.00,880726.00,offer,Offer rate lower; offer rate recommended
+1872,414,2671,120192.10,133000.00,120192.10,offer,Offer rate lower; offer rate recommended
+1873,417,2672,11457.76,11925.23,11457.76,offer,Offer rate lower; offer rate recommended
+1874,417,2673,6756.59,7037.38,6756.59,offer,Offer rate lower; offer rate recommended
+1875,417,2674,847.91,918.55,847.91,offer,Offer rate lower; offer rate recommended
+1876,417,2675,7918.88,8263.47,7918.88,offer,Offer rate lower; offer rate recommended
+1877,417,2676,887.87,927.67,887.87,offer,Offer rate lower; offer rate recommended
+1878,417,2677,10026.71,10381.77,10026.71,offer,Offer rate lower; offer rate recommended
+1879,417,2678,755.06,828.28,755.06,offer,Offer rate lower; offer rate recommended
+1880,417,2679,759.95,846.46,759.95,offer,Offer rate lower; offer rate recommended
+1881,417,2680,2164.17,2241.73,2164.17,offer,Offer rate lower; offer rate recommended
+1882,417,2681,339.88,364.60,339.88,offer,Offer rate lower; offer rate recommended
+1883,417,2682,91835.99,99680.88,91835.99,offer,Offer rate lower; offer rate recommended
+1884,417,2683,107288.76,117101.90,107288.76,offer,Offer rate lower; offer rate recommended
+1885,417,2684,820.39,925.95,820.39,offer,Offer rate lower; offer rate recommended
+1886,417,2685,312.56,348.45,312.56,offer,Offer rate lower; offer rate recommended
+1887,417,2686,2445.11,2701.48,2445.11,offer,Offer rate lower; offer rate recommended
+1888,417,2687,1914.92,2061.05,1914.92,offer,Offer rate lower; offer rate recommended
+1889,417,2688,8099.10,8747.27,8747.27,base_estimate,As recommended by PLTC
+1890,417,2689,291.76,314.29,314.29,base_estimate,As recommended by PLTC
+1891,417,2690,78188.76,88328.92,78188.76,offer,Offer rate lower; offer rate recommended
+1892,417,2691,2120.17,2412.03,2120.17,offer,Offer rate lower; offer rate recommended
+1893,420,2692,572.02,590.38,572.02,offer,Offer rate lower; offer rate recommended
+1894,420,2693,250.18,269.10,250.18,offer,Offer rate lower; offer rate recommended
+1895,420,2694,67652.08,70595.93,67652.08,offer,Offer rate lower; offer rate recommended
+1896,420,2695,7553.64,8263.47,7553.64,offer,Offer rate lower; offer rate recommended
+1897,420,2696,568.65,623.32,568.65,offer,Offer rate lower; offer rate recommended
+1898,420,2697,382.87,389.97,382.87,offer,Offer rate lower; offer rate recommended
+1899,420,2698,74695.01,79067.44,74695.01,offer,Offer rate lower; offer rate recommended
+1900,420,2699,9580.65,10647.53,9580.65,offer,Offer rate lower; offer rate recommended
+1901,420,2700,771.63,846.46,771.63,offer,Offer rate lower; offer rate recommended
+1902,420,2701,5395.60,5761.45,5395.60,offer,Offer rate lower; offer rate recommended
+1903,420,2702,678.98,698.11,678.98,offer,Offer rate lower; offer rate recommended
+1904,420,2703,883.91,904.44,883.91,offer,Offer rate lower; offer rate recommended
+1905,420,2704,624.91,691.43,624.91,offer,Offer rate lower; offer rate recommended
+1906,420,2705,5800.45,6452.83,5800.45,offer,Offer rate lower; offer rate recommended
+1907,420,2706,368.99,407.95,368.99,offer,Offer rate lower; offer rate recommended
+1908,420,2707,373.18,390.27,373.18,offer,Offer rate lower; offer rate recommended
+1909,420,2708,281.85,298.82,281.85,offer,Offer rate lower; offer rate recommended
+1910,420,2709,272.00,282.60,272.00,offer,Offer rate lower; offer rate recommended
+1911,420,2710,791.71,834.35,791.71,offer,Offer rate lower; offer rate recommended
+1912,420,2711,7279.69,8069.72,7279.69,offer,Offer rate lower; offer rate recommended
+1913,420,2712,869.63,948.03,869.63,offer,Offer rate lower; offer rate recommended
+1914,420,2713,715.78,774.40,715.78,offer,Offer rate lower; offer rate recommended
+1915,423,2736,1261.04,1195.87,1195.87,base_estimate,Base estimate rate lower; base estimate rate recommended
+1916,423,2737,6577.51,6865.16,6577.51,offer,Offer rate lower; offer rate recommended
+1917,423,2738,170679.16,161673.92,161673.92,base_estimate,Base estimate rate lower; base estimate rate recommended
+1918,423,2739,902.18,904.44,902.18,offer,Offer rate lower; offer rate recommended
+1919,423,2740,1909.27,1901.10,1901.10,base_estimate,Base estimate rate lower; base estimate rate recommended
+1920,423,2741,7261.16,7158.08,7158.08,base_estimate,Base estimate rate lower; base estimate rate recommended
+1921,423,2742,329.98,344.77,329.98,offer,Offer rate lower; offer rate recommended
+1922,423,2743,59749.29,61312.77,59749.29,offer,Offer rate lower; offer rate recommended
+1923,423,2744,11640.37,11627.58,11627.58,base_estimate,Base estimate rate lower; base estimate rate recommended
+1924,423,2745,103040.13,99680.88,99680.88,base_estimate,Base estimate rate lower; base estimate rate recommended
+1925,423,2746,411.70,394.42,394.42,base_estimate,Base estimate rate lower; base estimate rate recommended
+1926,423,2747,1787.04,1840.22,1787.04,offer,Offer rate lower; offer rate recommended
+1927,423,2748,2403.20,2445.51,2403.20,offer,Offer rate lower; offer rate recommended
+1928,423,2749,89529.05,87997.89,87997.89,base_estimate,Base estimate rate lower; base estimate rate recommended
+1929,423,2750,10304.94,10381.77,10304.94,offer,Offer rate lower; offer rate recommended
+1930,423,2751,796.40,807.54,796.40,offer,Offer rate lower; offer rate recommended
+1931,423,2752,9725.57,9776.41,9725.57,offer,Offer rate lower; offer rate recommended
+1932,423,2753,5916.43,5761.45,5761.45,base_estimate,Base estimate rate lower; base estimate rate recommended
+1933,423,2754,7877.66,8069.72,7877.66,offer,Offer rate lower; offer rate recommended
+1934,423,2755,1757.59,1826.07,1757.59,offer,Offer rate lower; offer rate recommended
+1935,423,2756,422.58,441.75,422.58,offer,Offer rate lower; offer rate recommended
+1936,423,2757,884.03,875.88,875.88,base_estimate,Base estimate rate lower; base estimate rate recommended
+1937,426,2758,312.65,328.00,312.65,offer,Offer rate lower; offer rate recommended
+1938,426,2759,2548.85,2701.48,2548.85,offer,Offer rate lower; offer rate recommended
+1939,426,2760,6980.96,7587.18,6980.96,offer,Offer rate lower; offer rate recommended
+1940,426,2761,386.93,424.40,386.93,offer,Offer rate lower; offer rate recommended
+1941,426,2762,136802.12,144351.71,136802.12,offer,Offer rate lower; offer rate recommended
+1942,426,2763,8859.13,9038.08,8859.13,offer,Offer rate lower; offer rate recommended
+1943,426,2764,379.87,389.97,379.87,offer,Offer rate lower; offer rate recommended
+1944,426,2765,8214.49,9045.80,8214.49,offer,Offer rate lower; offer rate recommended
+1945,426,2766,381.52,394.42,381.52,offer,Offer rate lower; offer rate recommended
+1946,426,2767,1835.16,2061.05,1835.16,offer,Offer rate lower; offer rate recommended
+1947,426,2768,57854.73,61312.77,57854.73,offer,Offer rate lower; offer rate recommended
+1948,426,2769,77130.29,79067.44,77130.29,offer,Offer rate lower; offer rate recommended
+1949,426,2770,1859.66,1901.10,1859.66,offer,Offer rate lower; offer rate recommended
+1950,426,2771,254.27,269.10,254.27,offer,Offer rate lower; offer rate recommended
+1951,426,2772,9836.73,10381.77,9836.73,offer,Offer rate lower; offer rate recommended
+1952,426,2773,758.55,820.14,758.55,offer,Offer rate lower; offer rate recommended
+1953,426,2774,7682.18,8034.91,7682.18,offer,Offer rate lower; offer rate recommended
+1954,426,2775,402.61,441.75,402.61,offer,Offer rate lower; offer rate recommended
+1955,426,2776,2311.76,2592.82,2311.76,offer,Offer rate lower; offer rate recommended

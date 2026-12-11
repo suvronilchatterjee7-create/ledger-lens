@@ -1,0 +1,309 @@
+id,name,designation,cadre,office_id,active_from,active_to
+1,Dillip Barik,Additional Chief Secretary,IAS,1,2016-05-08,
+2,Rupali Barik,FA-cum-Special Secretary,Finance,1,2022-08-02,
+3,Sanjukta Senapati,FA-cum-Additional Secretary,Finance,1,2016-06-27,
+4,Sudipta Mahapatra,Joint Secretary (Finance),Finance,1,2019-03-10,
+5,Debasish Acharya,Joint Secretary (Law),Law,1,2021-08-04,
+6,Lipika Biswal,Engineer-in-Chief (Works),Engineering,1,2023-12-03,
+7,Prakash Patnaik,Engineer-in-Chief (Procurement),Engineering,1,2022-10-30,
+8,Nirmal Samal,Engineer-in-Chief (Planning & Design),Engineering,1,2017-02-04,
+9,Bhagyashree Rout,Chief Engineer,Engineering,2,2023-11-26,
+10,Tapas Pattanayak,Superintending Engineer,Engineering,3,2021-03-24,
+11,Laxmipriya Satpathy,Executive Engineer,Engineering,4,2017-06-08,2025-09-12
+12,Soumya Pradhan,Assistant Engineer,Engineering,5,2019-08-04,
+13,Subrat Tripathy,Assistant Engineer,Engineering,5,2023-05-06,
+14,Jagannath Mishra,Assistant Engineer,Engineering,5,2019-02-22,2024-09-02
+15,Lipika Moharana,Executive Engineer,Engineering,6,2017-06-20,
+16,Ujjwal Jena,Assistant Engineer,Engineering,7,2022-12-31,
+17,Sanjukta Samal,Assistant Engineer,Engineering,7,2023-08-16,2026-05-23
+18,Ananya Patnaik,Assistant Engineer,Engineering,7,2023-10-21,
+19,Subrat Satpathy,Chief Construction Engineer,Engineering,8,2023-08-24,
+20,Chinmay Senapati,Superintending Engineer,Engineering,9,2022-12-25,2025-01-30
+21,Lipika Senapati,Executive Engineer,Engineering,10,2019-08-21,
+22,Ananya Lenka,Assistant Engineer,Engineering,11,2017-07-15,2024-11-19
+23,Gopal Sahoo,Assistant Engineer,Engineering,11,2020-12-08,
+24,Lokesh Behera,Assistant Engineer,Engineering,11,2017-10-07,2024-09-02
+25,Sanjukta Patnaik,Executive Engineer,Engineering,12,2019-10-14,2024-10-11
+26,Kalpana Dash,Assistant Engineer,Engineering,13,2021-04-01,
+27,Jagannath Mahapatra,Assistant Engineer,Engineering,13,2023-07-28,
+28,Ananya Nayak,Assistant Engineer,Engineering,13,2018-04-24,
+29,Omkar Lenka,Chief Construction Engineer,Engineering,14,2018-01-06,
+30,Gitanjali Mishra,Superintending Engineer,Engineering,15,2021-11-16,2025-01-30
+31,Sandeep Sethi,Executive Engineer,Engineering,16,2016-01-19,2024-10-11
+32,Trupti Sahoo,Assistant Engineer,Engineering,17,2020-07-13,2026-05-23
+33,Kalpana Mohanty,Assistant Engineer,Engineering,17,2021-12-19,
+34,Pratima Parida,Assistant Engineer,Engineering,17,2020-05-28,
+35,Gitanjali Majhi,Executive Engineer,Engineering,18,2019-01-26,2025-09-12
+36,Pallavi Panda,Assistant Engineer,Engineering,19,2022-08-18,2024-11-19
+37,Jagannath Samal,Assistant Engineer,Engineering,19,2018-12-20,
+38,Mrutyunjay Acharya,Assistant Engineer,Engineering,19,2021-09-07,
+39,Sandeep Acharya,Additional Chief Secretary,IAS,20,2019-09-18,
+40,Varsha Parida,FA-cum-Special Secretary,Finance,20,2016-03-18,
+41,Satyabrata Satpathy,FA-cum-Additional Secretary,Finance,20,2020-03-30,
+42,Nirmal Senapati,Joint Secretary (Finance),Finance,20,2016-05-24,
+43,Himanshu Lenka,Joint Secretary (Law),Law,20,2023-06-13,
+44,Smruti Das,Engineer-in-Chief (Works),Engineering,20,2020-10-23,
+45,Pratima Kar,Engineer-in-Chief (Procurement),Engineering,20,2018-12-23,
+46,Kishore Panda,Engineer-in-Chief (Planning & Design),Engineering,20,2019-11-21,
+47,Kalpana Samal,Chief Engineer,Engineering,21,2020-12-14,
+48,Subrat Senapati,Superintending Engineer,Engineering,22,2018-01-30,
+49,Jyotirmayee Rout,Executive Engineer,Engineering,23,2018-04-22,
+50,Rajat Tripathy,Assistant Engineer,Engineering,24,2019-05-08,
+51,Dillip Lenka,Assistant Engineer,Engineering,24,2018-01-25,
+52,Harish Sahoo,Assistant Engineer,Engineering,24,2022-01-23,
+53,Bhagyashree Jena,Executive Engineer,Engineering,25,2016-10-30,
+54,Trupti Pattanayak,Assistant Engineer,Engineering,26,2022-08-12,
+55,Smruti Hota,Assistant Engineer,Engineering,26,2018-10-15,2025-04-18
+56,Sandeep Samal,Assistant Engineer,Engineering,26,2020-06-27,2026-01-01
+57,Jagannath Biswal,Chief Construction Engineer,Engineering,27,2017-04-05,
+58,Sasmita Patnaik,Superintending Engineer,Engineering,28,2019-01-31,
+59,Rajat Behera,Executive Engineer,Engineering,29,2022-01-13,2024-10-07
+60,Prakash Jena,Assistant Engineer,Engineering,30,2018-03-01,
+61,Satyabrata Rath,Assistant Engineer,Engineering,30,2017-01-21,
+62,Jagannath Rath,Assistant Engineer,Engineering,30,2020-03-05,
+63,Kalpana Barik,Executive Engineer,Engineering,31,2017-04-19,2024-10-07
+64,Kishore Biswal,Assistant Engineer,Engineering,32,2018-07-08,
+65,Umakant Pattanayak,Assistant Engineer,Engineering,32,2019-08-09,
+66,Deepika Samal,Assistant Engineer,Engineering,32,2020-07-06,2026-01-01
+67,Lipika Majhi,Chief Construction Engineer,Engineering,33,2021-02-11,
+68,Ananya Senapati,Superintending Engineer,Engineering,34,2021-05-31,
+69,Himanshu Mishra,Executive Engineer,Engineering,35,2022-10-03,2025-09-15
+70,Satyabrata Hota,Assistant Engineer,Engineering,36,2016-07-12,2025-04-06
+71,Chandan Acharya,Assistant Engineer,Engineering,36,2018-11-24,
+72,Tapas Tripathy,Assistant Engineer,Engineering,36,2016-01-04,
+73,Bikash Behera,Executive Engineer,Engineering,37,2016-01-28,2025-09-15
+74,Subrat Swain,Assistant Engineer,Engineering,38,2017-09-12,2025-04-06
+75,Varsha Patnaik,Assistant Engineer,Engineering,38,2020-10-13,
+76,Sandeep Moharana,Assistant Engineer,Engineering,38,2023-02-26,2025-04-18
+77,Himanshu Dash,Additional Chief Secretary,IAS,39,2022-03-10,
+78,Madhusmita Senapati,FA-cum-Special Secretary,Finance,39,2021-03-03,
+79,Chinmay Satpathy,FA-cum-Additional Secretary,Finance,39,2022-03-23,
+80,Pratima Hota,Joint Secretary (Finance),Finance,39,2017-05-17,
+81,Deepika Satpathy,Joint Secretary (Law),Law,39,2022-09-19,
+82,Subrat Pattanayak,Engineer-in-Chief (Works),Engineering,39,2023-02-14,
+83,Manas Biswal,Engineer-in-Chief (Procurement),Engineering,39,2016-10-04,
+84,Kishore Barik,Engineer-in-Chief (Planning & Design),Engineering,39,2019-10-05,
+85,Rupali Rout,Chief Engineer,Engineering,40,2022-08-22,
+86,Bikash Mishra,Superintending Engineer,Engineering,41,2019-10-23,
+87,Omkar Patnaik,Executive Engineer,Engineering,42,2022-09-21,2026-03-08
+88,Hemant Acharya,Assistant Engineer,Engineering,43,2023-06-26,2024-08-25
+89,Lokesh Lenka,Assistant Engineer,Engineering,43,2019-10-18,
+90,Bhagyashree Lenka,Assistant Engineer,Engineering,43,2016-06-22,2024-10-21
+91,Jagannath Pradhan,Executive Engineer,Engineering,44,2018-09-20,2026-03-08
+92,Jagannath Swain,Assistant Engineer,Engineering,45,2017-09-20,2024-10-21
+93,Kalpana Pattanayak,Assistant Engineer,Engineering,45,2019-10-17,2025-05-25
+94,Satyabrata Rout,Assistant Engineer,Engineering,45,2020-09-07,
+95,Arpita Pattanayak,Chief Construction Engineer,Engineering,46,2019-09-17,
+96,Laxmipriya Kar,Superintending Engineer,Engineering,47,2017-07-25,
+97,Sasmita Hota,Executive Engineer,Engineering,48,2018-05-30,
+98,Gitanjali Rout,Assistant Engineer,Engineering,49,2021-06-08,
+99,Priyanka Tripathy,Assistant Engineer,Engineering,49,2016-03-19,
+100,Sudipta Moharana,Assistant Engineer,Engineering,49,2017-09-17,2026-03-19
+101,Lipika Sahoo,Executive Engineer,Engineering,50,2023-02-20,
+102,Rupali Moharana,Assistant Engineer,Engineering,51,2016-10-16,2025-09-18
+103,Kalpana Panda,Assistant Engineer,Engineering,51,2019-04-26,2024-08-25
+104,Mrutyunjay Pradhan,Assistant Engineer,Engineering,51,2017-08-27,2026-03-19
+105,Yashwant Patnaik,Chief Construction Engineer,Engineering,52,2016-11-01,
+106,Niharika Hota,Superintending Engineer,Engineering,53,2019-05-20,
+107,Laxmipriya Moharana,Executive Engineer,Engineering,54,2020-03-03,
+108,Abhijit Rout,Assistant Engineer,Engineering,55,2017-05-29,2026-01-07
+109,Ujjwal Lenka,Assistant Engineer,Engineering,55,2016-08-15,
+110,Soumya Nayak,Assistant Engineer,Engineering,55,2017-01-28,2026-01-07
+111,Satyabrata Moharana,Executive Engineer,Engineering,56,2021-03-18,
+112,Ujjwal Behera,Assistant Engineer,Engineering,57,2022-11-18,2025-05-25
+113,Tushar Das,Assistant Engineer,Engineering,57,2017-06-10,
+114,Ujjwal Pattanayak,Assistant Engineer,Engineering,57,2018-07-25,2025-09-18
+115,Yashwant Acharya,Additional Chief Secretary,IAS,58,2018-10-01,
+116,Tushar Behera,FA-cum-Special Secretary,Finance,58,2018-11-20,
+117,Nirmal Sethi,FA-cum-Additional Secretary,Finance,58,2017-12-14,
+118,Bijay Mahapatra,Joint Secretary (Finance),Finance,58,2016-06-10,
+119,Aditya Mishra,Joint Secretary (Law),Law,58,2020-03-14,
+120,Satyabrata Pradhan,Engineer-in-Chief (Works),Engineering,58,2018-11-10,
+121,Tapas Senapati,Engineer-in-Chief (Procurement),Engineering,58,2018-09-27,
+122,Laxmipriya Panda,Engineer-in-Chief (Planning & Design),Engineering,58,2018-02-12,
+123,Gopal Swain,Chief Engineer,Engineering,59,2023-06-08,
+124,Pratima Tripathy,Superintending Engineer,Engineering,60,2020-11-18,
+125,Ashok Samal,Executive Engineer,Engineering,61,2019-05-08,2024-11-21
+126,Omkar Senapati,Assistant Engineer,Engineering,62,2017-08-23,2025-02-03
+127,Dillip Panda,Assistant Engineer,Engineering,62,2022-05-29,2025-03-15
+128,Lokesh Swain,Assistant Engineer,Engineering,62,2023-02-08,2026-01-05
+129,Ananya Swain,Executive Engineer,Engineering,63,2016-04-04,2026-04-18
+130,Satyabrata Acharya,Assistant Engineer,Engineering,64,2023-06-09,2025-10-25
+131,Dillip Parida,Assistant Engineer,Engineering,64,2021-08-05,2026-01-05
+132,Lipika Behera,Assistant Engineer,Engineering,64,2016-10-18,
+133,Omkar Dash,Chief Construction Engineer,Engineering,65,2022-01-09,
+134,Tushar Acharya,Superintending Engineer,Engineering,66,2016-11-09,
+135,Ipsita Rath,Executive Engineer,Engineering,67,2016-05-28,2024-10-02
+136,Chinmay Tripathy,Assistant Engineer,Engineering,68,2016-12-02,
+137,Ujjwal Moharana,Assistant Engineer,Engineering,68,2019-09-05,2025-10-25
+138,Tapas Jena,Assistant Engineer,Engineering,68,2020-12-15,
+139,Pratima Majhi,Executive Engineer,Engineering,69,2019-04-05,2026-04-18
+140,Ashok Jena,Assistant Engineer,Engineering,70,2016-12-22,
+141,Abhijit Parida,Assistant Engineer,Engineering,70,2017-08-04,
+142,Mrutyunjay Das,Assistant Engineer,Engineering,70,2022-10-26,
+143,Chinmay Mahapatra,Chief Construction Engineer,Engineering,71,2023-09-13,
+144,Tapas Panda,Superintending Engineer,Engineering,72,2022-01-12,
+145,Smruti Panda,Executive Engineer,Engineering,73,2016-10-29,2024-11-21
+146,Tushar Mahapatra,Assistant Engineer,Engineering,74,2022-07-23,
+147,Jyotirmayee Rath,Assistant Engineer,Engineering,74,2021-07-14,2025-02-03
+148,Pallavi Mohanty,Assistant Engineer,Engineering,74,2020-03-17,2025-11-26
+149,Abhijit Behera,Executive Engineer,Engineering,75,2017-02-22,2024-10-02
+150,Kalpana Patnaik,Assistant Engineer,Engineering,76,2023-12-22,2025-11-26
+151,Ujjwal Dash,Assistant Engineer,Engineering,76,2019-07-17,
+152,Hemant Parida,Assistant Engineer,Engineering,76,2016-05-09,2025-03-15
+153,Varsha Jena,Additional Chief Secretary,IAS,77,2017-09-05,
+154,Arpita Moharana,FA-cum-Special Secretary,Finance,77,2019-03-18,
+155,Bikash Acharya,FA-cum-Additional Secretary,Finance,77,2016-07-01,
+156,Pallavi Sahoo,Joint Secretary (Finance),Finance,77,2018-08-04,
+157,Manas Rath,Joint Secretary (Law),Law,77,2019-09-30,
+158,Sasmita Senapati,Engineer-in-Chief (Works),Engineering,77,2023-08-03,
+159,Ujjwal Barik,Engineer-in-Chief (Procurement),Engineering,77,2016-09-09,
+160,Priyanka Acharya,Engineer-in-Chief (Planning & Design),Engineering,77,2020-08-12,
+161,Sasmita Behera,Chief Engineer,Engineering,78,2023-04-29,
+162,Nirmal Biswal,Superintending Engineer,Engineering,79,2022-06-13,
+163,Arpita Pradhan,Executive Engineer,Engineering,80,2023-05-26,2025-10-10
+164,Subrat Pradhan,Assistant Engineer,Engineering,81,2017-05-12,2025-10-09
+165,Madhusmita Nayak,Assistant Engineer,Engineering,81,2022-05-30,
+166,Ashok Mohanty,Assistant Engineer,Engineering,81,2023-10-30,2026-05-20
+167,Ananya Sahoo,Executive Engineer,Engineering,82,2018-08-10,2025-10-10
+168,Rajat Hota,Assistant Engineer,Engineering,83,2019-12-28,
+169,Ashok Patnaik,Assistant Engineer,Engineering,83,2020-03-31,2024-10-17
+170,Ashok Behera,Assistant Engineer,Engineering,83,2019-12-13,2024-10-17
+171,Trupti Barik,Chief Construction Engineer,Engineering,84,2018-04-26,
+172,Yashwant Mohanty,Superintending Engineer,Engineering,85,2023-10-07,
+173,Tushar Barik,Executive Engineer,Engineering,86,2023-08-26,2024-09-05
+174,Himanshu Sahoo,Assistant Engineer,Engineering,87,2019-01-17,2025-12-01
+175,Satyabrata Barik,Assistant Engineer,Engineering,87,2022-06-11,2026-05-20
+176,Yashwant Sethi,Assistant Engineer,Engineering,87,2019-03-07,
+177,Chinmay Behera,Executive Engineer,Engineering,88,2022-05-11,
+178,Kalpana Majhi,Assistant Engineer,Engineering,89,2020-09-04,
+179,Prakash Lenka,Assistant Engineer,Engineering,89,2019-10-05,2025-12-01
+180,Rajat Biswal,Assistant Engineer,Engineering,89,2017-01-09,
+181,Laxmipriya Rout,Chief Construction Engineer,Engineering,90,2021-03-27,
+182,Himanshu Rout,Superintending Engineer,Engineering,91,2018-07-27,
+183,Dillip Samal,Executive Engineer,Engineering,92,2017-09-25,2024-09-05
+184,Arpita Acharya,Assistant Engineer,Engineering,93,2017-07-18,
+185,Sanjukta Kar,Assistant Engineer,Engineering,93,2023-11-09,
+186,Manas Samal,Assistant Engineer,Engineering,93,2016-10-28,2026-05-13
+187,Sanjukta Parida,Executive Engineer,Engineering,94,2022-05-22,
+188,Smruti Patnaik,Assistant Engineer,Engineering,95,2022-12-05,2026-05-13
+189,Madhusmita Sahoo,Assistant Engineer,Engineering,95,2016-03-31,
+190,Bikash Mahapatra,Assistant Engineer,Engineering,95,2020-09-18,2025-10-09
+191,Priyanka Samal,Additional Chief Secretary,IAS,96,2020-08-14,
+192,Pallavi Rout,FA-cum-Special Secretary,Finance,96,2018-11-14,
+193,Lokesh Mishra,FA-cum-Additional Secretary,Finance,96,2021-05-02,
+194,Gopal Kar,Joint Secretary (Finance),Finance,96,2019-04-09,
+195,Abhijit Majhi,Joint Secretary (Law),Law,96,2019-07-08,
+196,Niharika Patnaik,Engineer-in-Chief (Works),Engineering,96,2019-06-14,
+197,Pratima Barik,Engineer-in-Chief (Procurement),Engineering,96,2022-05-28,
+198,Subrat Mishra,Engineer-in-Chief (Planning & Design),Engineering,96,2021-01-24,
+199,Himanshu Sethi,Chief Engineer,Engineering,97,2019-01-12,
+200,Prakash Satpathy,Superintending Engineer,Engineering,98,2023-06-01,
+201,Laxmipriya Rath,Executive Engineer,Engineering,99,2022-06-01,
+202,Gopal Satpathy,Assistant Engineer,Engineering,100,2023-06-18,
+203,Priyanka Jena,Assistant Engineer,Engineering,100,2021-11-04,2025-02-20
+204,Manas Sahoo,Assistant Engineer,Engineering,100,2019-02-17,
+205,Deepika Patnaik,Executive Engineer,Engineering,101,2022-03-08,
+206,Umakant Rout,Assistant Engineer,Engineering,102,2018-08-20,
+207,Dillip Rath,Assistant Engineer,Engineering,102,2018-03-02,
+208,Himanshu Samal,Assistant Engineer,Engineering,102,2019-08-10,2025-04-27
+209,Jagannath Mohanty,Chief Construction Engineer,Engineering,103,2023-10-03,
+210,Kishore Pradhan,Superintending Engineer,Engineering,104,2020-07-17,2024-08-08
+211,Priyanka Rout,Executive Engineer,Engineering,105,2019-01-26,2024-10-20
+212,Madhusmita Mahapatra,Assistant Engineer,Engineering,106,2019-09-11,2025-02-20
+213,Trupti Jena,Assistant Engineer,Engineering,106,2018-04-30,
+214,Yashwant Nayak,Assistant Engineer,Engineering,106,2021-04-08,2025-04-27
+215,Ranjan Nayak,Executive Engineer,Engineering,107,2018-10-20,
+216,Kishore Sethi,Assistant Engineer,Engineering,108,2020-06-07,
+217,Bijay Nayak,Assistant Engineer,Engineering,108,2018-12-16,2026-02-05
+218,Priyanka Das,Assistant Engineer,Engineering,108,2018-07-26,2025-07-16
+219,Gitanjali Samal,Chief Construction Engineer,Engineering,109,2023-10-06,
+220,Ipsita Patnaik,Superintending Engineer,Engineering,110,2018-10-07,2024-08-08
+221,Kalpana Mahapatra,Executive Engineer,Engineering,111,2016-07-25,
+222,Jyotirmayee Das,Assistant Engineer,Engineering,112,2019-01-11,
+223,Ranjan Acharya,Assistant Engineer,Engineering,112,2020-04-03,2026-02-05
+224,Manas Acharya,Assistant Engineer,Engineering,112,2016-10-03,
+225,Ranjan Satpathy,Executive Engineer,Engineering,113,2018-06-12,2024-10-20
+226,Gitanjali Parida,Assistant Engineer,Engineering,114,2017-04-30,2025-04-29
+227,Prakash Biswal,Assistant Engineer,Engineering,114,2020-01-02,2025-04-29
+228,Omkar Jena,Assistant Engineer,Engineering,114,2021-10-13,2025-07-16
+229,Bikash Mahapatra,Assistant Engineer,Engineering,81,2025-10-10,
+230,Laxmipriya Pradhan,Assistant Engineer,Engineering,95,2025-10-10,
+231,Mrutyunjay Pradhan,Assistant Engineer,Engineering,49,2026-03-20,
+232,Tushar Tripathy,Assistant Engineer,Engineering,51,2026-03-20,
+233,Rupali Moharana,Assistant Engineer,Engineering,57,2025-09-19,
+234,Niharika Pattanayak,Assistant Engineer,Engineering,51,2025-09-19,
+235,Trupti Sahoo,Assistant Engineer,Engineering,7,2026-05-24,
+236,Prakash Pradhan,Assistant Engineer,Engineering,17,2026-05-24,
+237,Dillip Samal,Executive Engineer,Engineering,86,2024-09-06,
+238,Lokesh Parida,Executive Engineer,Engineering,92,2024-09-06,
+239,Priyanka Jena,Assistant Engineer,Engineering,106,2025-02-21,
+240,Yashwant Das,Assistant Engineer,Engineering,100,2025-02-21,
+241,Kalpana Panda,Assistant Engineer,Engineering,43,2024-08-26,
+242,Chinmay Mishra,Assistant Engineer,Engineering,51,2024-08-26,
+243,Kishore Pradhan,Superintending Engineer,Engineering,110,2024-08-09,
+244,Umakant Lenka,Superintending Engineer,Engineering,104,2024-08-09,
+245,Kalpana Pattanayak,Assistant Engineer,Engineering,57,2025-05-26,
+246,Niharika Senapati,Assistant Engineer,Engineering,45,2025-05-26,
+247,Pallavi Panda,Assistant Engineer,Engineering,11,2024-11-20,
+248,Tapas Pradhan,Assistant Engineer,Engineering,19,2024-11-20,
+249,Satyabrata Hota,Assistant Engineer,Engineering,38,2025-04-07,
+250,Soumya Rath,Assistant Engineer,Engineering,36,2025-04-07,
+251,Gitanjali Parida,Assistant Engineer,Engineering,114,2025-04-30,
+252,Aditya Barik,Assistant Engineer,Engineering,114,2025-04-30,
+253,Bikash Behera,Executive Engineer,Engineering,35,2025-09-16,
+254,Chandan Lenka,Executive Engineer,Engineering,37,2025-09-16,
+255,Satyabrata Barik,Assistant Engineer,Engineering,81,2026-05-21,
+256,Soumya Sethi,Assistant Engineer,Engineering,87,2026-05-21,
+257,Jagannath Pradhan,Executive Engineer,Engineering,42,2026-03-09,
+258,Trupti Lenka,Executive Engineer,Engineering,44,2026-03-09,
+259,Dillip Panda,Assistant Engineer,Engineering,76,2025-03-16,
+260,Rajat Rath,Assistant Engineer,Engineering,62,2025-03-16,
+261,Omkar Senapati,Assistant Engineer,Engineering,74,2025-02-04,
+262,Gitanjali Moharana,Assistant Engineer,Engineering,62,2025-02-04,
+263,Abhijit Rout,Assistant Engineer,Engineering,55,2026-01-08,
+264,Nirmal Rout,Assistant Engineer,Engineering,55,2026-01-08,
+265,Lokesh Behera,Assistant Engineer,Engineering,5,2024-09-03,
+266,Ananya Pradhan,Assistant Engineer,Engineering,11,2024-09-03,
+267,Priyanka Das,Assistant Engineer,Engineering,114,2025-07-17,
+268,Ranjan Lenka,Assistant Engineer,Engineering,108,2025-07-17,
+269,Sandeep Moharana,Assistant Engineer,Engineering,26,2025-04-19,
+270,Kishore Dash,Assistant Engineer,Engineering,38,2025-04-19,
+271,Ashok Patnaik,Assistant Engineer,Engineering,83,2024-10-18,
+272,Hemant Majhi,Assistant Engineer,Engineering,83,2024-10-18,
+273,Laxmipriya Satpathy,Executive Engineer,Engineering,18,2025-09-13,
+274,Abhijit Hota,Executive Engineer,Engineering,4,2025-09-13,
+275,Chinmay Senapati,Superintending Engineer,Engineering,15,2025-01-31,
+276,Debasish Pattanayak,Superintending Engineer,Engineering,9,2025-01-31,
+277,Ranjan Satpathy,Executive Engineer,Engineering,105,2024-10-21,
+278,Manas Patnaik,Executive Engineer,Engineering,113,2024-10-21,
+279,Ananya Sahoo,Executive Engineer,Engineering,80,2025-10-11,
+280,Priyanka Behera,Executive Engineer,Engineering,82,2025-10-11,
+281,Sandeep Sethi,Executive Engineer,Engineering,12,2024-10-12,
+282,Varsha Moharana,Executive Engineer,Engineering,16,2024-10-12,
+283,Ujjwal Moharana,Assistant Engineer,Engineering,64,2025-10-26,
+284,Satyabrata Mahapatra,Assistant Engineer,Engineering,68,2025-10-26,
+285,Ipsita Rath,Executive Engineer,Engineering,75,2024-10-03,
+286,Nirmal Pattanayak,Executive Engineer,Engineering,67,2024-10-03,
+287,Yashwant Nayak,Assistant Engineer,Engineering,102,2025-04-28,
+288,Deepika Tripathy,Assistant Engineer,Engineering,106,2025-04-28,
+289,Bijay Nayak,Assistant Engineer,Engineering,112,2026-02-06,
+290,Manas Panda,Assistant Engineer,Engineering,108,2026-02-06,
+291,Ashok Samal,Executive Engineer,Engineering,73,2024-11-22,
+292,Chandan Parida,Executive Engineer,Engineering,61,2024-11-22,
+293,Lokesh Swain,Assistant Engineer,Engineering,64,2026-01-06,
+294,Debasish Sahoo,Assistant Engineer,Engineering,62,2026-01-06,
+295,Prakash Lenka,Assistant Engineer,Engineering,87,2025-12-02,
+296,Rashmi Samal,Assistant Engineer,Engineering,89,2025-12-02,
+297,Ananya Swain,Executive Engineer,Engineering,69,2026-04-19,
+298,Gopal Panda,Executive Engineer,Engineering,63,2026-04-19,
+299,Rajat Behera,Executive Engineer,Engineering,31,2024-10-08,
+300,Smruti Kar,Executive Engineer,Engineering,29,2024-10-08,
+301,Pallavi Mohanty,Assistant Engineer,Engineering,76,2025-11-27,
+302,Yashwant Satpathy,Assistant Engineer,Engineering,74,2025-11-27,
+303,Manas Samal,Assistant Engineer,Engineering,95,2026-05-14,
+304,Soumya Mohanty,Assistant Engineer,Engineering,93,2026-05-14,
+305,Sandeep Samal,Assistant Engineer,Engineering,32,2026-01-02,
+306,Laxmipriya Majhi,Assistant Engineer,Engineering,26,2026-01-02,
+307,Bhagyashree Lenka,Assistant Engineer,Engineering,45,2024-10-22,
+308,Priyanka Satpathy,Assistant Engineer,Engineering,43,2024-10-22,

@@ -1,0 +1,194 @@
+id,work_id,tender_no,mode,justification,notice_date,bid_close_date,bid_open_date,estimated_value,num_bids_received,status
+1,1,KP-WR-TEND-0001-2025,NOMINATION,Emergency nature of work: failure of hoist machinery endangers barrage safety; PSU nominated with Government approval,2025-05-07,2025-05-19,2025-05-20,134797611.21,1,awarded
+2,2,KP-WR-TEND-0002-2025,OPEN,,2025-06-30,2025-07-25,2025-07-25,15782267.99,8,awarded
+3,3,KP-WR-TEND-0003-2025,OPEN,,2025-09-19,2025-10-16,2025-10-16,26308931.18,7,awarded
+4,4,KP-WR-TEND-0004-2024,OPEN,,2024-11-18,2024-12-06,2024-12-06,16623096.40,8,awarded
+5,5,KP-WR-TEND-0005-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-01-20,2025-01-27,2025-01-27,3137157.63,4,awarded
+6,6,KP-WR-TEND-0006-2024,OPEN,,2024-06-18,2024-07-11,2024-07-12,15159860.83,8,awarded
+7,7,KP-WR-TEND-0007-2024,OPEN,,2024-06-12,2024-07-01,2024-07-01,6376276.59,7,awarded
+8,8,KP-WR-TEND-0008-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-08-04,2025-08-18,2025-08-18,4988351.59,4,awarded
+9,9,KP-WR-TEND-0009-2025,OPEN,,2025-10-22,2025-11-10,2025-11-11,8999515.26,4,awarded
+10,10,KP-WR-TEND-0010-2025,OPEN,,2025-06-02,2025-06-20,2025-06-20,16641327.59,4,awarded
+11,11,KP-WR-TEND-0011-2025,OPEN,,2025-07-28,2025-08-18,2025-08-18,17860554.59,4,awarded
+12,12,KP-WR-TEND-0012-2025,OPEN,,2025-06-16,2025-07-18,2025-07-21,26245412.67,3,cancelled
+13,13,KP-WR-TEND-0013-2025,OPEN,,2025-08-01,2025-08-27,2025-08-27,7278659.30,6,cancelled
+14,14,KP-WR-TEND-0014-2025,NOMINATION,Emergency nature of work: power supply to pump house failed; specialised electrical PSU nominated with Government approval,2025-03-31,2025-04-08,2025-04-09,9942762.46,1,awarded
+15,15,KP-WR-TEND-0015-2025,OPEN,,2025-04-28,2025-05-13,2025-05-13,6431790.41,5,awarded
+16,16,KP-WR-TEND-0016-2024,OPEN,,2024-08-12,2024-09-02,2024-09-02,16046949.47,5,awarded
+17,17,KP-WR-TEND-0017-2024,NOMINATION,Administrative convenience,2024-11-12,2024-11-20,2024-11-21,28191117.33,1,awarded
+18,18,KP-WR-TEND-0018-2024,OPEN,,2024-12-27,2025-01-17,2025-01-17,45903486.04,7,awarded
+19,19,KP-WR-TEND-0019-2024,OPEN,,2024-10-15,2024-11-12,2024-11-12,21380317.99,4,awarded
+20,20,KP-WR-TEND-0020-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-12-02,2024-12-10,2024-12-11,4867131.43,3,awarded
+21,21,KP-WR-TEND-0021-2025,OPEN,,2025-08-27,2025-09-22,2025-09-23,9025706.70,7,awarded
+22,22,KP-WR-TEND-0022-2025,NOMINATION,,2025-11-03,2025-11-13,2025-11-14,13203011.69,1,awarded
+23,23,KP-WR-TEND-0023-2025,NOMINATION,Emergency nature of work: failure of hoist machinery endangers barrage safety; PSU nominated with Government approval,2025-08-18,2025-08-27,2025-08-27,25856700.86,1,awarded
+24,24,KP-WR-TEND-0024-2025,NOMINATION,As per requirement,2025-10-16,2025-10-22,2025-10-22,14123576.91,1,awarded
+25,25,KP-WR-TEND-0025-2026,OPEN,,2026-01-07,2026-01-27,2026-01-27,9001381.35,5,awarded
+26,26,KP-WR-TEND-0026-2026,OPEN,,2026-02-09,2026-03-09,2026-03-09,31371773.73,7,awarded
+27,27,KP-WR-TEND-0027-2024,OPEN,,2024-05-31,2024-07-03,2024-07-04,24783686.58,6,awarded
+28,28,KP-WR-TEND-0028-2024,OPEN,,2024-08-08,2024-09-09,2024-09-09,147954561.78,7,awarded
+29,29,KP-WR-TEND-0029-2024,NOMINATION,Emergency nature of work: failure of hoist machinery endangers barrage safety; PSU nominated with Government approval,2024-10-14,2024-10-21,2024-10-21,62679511.16,1,awarded
+30,30,KP-WR-TEND-0030-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-11-05,2024-11-19,2024-11-20,3867512.33,4,awarded
+31,31,KP-WR-TEND-0031-2025,OPEN,,2025-04-25,2025-05-22,2025-05-22,18920162.13,3,cancelled
+32,32,KP-WR-TEND-0032-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-06-30,2025-07-10,2025-07-10,3699036.31,3,cancelled
+33,33,KP-WR-TEND-0033-2025,OPEN,,2025-04-04,2025-04-28,2025-04-28,119987729.26,8,cancelled
+34,34,KP-WR-TEND-0034-2025,OPEN,,2025-07-29,2025-08-21,2025-08-21,8157583.60,6,cancelled
+35,35,KP-WD-TEND-0001-2024,OPEN,,2024-12-12,2025-01-09,2025-01-09,5019464.99,3,awarded
+36,36,KP-WD-TEND-0002-2025,OPEN,,2025-01-06,2025-01-31,2025-01-31,11733581.48,6,awarded
+37,37,KP-WD-TEND-0003-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-02-25,2025-03-10,2025-03-11,2448781.83,5,awarded
+38,38,KP-WD-TEND-0004-2025,NOMINATION,Administrative convenience,2025-05-16,2025-05-23,2025-05-26,19833714.33,1,awarded
+39,39,KP-WD-TEND-0005-2025,OPEN,,2025-05-26,2025-06-12,2025-06-13,9593141.24,5,cancelled
+40,40,KP-WD-TEND-0006-2025,OPEN,,2025-06-30,2025-07-28,2025-07-28,6914910.69,7,cancelled
+41,41,KP-WD-TEND-0007-2025,OPEN,,2025-07-11,2025-08-07,2025-08-08,9269055.31,5,awarded
+42,42,KP-WD-TEND-0008-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-09-19,2025-10-03,2025-10-06,2441202.99,5,awarded
+43,43,KP-WD-TEND-0009-2025,OPEN,,2025-12-02,2025-12-23,2025-12-24,5357639.01,7,awarded
+44,44,KP-WD-TEND-0010-2025,OPEN,,2025-05-22,2025-05-28,2025-05-28,21835274.00,7,awarded
+45,45,KP-WD-TEND-0011-2025,OPEN,,2025-06-26,2025-07-11,2025-07-11,13225293.11,7,awarded
+46,46,KP-WD-TEND-0012-2025,OPEN,,2025-09-02,2025-09-29,2025-09-29,49445676.82,1,awarded
+47,47,KP-WD-TEND-0013-2025,OPEN,,2025-02-10,2025-03-13,2025-03-13,34199184.67,7,cancelled
+48,48,KP-WD-TEND-0014-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-05-05,2025-05-19,2025-05-19,4966500.45,4,cancelled
+49,49,KP-WD-TEND-0015-2024,OPEN,,2024-09-23,2024-10-22,2024-10-23,60916374.86,1,awarded
+50,50,KP-WD-TEND-0016-2024,OPEN,,2024-10-28,2024-11-11,2024-11-11,8199368.59,7,awarded
+51,51,KP-WD-TEND-0017-2025,NOMINATION,Emergency nature of work: power supply to pump house failed; specialised electrical PSU nominated with Government approval,2025-11-21,2025-11-26,2025-11-27,10813179.09,1,awarded
+52,52,KP-WD-TEND-0018-2026,OPEN,,2026-01-27,2026-02-23,2026-02-24,10743055.28,4,awarded
+53,53,KP-WD-TEND-0019-2024,OPEN,,2024-11-21,2024-11-25,2024-11-25,25232699.15,7,awarded
+54,54,KP-WD-TEND-0020-2025,OPEN,,2025-01-10,2025-02-03,2025-02-04,17365053.19,7,awarded
+55,55,KP-WD-TEND-0021-2025,OPEN,,2025-02-21,2025-03-17,2025-03-18,11038676.89,1,awarded
+56,56,KP-WD-TEND-0022-2024,OPEN,,2024-08-28,2024-09-24,2024-09-24,12373038.10,7,awarded
+57,57,KP-WD-TEND-0023-2024,OPEN,,2024-10-21,2024-11-11,2024-11-11,120996015.48,4,awarded
+58,58,KP-WD-TEND-0024-2025,OPEN,,2025-01-27,2025-01-31,2025-01-31,115374794.20,4,awarded
+59,59,KP-WD-TEND-0025-2025,OPEN,,2025-02-03,2025-03-03,2025-03-04,6346317.70,8,awarded
+60,60,KP-WD-TEND-0026-2024,OPEN,,2024-10-03,2024-10-23,2024-10-24,13461958.24,4,awarded
+61,61,KP-WD-TEND-0027-2024,OPEN,,2024-12-02,2024-12-20,2024-12-23,7327157.61,4,awarded
+62,62,KP-WD-TEND-0028-2025,OPEN,,2025-02-10,2025-03-05,2025-03-06,21401980.22,4,awarded
+63,63,KP-WD-TEND-0029-2025,OPEN,,2025-03-12,2025-04-10,2025-04-10,71356056.61,4,awarded
+64,64,KP-WD-TEND-0030-2024,OPEN,,2024-05-10,2024-05-31,2024-05-31,28392342.00,5,awarded
+65,65,KP-WD-TEND-0031-2024,OPEN,,2024-06-06,2024-07-04,2024-07-05,19704650.65,7,awarded
+66,66,KP-WD-TEND-0032-2024,OPEN,,2024-05-20,2024-06-17,2024-06-17,15109312.47,8,awarded
+67,67,KP-WD-TEND-0033-2024,OPEN,,2024-06-03,2024-06-21,2024-06-21,17728429.86,7,awarded
+68,68,KP-WD-TEND-0034-2024,OPEN,,2024-08-23,2024-08-27,2024-08-28,58248854.44,7,awarded
+69,69,KP-WD-TEND-0035-2024,OPEN,,2024-09-25,2024-10-14,2024-10-14,8726718.20,4,awarded
+70,70,KP-RD-TEND-0001-2025,OPEN,,2025-09-08,2025-09-22,2025-09-23,5467392.59,4,awarded
+71,71,KP-RD-TEND-0002-2025,OPEN,,2025-10-14,2025-11-10,2025-11-11,22575613.55,4,awarded
+72,72,KP-RD-TEND-0003-2024,OPEN,,2024-07-15,2024-08-05,2024-08-05,14474275.58,8,awarded
+73,73,KP-RD-TEND-0004-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-07-31,2024-08-13,2024-08-13,4956187.41,4,awarded
+74,74,KP-RD-TEND-0005-2024,OPEN,,2024-07-31,2024-08-27,2024-08-28,29351493.03,5,awarded
+75,75,KP-RD-TEND-0006-2024,OPEN,,2024-06-21,2024-07-12,2024-07-12,11653442.79,4,awarded
+76,76,KP-RD-TEND-0007-2024,OPEN,,2024-05-27,2024-07-01,2024-07-02,30000006.29,5,awarded
+77,77,KP-RD-TEND-0008-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-04-10,2025-04-23,2025-04-24,3431322.76,5,awarded
+78,78,KP-RD-TEND-0009-2025,OPEN,,2025-06-25,2025-07-21,2025-07-22,9485566.96,4,awarded
+79,79,KP-RD-TEND-0010-2025,OPEN,,2025-07-28,2025-08-25,2025-08-27,14865970.58,4,awarded
+80,80,KP-RD-TEND-0011-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-09-03,2025-09-16,2025-09-17,4403546.11,3,awarded
+81,81,KP-RD-TEND-0012-2024,OPEN,,2024-05-28,2024-06-24,2024-06-24,64142311.02,5,awarded
+82,82,KP-RD-TEND-0013-2024,OPEN,,2024-08-12,2024-09-06,2024-09-09,17736984.40,8,awarded
+83,83,KP-RD-TEND-0014-2024,OPEN,,2024-09-18,2024-10-14,2024-10-14,35282254.90,4,awarded
+84,84,KP-RD-TEND-0015-2024,OPEN,,2024-07-10,2024-07-29,2024-07-29,12199568.17,8,awarded
+85,85,KP-RD-TEND-0016-2024,OPEN,,2024-07-01,2024-07-22,2024-07-22,14449074.46,5,awarded
+86,86,KP-RD-TEND-0017-2024,OPEN,,2024-06-28,2024-07-26,2024-07-29,29777884.75,4,awarded
+87,87,KP-RD-TEND-0018-2025,OPEN,,2025-10-13,2025-11-14,2025-11-17,26417979.19,4,awarded
+88,88,KP-RD-TEND-0019-2025,OPEN,,2025-12-08,2025-12-30,2025-12-30,14542397.02,4,awarded
+89,89,KP-RD-TEND-0020-2026,OPEN,,2026-04-15,2026-04-20,2026-04-20,45713472.45,4,awarded
+90,90,KP-RD-TEND-0021-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-11-10,2025-11-24,2025-11-24,3380796.29,3,awarded
+91,91,KP-RD-TEND-0022-2025,OPEN,,2025-12-31,2026-02-02,2026-02-03,153468355.83,8,awarded
+92,92,KP-RD-TEND-0023-2025,OPEN,,2025-06-23,2025-07-07,2025-07-07,5178172.45,6,awarded
+93,93,KP-RD-TEND-0024-2025,OPEN,,2025-09-11,2025-10-06,2025-10-07,27452186.91,3,awarded
+94,94,KP-RD-TEND-0025-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-10-20,2025-11-03,2025-11-03,3914024.23,3,awarded
+95,95,KP-RD-TEND-0026-2024,OPEN,,2024-08-27,2024-09-23,2024-09-23,25547142.20,4,awarded
+96,96,KP-RD-TEND-0027-2024,OPEN,,2024-10-14,2024-11-18,2024-11-19,48201529.02,4,awarded
+97,97,KP-RD-TEND-0028-2024,OPEN,,2024-12-16,2025-01-06,2025-01-06,61120337.92,4,awarded
+98,98,KP-RD-TEND-0029-2025,OPEN,,2025-02-21,2025-03-07,2025-03-10,9963968.29,3,awarded
+99,99,KP-HFW-TEND-0001-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-08-18,2025-08-28,2025-08-29,4031114.21,3,awarded
+100,100,KP-HFW-TEND-0002-2025,NOMINATION,Emergency nature of work: gates damaged in flood need restoration before monsoon; specialised PSU with proven capability,2025-10-06,2025-10-13,2025-10-13,10756595.35,1,awarded
+101,101,KP-HFW-TEND-0003-2025,OPEN,,2025-01-16,2025-02-10,2025-02-10,25034945.05,5,awarded
+102,102,KP-HFW-TEND-0004-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-05-02,2025-05-15,2025-05-16,1481548.70,3,awarded
+103,103,KP-HFW-TEND-0005-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-07-02,2025-07-10,2025-07-10,2062653.45,3,awarded
+104,104,KP-HFW-TEND-0006-2025,OPEN,,2025-08-18,2025-09-10,2025-09-10,8458422.05,4,awarded
+105,105,KP-HFW-TEND-0007-2024,OPEN,,2024-09-03,2024-09-25,2024-09-25,14685976.08,7,awarded
+106,106,KP-HFW-TEND-0008-2024,OPEN,,2024-09-26,2024-10-18,2024-10-21,22100127.94,1,awarded
+107,107,KP-HFW-TEND-0009-2024,NOMINATION,As per requirement,2024-12-13,2024-12-23,2024-12-23,11311794.89,1,awarded
+108,108,KP-HFW-TEND-0010-2025,OPEN,,2025-08-29,2025-09-25,2025-09-25,19185340.95,8,awarded
+109,109,KP-HFW-TEND-0011-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-10-28,2025-11-10,2025-11-11,825274.28,5,awarded
+110,110,KP-HFW-TEND-0012-2026,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2026-01-06,2026-01-15,2026-01-16,3345953.06,5,awarded
+111,111,KP-HFW-TEND-0013-2025,NOMINATION,As per requirement,2025-06-02,2025-06-11,2025-06-11,16667442.82,1,awarded
+112,112,KP-HFW-TEND-0014-2025,OPEN,,2025-07-25,2025-08-18,2025-08-19,31328785.90,6,awarded
+113,113,KP-HFW-TEND-0015-2025,OPEN,,2025-09-01,2025-10-06,2025-10-07,79999947.21,3,awarded
+114,114,KP-HFW-TEND-0016-2025,OPEN,,2025-05-29,2025-06-25,2025-06-26,101165114.25,5,awarded
+115,115,KP-HFW-TEND-0017-2025,OPEN,,2025-06-25,2025-07-15,2025-07-16,12758568.56,7,awarded
+116,116,KP-HFW-TEND-0018-2025,OPEN,,2025-09-01,2025-09-24,2025-09-25,10466005.64,4,awarded
+117,117,KP-HFW-TEND-0019-2025,OPEN,,2025-11-07,2025-12-03,2025-12-03,29181723.75,5,awarded
+118,118,KP-HFW-TEND-0020-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-07-18,2024-07-26,2024-07-29,4126779.98,4,awarded
+119,119,KP-HFW-TEND-0021-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-06-24,2024-07-04,2024-07-04,2884137.36,5,awarded
+120,120,KP-HFW-TEND-0022-2024,OPEN,,2024-08-19,2024-09-16,2024-09-17,45762129.77,7,awarded
+121,121,KP-HFW-TEND-0023-2024,OPEN,,2024-08-30,2024-09-23,2024-09-24,51138479.65,4,awarded
+122,122,KP-HFW-TEND-0024-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-12-20,2024-12-30,2024-12-30,3162900.72,3,awarded
+123,123,KP-SME-TEND-0001-2025,OPEN,,2025-08-18,2025-09-15,2025-09-16,22718185.62,7,awarded
+124,124,KP-SME-TEND-0002-2025,OPEN,,2025-11-13,2025-12-09,2025-12-09,60718668.13,7,awarded
+125,125,KP-SME-TEND-0003-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-02-07,2025-02-20,2025-02-21,1950897.98,4,awarded
+126,126,KP-SME-TEND-0004-2025,OPEN,,2025-02-17,2025-03-10,2025-03-11,8578673.07,4,awarded
+127,127,KP-SME-TEND-0005-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-05-23,2025-06-06,2025-06-06,4819728.81,3,awarded
+128,128,KP-SME-TEND-0006-2025,OPEN,,2025-01-08,2025-02-10,2025-02-11,88711862.30,7,awarded
+129,129,KP-SME-TEND-0007-2025,OPEN,,2025-04-07,2025-05-09,2025-05-09,29545068.09,7,awarded
+130,130,KP-SME-TEND-0008-2025,OPEN,,2025-04-15,2025-04-29,2025-04-30,5659033.50,7,awarded
+131,131,KP-SME-TEND-0009-2025,OPEN,,2025-06-30,2025-07-21,2025-07-22,17083032.46,4,awarded
+132,132,KP-SME-TEND-0010-2025,OPEN,,2025-09-23,2025-10-23,2025-10-24,31768881.01,3,awarded
+133,133,KP-SME-TEND-0011-2025,OPEN,,2025-10-13,2025-11-03,2025-11-03,11847764.65,6,awarded
+134,134,KP-SME-TEND-0012-2024,OPEN,,2024-11-19,2024-12-16,2024-12-16,26650478.91,3,awarded
+135,135,KP-SME-TEND-0013-2025,OPEN,,2025-02-27,2025-03-14,2025-03-17,13979717.99,4,awarded
+136,136,KP-SME-TEND-0014-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-11-17,2025-12-01,2025-12-01,4932773.63,3,awarded
+137,137,KP-SME-TEND-0015-2026,OPEN,,2026-01-13,2026-02-13,2026-02-16,57739900.06,5,awarded
+138,138,KP-SME-TEND-0016-2026,OPEN,,2026-02-23,2026-03-26,2026-03-26,74431763.81,4,awarded
+139,139,KP-SME-TEND-0017-2026,OPEN,,2026-04-20,2026-05-18,2026-05-18,9033913.33,4,awarded
+140,140,KP-SME-TEND-0018-2025,OPEN,,2025-05-02,2025-05-08,2025-05-09,23892186.65,4,awarded
+141,141,KP-SME-TEND-0019-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-05-21,2025-05-28,2025-05-28,3631361.30,5,awarded
+142,142,KP-SME-TEND-0020-2025,OPEN,,2025-06-16,2025-07-14,2025-07-15,79999973.78,1,awarded
+143,143,KP-HUD-TEND-0001-2025,OPEN,,2025-04-07,2025-04-21,2025-04-22,19645889.68,8,awarded
+144,144,KP-HUD-TEND-0002-2025,OPEN,,2025-06-09,2025-07-14,2025-07-15,78812063.36,6,awarded
+145,145,KP-HUD-TEND-0003-2025,OPEN,,2025-08-18,2025-09-18,2025-09-18,22721916.29,8,awarded
+146,146,KP-HUD-TEND-0004-2025,OPEN,,2025-01-13,2025-01-29,2025-01-29,7036191.21,8,awarded
+147,147,KP-HUD-TEND-0005-2025,OPEN,,2025-02-13,2025-03-07,2025-03-07,8743214.31,3,awarded
+148,148,KP-HUD-TEND-0006-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-03-28,2025-04-07,2025-04-07,2603892.29,3,awarded
+149,149,KP-HUD-TEND-0007-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-09-30,2024-10-08,2024-10-09,4203116.72,4,awarded
+150,150,KP-HUD-TEND-0008-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-14,2024-10-22,2024-10-22,3342950.14,5,awarded
+151,151,KP-HUD-TEND-0009-2025,OPEN,,2025-07-10,2025-07-28,2025-07-28,15894348.55,5,awarded
+152,152,KP-HUD-TEND-0010-2025,OPEN,,2025-09-08,2025-10-08,2025-10-09,21075143.22,5,awarded
+153,153,KP-HUD-TEND-0011-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-10-20,2025-10-27,2025-10-28,4545826.06,4,awarded
+154,154,KP-HUD-TEND-0012-2026,OPEN,,2026-01-07,2026-01-27,2026-01-27,14537692.53,4,awarded
+155,155,KP-HUD-TEND-0013-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-10-13,2025-10-27,2025-10-27,3096409.33,5,awarded
+156,156,KP-HUD-TEND-0014-2025,NOMINATION,Emergency nature of work: power supply to pump house failed; specialised electrical PSU nominated with Government approval,2025-12-17,2025-12-26,2025-12-26,51107870.84,1,awarded
+157,157,KP-HUD-TEND-0015-2026,OPEN,,2026-02-23,2026-03-18,2026-03-18,34322154.60,6,awarded
+158,158,KP-HUD-TEND-0016-2026,OPEN,,2026-05-22,2026-06-08,2026-06-08,5216343.47,3,awarded
+159,159,KP-HUD-TEND-0017-2024,OPEN,,2024-10-28,2024-11-21,2024-11-21,12350029.13,5,awarded
+160,160,KP-HUD-TEND-0018-2024,OPEN,,2024-12-04,2024-12-30,2024-12-30,42204020.36,8,awarded
+161,161,KP-HUD-TEND-0019-2024,OPEN,,2024-07-22,2024-08-13,2024-08-13,6903966.47,8,awarded
+162,162,KP-HUD-TEND-0020-2024,OPEN,,2024-07-15,2024-08-02,2024-08-02,8911659.62,6,awarded
+163,163,KP-HUD-TEND-0021-2024,OPEN,,2024-07-22,2024-08-12,2024-08-12,10532921.49,4,awarded
+164,164,KP-HUD-TEND-0022-2024,OPEN,,2024-07-26,2024-08-16,2024-08-19,7538188.01,5,awarded
+165,165,KP-HUD-TEND-0023-2024,NOMINATION,Emergency nature of work: power supply to pump house failed; specialised electrical PSU nominated with Government approval,2024-09-19,2024-09-27,2024-09-30,8550859.87,1,awarded
+166,166,KP-HUD-TEND-0024-2024,OPEN,,2024-11-08,2024-11-29,2024-11-29,13318634.98,5,awarded
+167,167,KP-HUD-TEND-0025-2025,OPEN,,2025-02-17,2025-03-07,2025-03-07,5871622.44,3,awarded
+168,168,KP-HUD-TEND-0026-2025,OPEN,,2025-03-26,2025-04-21,2025-04-22,12374115.19,5,awarded
+169,169,KP-HUD-TEND-0027-2024,OPEN,,2024-09-12,2024-10-03,2024-10-03,5597626.34,5,awarded
+170,170,KP-HUD-TEND-0028-2024,OPEN,,2024-09-20,2024-10-22,2024-10-23,21257277.52,1,awarded
+171,171,KP-HUD-TEND-0029-2024,OPEN,,2024-08-21,2024-09-12,2024-09-12,7800478.48,7,awarded
+172,172,KP-HUD-TEND-0030-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-01-27,2025-02-03,2025-02-03,4787541.74,4,awarded
+173,173,KP-HUD-TEND-0031-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-01-31,2025-02-10,2025-02-11,4909833.63,3,awarded
+174,174,KP-HUD-TEND-0032-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-02-10,2025-02-18,2025-02-18,4794096.67,4,awarded
+175,175,KP-HUD-TEND-0033-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-02-10,2025-02-24,2025-02-24,4898280.67,3,awarded
+176,176,KP-HUD-TEND-0034-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-02-17,2025-02-28,2025-02-28,4717123.25,4,awarded
+177,177,KP-WR-TEND-0035-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-07-14,2025-07-21,2025-07-21,4886559.41,3,awarded
+178,178,KP-WR-TEND-0036-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-07-18,2025-07-28,2025-07-29,4804794.12,4,awarded
+179,179,KP-WR-TEND-0037-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-07-21,2025-07-28,2025-07-28,4857571.09,4,awarded
+180,180,KP-WR-TEND-0038-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-07-29,2025-08-11,2025-08-12,4837476.82,4,awarded
+181,181,KP-WR-TEND-0039-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-08-07,2025-08-19,2025-08-20,4891747.74,4,awarded
+182,182,KP-WR-TEND-0040-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-02-24,2025-03-03,2025-03-04,4836129.94,4,awarded
+183,183,KP-WR-TEND-0041-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-03-03,2025-03-17,2025-03-18,4835415.58,3,awarded
+184,184,KP-WR-TEND-0042-2025,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2025-03-06,2025-03-20,2025-03-21,4779890.02,4,awarded
+185,185,KP-WD-TEND-0036-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-14,2024-10-25,2024-10-28,4787190.31,4,awarded
+186,186,KP-WD-TEND-0037-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-21,2024-11-01,2024-11-01,4685466.72,4,awarded
+187,187,KP-WD-TEND-0038-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-22,2024-11-04,2024-11-04,4830880.42,3,awarded
+188,188,KP-WD-TEND-0039-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-29,2024-11-12,2024-11-13,4745828.36,3,awarded
+189,189,KP-WD-TEND-0040-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-11-11,2024-11-22,2024-11-25,4719081.61,4,awarded
+190,190,KP-HFW-TEND-0025-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-09-30,2024-10-14,2024-10-14,4807095.68,3,awarded
+191,191,KP-HFW-TEND-0026-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-07,2024-10-21,2024-10-22,4762458.46,3,awarded
+192,192,KP-HFW-TEND-0027-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-14,2024-10-28,2024-10-29,4797744.63,4,awarded
+193,193,KP-HFW-TEND-0028-2024,LIMITED,Estimated value below the open-tender limit of Rs 50 lakh; limited tender among empanelled contractors,2024-10-18,2024-10-28,2024-10-29,4923227.90,4,awarded

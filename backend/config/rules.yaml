@@ -1,0 +1,129 @@
+# Ledger Lens detection engine configuration.
+# Every threshold and weight used by the engine lives here; nothing is hard-coded in the detectors.
+# Scoring: raw = sum(weight x severity) over distinct rule codes; score = round(100 x (1 - exp(-raw / scale))).
+# Weights are tiered so that a single clear signal lands in the band the dataset's answer key expects
+# (medium ~ 45, high ~ 80, critical ~ 120). See docs/DECISIONS.md.
+
+version: "2026.12.11-1"
+
+scoring:
+  scale: 60
+  # Signals in one group describe the same fact ("this amount is large"), so only the strongest one counts.
+  correlated_groups:
+    amount_anomaly: [STAT_AMOUNT_OUTLIER, STAT_VENDOR_SPIKE, ML_ISOLATION_FOREST]
+  flag_threshold: 30
+  bands: {medium: 30, high: 60, critical: 80}
+
+data:
+  as_of: "2026-11-30"          # last day covered by the dataset
+
+thresholds:
+  approval_limit: 500000        # Rs 5 lakh invoice approval limit
+  split_low_pct: 0.85
+  split_window_days: 7
+  split_min_count: 3
+  fuzzy_ratio: 90
+  fuzzy_amount_pct: 0.01
+  fuzzy_window_days: 30
+  amount_window_days: 15
+  cross_project_desc_ratio: 85
+  multi_payment_tolerance: 0.005
+  round_min_amount: 100000
+  round_multiple: 10000
+  cash_limit: 20000
+  new_vendor_days: 60
+  new_vendor_min_payment: 1000000
+  progress_gap_points: 30
+  reported_mismatch_pct: 0.10
+  idle_months: 6
+  idle_spent_pct: 0.10
+  year_end_fy: "2025-26"
+  year_end_multiple: 2.5
+  outlier_robust_z: 3.5
+  outlier_min_ratio: 5.0
+  outlier_min_group: 8
+  vendor_spike_multiple: 3.0
+  vendor_spike_min_prior: 5
+  benford_p: 0.01
+  benford_min_n: 100
+  open_tender_limit: 5000000     # Rs 50 lakh
+  short_window_min_value: 20000000
+  short_window_days: 7
+  nomination_min_value: 10000000
+  single_bid_min_value: 10000000
+  award_above_estimate_pct: 0.10
+  rate_above_sor_pct: 0.30
+  computation_tolerance: 1.0
+  split_tender_low_pct: 0.80
+  split_tender_window_days: 30
+  rotation_min_tenders: 5
+  rotation_spread_pct: 0.02
+  credit_recovered_min_pct: 0.50
+  mb_tolerance_pct: 0.01
+  qty_over_estimate_pct: 0.10
+  cumulative_tolerance_pct: 0.10
+  deduction_rates: {LABOUR_CESS: 0.01, INCOME_TAX_TDS: 0.02, GST_TDS: 0.02}
+  deduction_short_ratio: 0.6
+  eot_min_count: 3
+  variation_limits: {EE: 2.0, SE: 5.0, CE: 10.0}
+  variation_small_low_pct: 4.0
+  variation_small_min_count: 4
+  ml_contamination: 0.05
+  ml_n_estimators: 200
+  random_state: 42
+
+# weight per rule code (tier: medium 45, high 80, critical 120); ML and informational signals are low.
+weights:
+  DUP_EXACT_INVOICE: 120
+  DUP_FUZZY_INVOICE: 80
+  DUP_AMOUNT_VENDOR_WINDOW: 80
+  DUP_CROSS_PROJECT: 80
+  DUP_PAYMENT_REF: 120
+  DUP_MULTI_PAYMENT_INVOICE: 120
+  RULE_SPLIT_INVOICE: 80
+  RULE_ROUND_AMOUNT: 45
+  RULE_WEEKEND_HOLIDAY: 45
+  RULE_PAYMENT_BEFORE_INVOICE: 80
+  RULE_AFTER_PROJECT_CLOSE: 80
+  RULE_UNAPPROVED_VENDOR: 80
+  RULE_NEW_VENDOR_LARGE: 80
+  RULE_SHARED_BANK: 80
+  RULE_CASH_LARGE: 80
+  RULE_INVALID_IDS: 45
+  BUD_RELEASE_EXCEEDS_SANCTION: 80
+  BUD_SPEND_EXCEEDS_RELEASE: 80
+  BUD_SPEND_EXCEEDS_SANCTION: 120
+  BUD_PROGRESS_GAP: 80
+  BUD_REPORTED_MISMATCH: 45
+  BUD_IDLE_FUNDS: 45
+  BUD_YEAR_END_SURGE: 80
+  # supporting evidence only: alone they stay below the flag threshold (see docs/METRICS.md)
+  STAT_AMOUNT_OUTLIER: 20
+  STAT_VENDOR_SPIKE: 20
+  STAT_BENFORD_DEVIATION: 45
+  ML_ISOLATION_FOREST: 20
+  PROC_SHORT_BID_WINDOW: 45
+  PROC_NOMINATION_NO_JUSTIFICATION: 80
+  PROC_SINGLE_BID_ACCEPTED: 80
+  PROC_AWARD_ABOVE_ESTIMATE: 80
+  PROC_AWARD_TO_NON_BIDDER: 120
+  PROC_BLACKLISTED_CONTRACTOR: 120
+  PROC_COMPUTATION_ERROR: 80
+  PROC_WORDS_MISMATCH: 45
+  PROC_DATE_SEQUENCE: 80
+  PROC_ITEM_RATE_ABOVE_SOR: 80
+  PROC_MISSING_SIGNATURES: 80
+  PROC_UNFAVOURABLE_RATE_CHOSEN: 80
+  PROC_TENDER_SPLITTING: 120
+  PROC_BID_ROTATION: 120
+  BILL_AFTER_COMPLETION_NO_EOT: 80
+  BILL_CREDIT_NOT_RECOVERED: 80
+  BILL_CUMULATIVE_EXCEEDS_SANCTION: 120
+  BILL_DUPLICATE_RA: 120
+  BILL_MB_MISMATCH: 80
+  BILL_MISSING_DEDUCTION: 80
+  BILL_QTY_EXCEEDS_ESTIMATE: 80
+  BILL_SAME_MEASURER_CHECKER: 45
+  EOT_REPEATED_NO_PENALTY: 80
+  VAR_ABOVE_DELEGATION: 80
+  VAR_REPEATED_SMALL: 80

@@ -1,0 +1,450 @@
+id,meeting_id,tender_id,agenda_item_no,recommended_contractor_id,recommended_basic_amount,recommended_grand_total,completion_months,remarks
+1,1,1,ITEM-01,1,136228937.89,178432663.00,30,Recommended L1 offer of Kalinga Pradesh Industrial Engineering Corporation Ltd (synthetic) for consideration
+2,2,1,ITEM-01,1,134341986.94,175961135.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+3,3,1,ITEM-01,1,134341986.94,175961135.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+4,4,2,ITEM-01,45,14528325.54,19029201.00,27,Recommended L1 offer of Yogiraj Projects Pvt Ltd (synthetic) for consideration
+5,5,2,ITEM-01,45,14528325.54,19029201.00,27,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+6,6,2,ITEM-01,45,14528325.54,19029201.00,27,Recommended for approval of Government at the rates recommended by the Technical Committee
+7,7,3,ITEM-01,36,29316259.30,38398437.00,13,Recommended L1 offer of Pragati Infra Pvt Ltd (synthetic) for consideration
+8,8,3,ITEM-01,36,26308931.18,34459437.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+9,9,3,ITEM-01,36,29316259.30,38398437.00,13,
+10,10,4,ITEM-01,33,15615686.78,20453427.00,20,Recommended L1 offer of Vasundhara Civil Works Pvt Ltd (synthetic) for consideration
+11,11,4,ITEM-01,33,15615686.78,20453427.00,20,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+12,12,4,ITEM-01,33,15615686.78,20453427.00,20,Recommended for approval of Government at the rates recommended by the Technical Committee
+13,13,5,ITEM-01,105,3311596.75,4337530.00,15,Recommended L1 offer of Shaktipeeth Buildcon & Partners (synthetic) for consideration
+14,14,6,ITEM-01,13,13752103.42,18012504.00,6,Recommended L1 offer of Pragati Buildcon Pvt Ltd (synthetic) for consideration
+15,15,6,ITEM-01,13,13752103.42,18012504.00,6,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+16,16,6,ITEM-01,13,13752103.42,18012504.00,6,Recommended for approval of Government at the rates recommended by the Technical Committee
+17,17,7,ITEM-01,105,6168318.32,8079263.00,11,Recommended L1 offer of Shaktipeeth Buildcon & Partners (synthetic) for consideration
+18,18,7,ITEM-01,105,6150483.40,8055903.00,11,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+19,19,7,ITEM-01,105,6150483.40,8055903.00,11,Recommended for approval of Government at the rates recommended by the Technical Committee
+20,20,8,ITEM-01,41,5198288.18,6808718.00,7,Recommended L1 offer of Sankalp Power Systems Pvt Ltd (synthetic) for consideration
+21,21,9,ITEM-01,28,8103839.78,10614409.00,28,Recommended L1 offer of Akshaya Infratech Pvt Ltd (synthetic) for consideration
+22,22,9,ITEM-01,28,8219328.26,10765676.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+23,23,9,ITEM-01,28,8219328.26,10765676.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+24,24,10,ITEM-01,55,16038660.11,21007437.00,29,Recommended L1 offer of Trinetra Structurals Pvt Ltd (synthetic) for consideration
+25,25,10,ITEM-01,55,15991239.47,20945325.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+26,26,10,ITEM-01,55,15991239.47,20945325.00,29,Recommended for approval of Government at the rates recommended by the Technical Committee
+27,27,11,ITEM-01,65,17567990.18,23010553.00,21,Recommended L1 offer of Shubham Buildcon Pvt Ltd (synthetic) for consideration
+28,28,11,ITEM-01,65,17509769.01,22934296.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+29,29,11,ITEM-01,65,17509769.01,22934296.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+30,30,14,ITEM-01,8,9444730.38,12370707.00,26,Recommended L1 offer of Kalinga Pradesh Urban Infrastructure Corporation Ltd (synthetic) for consideration
+31,31,14,ITEM-01,8,9433016.46,12355365.00,26,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+32,32,14,ITEM-01,8,9433016.46,12355365.00,26,Recommended for approval of Government at the rates recommended by the Technical Committee
+33,33,15,ITEM-01,68,5664980.46,7419991.00,23,Recommended L1 offer of Mangalam Structurals Pvt Ltd (synthetic) for consideration
+34,2,15,ITEM-02,68,5664980.46,7419991.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+35,3,15,ITEM-02,68,5664980.46,7419991.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+36,34,16,ITEM-01,12,15722546.89,20593392.00,24,Recommended L1 offer of Utkarsh Engineering Works Pvt Ltd (synthetic) for consideration
+37,35,16,ITEM-01,12,15697314.27,20560341.00,24,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+38,36,16,ITEM-01,12,15697314.27,20560341.00,24,Recommended for approval of Government at the rates recommended by the Technical Committee
+39,37,17,ITEM-01,83,28546732.42,37390509.00,22,Recommended L1 offer of Bhumika Civil Works & Partners (synthetic) for consideration
+40,11,17,ITEM-02,83,28009520.07,36686869.00,22,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+41,12,17,ITEM-02,83,28009520.07,36686869.00,22,Recommended for approval of Government at the rates recommended by the Technical Committee
+42,38,18,ITEM-01,39,41485721.25,54337997.00,15,Recommended L1 offer of Sankalp Builders Pvt Ltd (synthetic) for consideration
+43,39,18,ITEM-01,39,41485721.25,54337997.00,15,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+44,40,18,ITEM-01,39,41485721.25,54337997.00,15,Recommended for approval of Government at the rates recommended by the Technical Committee
+45,41,19,ITEM-01,28,20075320.51,26294655.00,13,Recommended L1 offer of Akshaya Infratech Pvt Ltd (synthetic) for consideration
+46,42,19,ITEM-01,28,20075320.51,26294655.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+47,43,19,ITEM-01,28,20075320.51,26294655.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+48,44,20,ITEM-01,77,5032980.90,6592199.00,6,Recommended L1 offer of Anupam Builders & Co. (synthetic) for consideration
+49,45,21,ITEM-01,68,8324189.40,10903023.00,19,Recommended L1 offer of Mangalam Structurals Pvt Ltd (synthetic) for consideration
+50,46,21,ITEM-01,68,8324189.40,10903023.00,19,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+51,47,21,ITEM-01,68,8324189.40,10903023.00,19,Recommended for approval of Government at the rates recommended by the Technical Committee
+52,48,22,ITEM-01,106,13637582.88,17862506.00,21,Recommended L1 offer of Trinetra Infratech & Associates (synthetic) for consideration
+53,49,22,ITEM-01,106,13176361.95,17258399.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+54,50,22,ITEM-01,106,13176361.95,17258399.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+55,51,23,ITEM-01,8,25258892.24,33084097.00,19,Recommended L1 offer of Kalinga Pradesh Urban Infrastructure Corporation Ltd (synthetic) for consideration
+56,52,23,ITEM-01,8,25041707.18,32799628.00,19,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+57,53,23,ITEM-01,8,25041707.18,32799628.00,19,Recommended for approval of Government at the rates recommended by the Technical Committee
+58,54,24,ITEM-01,36,14563405.40,19075148.00,13,Recommended L1 offer of Pragati Infra Pvt Ltd (synthetic) for consideration
+59,55,24,ITEM-01,36,14115914.91,18489025.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+60,56,24,ITEM-01,36,14115914.91,18489025.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+61,57,25,ITEM-01,14,8576600.76,11233632.00,29,Recommended L1 offer of Swastik Power Systems Pvt Ltd (synthetic) for consideration
+62,58,25,ITEM-01,14,8455934.95,11075583.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+63,59,25,ITEM-01,14,8455934.95,11075583.00,29,Recommended for approval of Government at the rates recommended by the Technical Committee
+64,60,26,ITEM-01,105,27914019.45,36561782.00,17,Recommended L1 offer of Shaktipeeth Buildcon & Partners (synthetic) for consideration
+65,61,26,ITEM-01,105,27739533.26,36333240.00,17,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+66,62,26,ITEM-01,105,27739533.26,36333240.00,17,Recommended for approval of Government at the rates recommended by the Technical Committee
+67,17,27,ITEM-02,99,23235869.74,30434343.00,28,Recommended L1 offer of Utkarsh Power Systems & Associates (synthetic) for consideration
+68,18,27,ITEM-02,99,23235869.74,30434343.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+69,19,27,ITEM-02,99,23235869.74,30434343.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+70,63,28,ITEM-01,46,140163194.36,183585751.00,28,Recommended L1 offer of Suryodaya Civil Works Pvt Ltd (synthetic) for consideration
+71,35,28,ITEM-02,46,140163194.36,183585751.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+72,36,28,ITEM-02,46,140163194.36,183585751.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+73,64,29,ITEM-01,3,63176599.07,82748710.00,29,Recommended L1 offer of Kalinga Pradesh Electrical Projects Corporation Ltd (synthetic) for consideration
+74,65,29,ITEM-01,3,62211413.67,81484509.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+75,66,29,ITEM-01,3,62211413.67,81484509.00,29,Recommended for approval of Government at the rates recommended by the Technical Committee
+76,67,30,ITEM-01,159,3976172.82,5207991.00,12,Recommended L1 offer of Sudipta Panda Enterprises (synthetic) for consideration
+77,68,35,ITEM-01,85,4662974.69,6107564.00,13,Recommended L1 offer of Indrayani Infratech & Co. (synthetic) for consideration
+78,69,35,ITEM-01,85,4662974.69,6107564.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+79,70,35,ITEM-01,85,4662974.69,6107564.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+80,71,36,ITEM-01,10,11164990.81,14623905.00,22,Recommended L1 offer of Samruddhi Structurals Pvt Ltd (synthetic) for consideration
+81,72,36,ITEM-01,10,11164990.81,14623905.00,22,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+82,73,36,ITEM-01,10,11164990.81,14623905.00,22,Recommended for approval of Government at the rates recommended by the Technical Committee
+83,74,37,ITEM-01,99,2500399.63,3275024.00,8,Recommended L1 offer of Utkarsh Power Systems & Associates (synthetic) for consideration
+84,75,38,ITEM-01,141,20357898.75,26664776.00,29,Recommended L1 offer of Himanshu Mahapatra Enterprises (synthetic) for consideration
+85,76,38,ITEM-01,141,19714239.76,25821711.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+86,77,38,ITEM-01,141,19714239.76,25821711.00,29,Recommended for approval of Government at the rates recommended by the Technical Committee
+87,78,41,ITEM-01,107,8375649.73,10970426.00,27,Recommended L1 offer of Sarathi Builders & Co. (synthetic) for consideration
+88,79,41,ITEM-01,107,8375649.73,10970426.00,27,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+89,80,41,ITEM-01,107,8375649.73,10970426.00,27,Recommended for approval of Government at the rates recommended by the Technical Committee
+90,81,42,ITEM-01,118,2563816.91,3358088.00,6,Recommended L1 offer of Nilachal Projects & Associates (synthetic) for consideration
+91,82,43,ITEM-01,61,5002950.97,6552866.00,16,Recommended L1 offer of Sarathi Infratech Pvt Ltd (synthetic) for consideration
+92,83,43,ITEM-01,61,5002950.97,6552866.00,16,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+93,84,43,ITEM-01,61,5002950.97,6552866.00,16,Recommended for approval of Government at the rates recommended by the Technical Committee
+94,75,44,ITEM-02,23,19803713.97,25938904.00,18,Recommended L1 offer of Samruddhi Projects Pvt Ltd (synthetic) for consideration
+95,76,44,ITEM-02,23,19803713.97,25938904.00,18,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+96,77,44,ITEM-02,23,19803713.97,25938904.00,18,Recommended for approval of Government at the rates recommended by the Technical Committee
+97,85,45,ITEM-01,146,11583812.73,15172478.00,28,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+98,86,45,ITEM-01,146,11583812.73,15172478.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+99,87,45,ITEM-01,146,11583812.73,15172478.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+100,88,46,ITEM-01,67,48521812.47,63553869.00,15,Recommended L1 offer of Megha Power Systems Pvt Ltd (synthetic) for consideration
+101,89,46,ITEM-01,67,48285486.39,63244330.00,15,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+102,90,46,ITEM-01,67,48285486.39,63244330.00,15,Recommended for approval of Government at the rates recommended by the Technical Committee
+103,91,49,ITEM-01,80,60974523.84,79864431.00,21,Recommended L1 offer of Ekalavya Constructions & Co. (synthetic) for consideration
+104,92,49,ITEM-01,80,60337177.99,79029636.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+105,93,49,ITEM-01,80,60337177.99,79029636.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+106,94,50,ITEM-01,104,7430890.24,9732980.00,21,Recommended L1 offer of Udaya Buildcon & Co. (synthetic) for consideration
+107,95,50,ITEM-01,104,7532378.55,9865910.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+108,96,50,ITEM-01,104,7532378.55,9865910.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+109,97,51,ITEM-01,1,10695920.53,14009517.00,25,Recommended L1 offer of Kalinga Pradesh Industrial Engineering Corporation Ltd (synthetic) for consideration
+110,98,51,ITEM-01,1,10617601.50,13906935.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+111,99,51,ITEM-01,1,10617601.50,13906935.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+112,100,52,ITEM-01,101,10661430.83,13964342.00,17,Recommended L1 offer of Shaktipeeth Buildcon & Co. (synthetic) for consideration
+113,101,52,ITEM-01,101,10560432.08,13832053.00,17,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+114,102,52,ITEM-01,101,10560432.08,13832053.00,17,Recommended for approval of Government at the rates recommended by the Technical Committee
+115,103,53,ITEM-01,63,22987517.51,30109051.00,30,Recommended L1 offer of Megha Builders Pvt Ltd (synthetic) for consideration
+116,104,53,ITEM-01,63,22987517.51,30109051.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+117,105,53,ITEM-01,63,22987517.51,30109051.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+118,106,54,ITEM-01,83,20579666.34,26955247.00,30,Recommended L1 offer of Bhumika Civil Works & Partners (synthetic) for consideration
+119,107,54,ITEM-01,83,17365053.19,22744747.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+120,108,54,ITEM-01,83,20579666.34,26955247.00,30,
+121,109,55,ITEM-01,10,11050609.60,14474089.00,22,Recommended L1 offer of Samruddhi Structurals Pvt Ltd (synthetic) for consideration
+122,110,55,ITEM-01,10,10910509.60,14290586.00,22,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+123,111,55,ITEM-01,10,10910509.60,14290586.00,22,Recommended for approval of Government at the rates recommended by the Technical Committee
+124,112,56,ITEM-01,146,11386914.02,14914579.00,28,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+125,113,56,ITEM-01,146,11386914.02,14914579.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+126,114,56,ITEM-01,146,11386914.02,14914579.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+127,115,57,ITEM-01,68,115958384.29,151882291.00,17,Recommended L1 offer of Mangalam Structurals Pvt Ltd (synthetic) for consideration
+128,116,57,ITEM-01,68,115937826.48,151855365.00,17,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+129,117,57,ITEM-01,68,115937826.48,151855365.00,17,Recommended for approval of Government at the rates recommended by the Technical Committee
+130,118,58,ITEM-01,51,101582191.68,133052355.00,24,Recommended L1 offer of Udaya Power Systems Pvt Ltd (synthetic) for consideration
+131,72,58,ITEM-02,51,101582191.68,133052355.00,24,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+132,73,58,ITEM-02,51,101582191.68,133052355.00,24,Recommended for approval of Government at the rates recommended by the Technical Committee
+133,119,59,ITEM-01,26,6173104.95,8085532.00,27,Recommended L1 offer of Tejas Infra Pvt Ltd (synthetic) for consideration
+134,120,59,ITEM-01,26,6168897.68,8080023.00,27,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+135,121,59,ITEM-01,26,6168897.68,8080023.00,27,Recommended for approval of Government at the rates recommended by the Technical Committee
+136,122,60,ITEM-01,91,13038263.85,17077518.00,12,Recommended L1 offer of Kiran Infratech & Associates (synthetic) for consideration
+137,92,60,ITEM-02,91,13008245.43,17038199.00,12,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+138,93,60,ITEM-02,91,13008245.43,17038199.00,12,Recommended for approval of Government at the rates recommended by the Technical Committee
+139,123,61,ITEM-01,76,7223321.14,9461106.00,21,Recommended L1 offer of Tejas Constructions & Co. (synthetic) for consideration
+140,124,61,ITEM-01,76,7182022.16,9407012.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+141,125,61,ITEM-01,76,7182022.16,9407012.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+142,126,62,ITEM-01,38,21283543.71,27877185.00,26,Recommended L1 offer of Dhruva Structurals Pvt Ltd (synthetic) for consideration
+143,120,62,ITEM-02,38,21156502.72,27710787.00,26,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+144,121,62,ITEM-02,38,21156502.72,27710787.00,26,Recommended for approval of Government at the rates recommended by the Technical Committee
+145,127,63,ITEM-01,101,70472004.27,92304230.00,13,Recommended L1 offer of Shaktipeeth Buildcon & Co. (synthetic) for consideration
+146,128,63,ITEM-01,101,69859105.27,91501456.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+147,129,63,ITEM-01,101,69859105.27,91501456.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+148,130,64,ITEM-01,16,25795972.71,33787565.00,9,Recommended L1 offer of Udaya Infra Pvt Ltd (synthetic) for consideration
+149,131,64,ITEM-01,16,25794245.16,33785302.00,9,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+150,132,64,ITEM-01,16,25794245.16,33785302.00,9,Recommended for approval of Government at the rates recommended by the Technical Committee
+151,133,65,ITEM-01,68,17424811.69,22823018.00,6,Recommended L1 offer of Mangalam Structurals Pvt Ltd (synthetic) for consideration
+152,134,65,ITEM-01,68,17424811.69,22823018.00,6,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+153,135,65,ITEM-01,68,17424811.69,22823018.00,6,Recommended for approval of Government at the rates recommended by the Technical Committee
+154,136,66,ITEM-01,105,15322776.46,20069773.00,7,Recommended L1 offer of Shaktipeeth Buildcon & Partners (synthetic) for consideration
+155,137,66,ITEM-01,105,14958618.70,19592799.00,7,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+156,138,66,ITEM-01,105,14958618.70,19592799.00,7,Recommended for approval of Government at the rates recommended by the Technical Committee
+157,139,67,ITEM-01,92,16028255.91,20993811.00,12,Recommended L1 offer of Vasundhara Buildcon & Associates (synthetic) for consideration
+158,140,67,ITEM-01,92,16028255.91,20993811.00,12,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+159,141,67,ITEM-01,92,16028255.91,20993811.00,12,Recommended for approval of Government at the rates recommended by the Technical Committee
+160,142,68,ITEM-01,107,52322338.89,68531799.00,27,Recommended L1 offer of Sarathi Builders & Co. (synthetic) for consideration
+161,143,68,ITEM-01,107,52322338.89,68531799.00,27,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+162,144,68,ITEM-01,107,52322338.89,68531799.00,27,Recommended for approval of Government at the rates recommended by the Technical Committee
+163,145,69,ITEM-01,21,8116273.80,10630695.00,22,Recommended L1 offer of Indrayani Constructions Pvt Ltd (synthetic) for consideration
+164,92,69,ITEM-03,21,8115121.72,10629186.00,22,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+165,93,69,ITEM-03,21,8115121.72,10629186.00,22,Recommended for approval of Government at the rates recommended by the Technical Committee
+166,146,70,ITEM-01,91,5323186.26,6972310.00,17,Recommended L1 offer of Kiran Infratech & Associates (synthetic) for consideration
+167,147,70,ITEM-01,91,5296483.37,6937333.00,17,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+168,148,70,ITEM-01,91,5296483.37,6937333.00,17,Recommended for approval of Government at the rates recommended by the Technical Committee
+169,149,71,ITEM-01,76,22285304.97,29189292.00,30,Recommended L1 offer of Tejas Constructions & Co. (synthetic) for consideration
+170,150,71,ITEM-01,76,22241960.10,29132520.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+171,151,71,ITEM-01,76,22241960.10,29132520.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+172,152,72,ITEM-01,175,12804410.70,16771217.00,10,Recommended L1 offer of Ranjan Pradhan Builders (synthetic) for consideration
+173,153,72,ITEM-01,175,12804410.70,16771217.00,10,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+174,154,72,ITEM-01,175,12804410.70,16771217.00,10,Recommended for approval of Government at the rates recommended by the Technical Committee
+175,155,73,ITEM-01,139,5074937.37,6647152.00,6,Recommended L1 offer of Priyanka Hota Enterprises (synthetic) for consideration
+176,156,74,ITEM-01,36,25922697.09,33953549.00,8,Recommended L1 offer of Pragati Infra Pvt Ltd (synthetic) for consideration
+177,157,74,ITEM-01,36,25922697.09,33953549.00,8,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+178,158,74,ITEM-01,36,25922697.09,33953549.00,8,Recommended for approval of Government at the rates recommended by the Technical Committee
+179,159,75,ITEM-01,30,10766334.09,14101743.00,6,Recommended L1 offer of Nilachal Constructions Pvt Ltd (synthetic) for consideration
+180,160,75,ITEM-01,30,10766334.09,14101743.00,6,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+181,161,75,ITEM-01,30,10766334.09,14101743.00,6,Recommended for approval of Government at the rates recommended by the Technical Committee
+182,162,76,ITEM-01,43,28876434.13,37822352.00,11,Recommended L1 offer of Jyotirmay Constructions Pvt Ltd (synthetic) for consideration
+183,160,76,ITEM-02,43,28876434.13,37822352.00,11,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+184,161,76,ITEM-02,43,28876434.13,37822352.00,11,Recommended for approval of Government at the rates recommended by the Technical Committee
+185,163,77,ITEM-01,130,3548172.06,4647396.00,14,Recommended L1 offer of Gitanjali Senapati Constructions (synthetic) for consideration
+186,164,78,ITEM-01,32,9396695.22,12307792.00,30,Recommended L1 offer of Udaya Projects Pvt Ltd (synthetic) for consideration
+187,165,78,ITEM-01,32,9300402.04,12181666.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+188,166,78,ITEM-01,32,9300402.04,12181666.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+189,167,79,ITEM-01,56,14931671.19,19557503.00,16,Recommended L1 offer of Vajra Civil Works Pvt Ltd (synthetic) for consideration
+190,168,79,ITEM-01,56,14731225.57,19294960.00,16,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+191,169,79,ITEM-01,56,14731225.57,19294960.00,16,Recommended for approval of Government at the rates recommended by the Technical Committee
+192,146,80,ITEM-02,179,4364421.60,5716519.00,9,Recommended L1 offer of Rashmi Mohanty Builders (synthetic) for consideration
+193,170,81,ITEM-01,54,62152978.05,81407971.00,13,Recommended L1 offer of Utkarsh Buildcon Pvt Ltd (synthetic) for consideration
+194,171,81,ITEM-01,54,62093825.26,81330492.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+195,172,81,ITEM-01,54,62093825.26,81330492.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+196,173,82,ITEM-01,131,16746628.05,21934733.00,13,Recommended L1 offer of Tapas Acharya Builders (synthetic) for consideration
+197,174,82,ITEM-01,131,16746628.05,21934733.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+198,175,82,ITEM-01,131,16746628.05,21934733.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+199,176,83,ITEM-01,107,34015249.28,44553173.00,28,Recommended L1 offer of Sarathi Builders & Co. (synthetic) for consideration
+200,177,83,ITEM-01,107,34015249.28,44553173.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+201,178,83,ITEM-01,107,34015249.28,44553173.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+202,179,84,ITEM-01,35,11463647.64,15015086.00,10,Recommended L1 offer of Indrayani Infratech Pvt Ltd (synthetic) for consideration
+203,153,84,ITEM-02,35,11463647.64,15015086.00,10,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+204,154,84,ITEM-02,35,11463647.64,15015086.00,10,Recommended for approval of Government at the rates recommended by the Technical Committee
+205,180,85,ITEM-01,142,14074308.43,18434529.00,7,Recommended L1 offer of Trupti Parida Engineering (synthetic) for consideration
+206,181,85,ITEM-01,142,14074308.43,18434529.00,7,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+207,182,85,ITEM-01,142,14074308.43,18434529.00,7,Recommended for approval of Government at the rates recommended by the Technical Committee
+208,180,86,ITEM-02,18,27119660.95,35521332.00,12,Recommended L1 offer of Vajra Infra Pvt Ltd (synthetic) for consideration
+209,181,86,ITEM-02,18,26970419.68,35325856.00,12,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+210,182,86,ITEM-02,18,26970419.68,35325856.00,12,Recommended for approval of Government at the rates recommended by the Technical Committee
+211,183,87,ITEM-01,61,24336887.71,31876456.00,15,Recommended L1 offer of Sarathi Infratech Pvt Ltd (synthetic) for consideration
+212,150,87,ITEM-02,61,24336887.71,31876456.00,15,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+213,151,87,ITEM-02,61,24336887.71,31876456.00,15,Recommended for approval of Government at the rates recommended by the Technical Committee
+214,184,88,ITEM-01,9,12862616.47,16847455.00,19,Recommended L1 offer of Yogiraj Engineering Works Pvt Ltd (synthetic) for consideration
+215,185,88,ITEM-01,9,12862616.47,16847455.00,19,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+216,186,88,ITEM-01,9,12862616.47,16847455.00,19,Recommended for approval of Government at the rates recommended by the Technical Committee
+217,187,89,ITEM-01,9,41529303.91,54395082.00,26,Recommended L1 offer of Yogiraj Engineering Works Pvt Ltd (synthetic) for consideration
+218,188,89,ITEM-01,9,41529303.91,54395082.00,26,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+219,189,89,ITEM-01,9,41529303.91,54395082.00,26,Recommended for approval of Government at the rates recommended by the Technical Committee
+220,190,90,ITEM-01,64,3527278.52,4620030.00,8,Recommended L1 offer of Kiran Infra Pvt Ltd (synthetic) for consideration
+221,191,91,ITEM-01,9,141715685.82,185619206.00,15,Recommended L1 offer of Yogiraj Engineering Works Pvt Ltd (synthetic) for consideration
+222,192,91,ITEM-01,9,141715685.82,185619206.00,15,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+223,193,91,ITEM-01,9,141715685.82,185619206.00,15,Recommended for approval of Government at the rates recommended by the Technical Committee
+224,194,92,ITEM-01,18,4921970.18,6446797.00,18,Recommended L1 offer of Vajra Infra Pvt Ltd (synthetic) for consideration
+225,195,92,ITEM-01,18,4921970.18,6446797.00,18,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+226,196,92,ITEM-01,18,4921970.18,6446797.00,18,Recommended for approval of Government at the rates recommended by the Technical Committee
+227,197,93,ITEM-01,54,24914310.66,32632764.00,28,Recommended L1 offer of Utkarsh Buildcon Pvt Ltd (synthetic) for consideration
+228,198,93,ITEM-01,54,24914310.66,32632764.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+229,199,93,ITEM-01,54,24914310.66,32632764.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+230,200,94,ITEM-01,122,4042890.47,5295378.00,11,Recommended L1 offer of Dillip Mishra Engineering (synthetic) for consideration
+231,201,95,ITEM-01,55,24685699.63,32333330.00,22,Recommended L1 offer of Trinetra Structurals Pvt Ltd (synthetic) for consideration
+232,174,95,ITEM-02,55,24636296.77,32268622.00,22,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+233,175,95,ITEM-02,55,24636296.77,32268622.00,22,Recommended for approval of Government at the rates recommended by the Technical Committee
+234,202,96,ITEM-01,65,47715578.12,62497865.00,28,Recommended L1 offer of Shubham Buildcon Pvt Ltd (synthetic) for consideration
+235,203,96,ITEM-01,65,47300396.94,61954060.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+236,204,96,ITEM-01,65,47300396.94,61954060.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+237,205,97,ITEM-01,32,61293923.60,80282781.00,21,Recommended L1 offer of Udaya Projects Pvt Ltd (synthetic) for consideration
+238,206,97,ITEM-01,32,60495601.97,79237139.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+239,207,97,ITEM-01,32,60495601.97,79237139.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+240,208,98,ITEM-01,166,8890227.96,11644421.00,23,Recommended L1 offer of Abhijit Hota Builders (synthetic) for consideration
+241,209,98,ITEM-01,166,8890227.96,11644421.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+242,210,98,ITEM-01,166,8890227.96,11644421.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+243,211,99,ITEM-01,22,4121967.71,5398954.00,15,Recommended L1 offer of Kiran Constructions Pvt Ltd (synthetic) for consideration
+244,212,100,ITEM-01,5,10547889.94,13815626.00,23,Recommended L1 offer of Kalinga Pradesh Bridge & Roads Corporation Ltd (synthetic) for consideration
+245,213,100,ITEM-01,5,10499423.46,13752144.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+246,214,100,ITEM-01,5,10499423.46,13752144.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+247,215,101,ITEM-01,12,23978958.52,31407641.00,28,Recommended L1 offer of Utkarsh Engineering Works Pvt Ltd (synthetic) for consideration
+248,216,101,ITEM-01,12,24311587.86,31843318.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+249,217,101,ITEM-01,12,24311587.86,31843318.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+250,218,102,ITEM-01,85,1523055.80,1994900.00,11,Recommended L1 offer of Indrayani Infratech & Co. (synthetic) for consideration
+251,219,103,ITEM-01,167,2470623.54,3236022.00,7,Recommended L1 offer of Gitanjali Biswal Enterprises (synthetic) for consideration
+252,220,104,ITEM-01,69,7912662.87,10364006.00,25,Recommended L1 offer of Shaktipeeth Infra & Co. (synthetic) for consideration
+253,221,104,ITEM-01,69,7912662.87,10364006.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+254,222,104,ITEM-01,69,7912662.87,10364006.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+255,223,105,ITEM-01,155,13172064.18,17252769.00,19,Recommended L1 offer of Sasmita Majhi Engineering (synthetic) for consideration
+256,224,105,ITEM-01,155,13172064.18,17252769.00,19,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+257,225,105,ITEM-01,155,13172064.18,17252769.00,19,Recommended for approval of Government at the rates recommended by the Technical Committee
+258,226,106,ITEM-01,60,21929090.03,28722722.00,24,Recommended L1 offer of Yogiraj Builders Pvt Ltd (synthetic) for consideration
+259,227,106,ITEM-01,60,21725037.70,28455455.00,24,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+260,228,106,ITEM-01,60,21725037.70,28455455.00,24,Recommended for approval of Government at the rates recommended by the Technical Committee
+261,229,107,ITEM-01,51,11333513.17,14844635.00,25,Recommended L1 offer of Udaya Power Systems Pvt Ltd (synthetic) for consideration
+262,230,107,ITEM-01,51,11210313.66,14683269.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+263,231,107,ITEM-01,51,11210313.66,14683269.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+264,232,108,ITEM-01,18,17425840.14,22824365.00,14,Recommended L1 offer of Vajra Infra Pvt Ltd (synthetic) for consideration
+265,233,108,ITEM-01,18,17425840.14,22824365.00,14,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+266,234,108,ITEM-01,18,17425840.14,22824365.00,14,Recommended for approval of Government at the rates recommended by the Technical Committee
+267,235,109,ITEM-01,168,849140.43,1112203.00,11,Recommended L1 offer of Mrutyunjay Satpathy Engineering (synthetic) for consideration
+268,236,110,ITEM-01,142,3981386.03,5214820.00,15,Recommended L1 offer of Trupti Parida Engineering (synthetic) for consideration
+269,237,111,ITEM-01,35,16775233.19,21972199.00,23,Recommended L1 offer of Indrayani Infratech Pvt Ltd (synthetic) for consideration
+270,238,111,ITEM-01,35,16468873.60,21570931.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+271,239,111,ITEM-01,35,16468873.60,21570931.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+272,240,112,ITEM-01,42,34857419.39,45656247.00,28,Recommended L1 offer of Vajra Constructions Pvt Ltd (synthetic) for consideration
+273,241,112,ITEM-01,42,31328785.90,41034445.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+274,242,112,ITEM-01,42,34857419.39,45656247.00,28,
+275,243,113,ITEM-01,47,77299080.65,101246336.00,23,Recommended L1 offer of Utkarsh Infra Pvt Ltd (synthetic) for consideration
+276,213,113,ITEM-02,47,77189716.26,101103090.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+277,214,113,ITEM-02,47,77189716.26,101103090.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+278,244,114,ITEM-01,24,93999054.43,123119961.00,13,Recommended L1 offer of Abhinav Infra Pvt Ltd (synthetic) for consideration
+279,245,114,ITEM-01,24,93999054.43,123119961.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+280,246,114,ITEM-01,24,93999054.43,123119961.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+281,247,115,ITEM-01,64,11843290.78,15512343.00,27,Recommended L1 offer of Kiran Infra Pvt Ltd (synthetic) for consideration
+282,248,115,ITEM-01,64,11843290.78,15512343.00,27,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+283,249,115,ITEM-01,64,11843290.78,15512343.00,27,Recommended for approval of Government at the rates recommended by the Technical Committee
+284,250,116,ITEM-01,118,9798682.18,12834314.00,29,Recommended L1 offer of Nilachal Projects & Associates (synthetic) for consideration
+285,251,116,ITEM-01,118,9798682.18,12834314.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+286,252,116,ITEM-01,118,9798682.18,12834314.00,29,Recommended for approval of Government at the rates recommended by the Technical Committee
+287,253,117,ITEM-01,94,28828622.36,37759729.00,30,Recommended L1 offer of Vikramshila Builders & Associates (synthetic) for consideration
+288,254,117,ITEM-01,94,28756274.12,37664968.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+289,255,117,ITEM-01,94,28756274.12,37664968.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+290,256,118,ITEM-01,69,4323506.23,5662929.00,7,Recommended L1 offer of Shaktipeeth Infra & Co. (synthetic) for consideration
+291,257,119,ITEM-01,132,3377424.66,4423750.00,10,Recommended L1 offer of Sudipta Biswal Engineering (synthetic) for consideration
+292,258,120,ITEM-01,105,42812851.08,56076273.00,23,Recommended L1 offer of Shaktipeeth Buildcon & Partners (synthetic) for consideration
+293,259,120,ITEM-01,105,42812851.08,56076273.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+294,260,120,ITEM-01,105,42812851.08,56076273.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+295,261,121,ITEM-01,33,45705099.93,59864540.00,25,Recommended L1 offer of Vasundhara Civil Works Pvt Ltd (synthetic) for consideration
+296,224,121,ITEM-02,33,45705099.93,59864540.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+297,225,121,ITEM-02,33,45705099.93,59864540.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+298,262,122,ITEM-01,73,3252025.39,4259503.00,13,Recommended L1 offer of Jyotirmay Engineering Works & Partners (synthetic) for consideration
+299,263,123,ITEM-01,16,21827266.03,28589354.00,23,Recommended L1 offer of Udaya Infra Pvt Ltd (synthetic) for consideration
+300,264,123,ITEM-01,16,21827266.03,28589354.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+301,265,123,ITEM-01,16,21827266.03,28589354.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+302,266,124,ITEM-01,88,53928494.21,70635541.00,27,Recommended L1 offer of Dhruva Constructions & Partners (synthetic) for consideration
+303,267,124,ITEM-01,88,53928494.21,70635541.00,27,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+304,268,124,ITEM-01,88,53928494.21,70635541.00,27,Recommended for approval of Government at the rates recommended by the Technical Committee
+305,269,125,ITEM-01,61,2007749.27,2629749.00,14,Recommended L1 offer of Sarathi Infratech Pvt Ltd (synthetic) for consideration
+306,270,126,ITEM-01,79,8047006.90,10539970.00,30,Recommended L1 offer of Prayas Engineering Works & Partners (synthetic) for consideration
+307,271,126,ITEM-01,79,8047006.90,10539970.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+308,272,126,ITEM-01,79,8047006.90,10539970.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+309,273,127,ITEM-01,148,4973185.75,6513880.00,6,Recommended L1 offer of Abhijit Moharana Builders (synthetic) for consideration
+310,274,128,ITEM-01,43,80376039.28,105276536.00,20,Recommended L1 offer of Jyotirmay Constructions Pvt Ltd (synthetic) for consideration
+311,275,128,ITEM-01,43,80376039.28,105276536.00,20,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+312,276,128,ITEM-01,43,80376039.28,105276536.00,20,Recommended for approval of Government at the rates recommended by the Technical Committee
+313,277,129,ITEM-01,107,27044377.07,35422726.00,16,Recommended L1 offer of Sarathi Builders & Co. (synthetic) for consideration
+314,278,129,ITEM-01,107,27044377.07,35422726.00,16,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+315,279,129,ITEM-01,107,27044377.07,35422726.00,16,Recommended for approval of Government at the rates recommended by the Technical Committee
+316,280,130,ITEM-01,59,5132103.42,6722028.00,21,Recommended L1 offer of Bhumika Buildcon Pvt Ltd (synthetic) for consideration
+317,278,130,ITEM-02,59,5132103.42,6722028.00,21,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+318,279,130,ITEM-02,59,5132103.42,6722028.00,21,Recommended for approval of Government at the rates recommended by the Technical Committee
+319,281,131,ITEM-01,25,15577536.56,20403458.00,25,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+320,282,131,ITEM-01,25,15577536.56,20403458.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+321,283,131,ITEM-01,25,15577536.56,20403458.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+322,284,132,ITEM-01,54,30502704.67,39952442.00,17,Recommended L1 offer of Utkarsh Buildcon Pvt Ltd (synthetic) for consideration
+323,285,132,ITEM-01,54,30502704.67,39952442.00,17,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+324,286,132,ITEM-01,54,30502704.67,39952442.00,17,Recommended for approval of Government at the rates recommended by the Technical Committee
+325,284,133,ITEM-02,82,11170926.46,14631679.00,24,Recommended L1 offer of Hiranmayee Infratech & Partners (synthetic) for consideration
+326,285,133,ITEM-02,82,11170926.46,14631679.00,24,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+327,286,133,ITEM-02,82,11170926.46,14631679.00,24,Recommended for approval of Government at the rates recommended by the Technical Committee
+328,287,134,ITEM-01,14,23292501.03,30508518.00,14,Recommended L1 offer of Swastik Power Systems Pvt Ltd (synthetic) for consideration
+329,288,134,ITEM-01,14,23292501.03,30508518.00,14,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+330,289,134,ITEM-01,14,23292501.03,30508518.00,14,Recommended for approval of Government at the rates recommended by the Technical Committee
+331,290,135,ITEM-01,146,12715465.24,16654717.00,30,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+332,271,135,ITEM-02,146,12715465.24,16654717.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+333,272,135,ITEM-02,146,12715465.24,16654717.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+334,291,136,ITEM-01,124,5118195.25,6703813.00,7,Recommended L1 offer of Ananya Lenka Constructions (synthetic) for consideration
+335,292,137,ITEM-01,67,53403311.12,69947657.00,25,Recommended L1 offer of Megha Power Systems Pvt Ltd (synthetic) for consideration
+336,293,137,ITEM-01,67,53403311.12,69947657.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+337,294,137,ITEM-01,67,53403311.12,69947657.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+338,295,138,ITEM-01,67,68837920.60,90163908.00,12,Recommended L1 offer of Megha Power Systems Pvt Ltd (synthetic) for consideration
+339,296,138,ITEM-01,67,68837920.60,90163908.00,12,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+340,297,138,ITEM-01,67,68837920.60,90163908.00,12,Recommended for approval of Government at the rates recommended by the Technical Committee
+341,298,139,ITEM-01,124,8760756.64,11474840.00,13,Recommended L1 offer of Ananya Lenka Constructions (synthetic) for consideration
+342,299,139,ITEM-01,124,8738185.26,11445276.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+343,300,139,ITEM-01,124,8738185.26,11445276.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+344,301,140,ITEM-01,18,22734842.79,29778096.00,28,Recommended L1 offer of Vajra Infra Pvt Ltd (synthetic) for consideration
+345,302,140,ITEM-01,18,22734842.79,29778096.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+346,303,140,ITEM-01,18,22734842.79,29778096.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+347,304,141,ITEM-01,115,3847165.81,5039019.00,14,Recommended L1 offer of Gourav Structurals & Associates (synthetic) for consideration
+348,281,142,ITEM-02,41,78254111.33,102497234.00,22,Recommended L1 offer of Sankalp Power Systems Pvt Ltd (synthetic) for consideration
+349,282,142,ITEM-02,41,77875574.40,102001427.00,22,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+350,283,142,ITEM-02,41,77875574.40,102001427.00,22,Recommended for approval of Government at the rates recommended by the Technical Committee
+351,305,143,ITEM-01,13,19115936.70,25038054.00,14,Recommended L1 offer of Pragati Buildcon Pvt Ltd (synthetic) for consideration
+352,306,143,ITEM-01,13,19059718.54,24964420.00,14,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+353,307,143,ITEM-01,13,19059718.54,24964420.00,14,Recommended for approval of Government at the rates recommended by the Technical Committee
+354,308,144,ITEM-01,48,68913310.86,90262654.00,19,Recommended L1 offer of Srijan Builders Pvt Ltd (synthetic) for consideration
+355,309,144,ITEM-01,48,68913310.86,90262654.00,19,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+356,310,144,ITEM-01,48,68913310.86,90262654.00,19,Recommended for approval of Government at the rates recommended by the Technical Committee
+357,311,145,ITEM-01,48,21283999.58,27877783.00,28,Recommended L1 offer of Srijan Builders Pvt Ltd (synthetic) for consideration
+358,312,145,ITEM-01,48,21283999.58,27877783.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+359,313,145,ITEM-01,48,21283999.58,27877783.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+360,314,146,ITEM-01,25,6529483.33,8552317.00,29,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+361,315,146,ITEM-01,25,6529483.33,8552317.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+362,316,146,ITEM-01,25,6529483.33,8552317.00,29,Recommended for approval of Government at the rates recommended by the Technical Committee
+363,317,147,ITEM-01,43,8249570.29,10805287.00,28,Recommended L1 offer of Jyotirmay Constructions Pvt Ltd (synthetic) for consideration
+364,318,147,ITEM-01,43,8249570.29,10805287.00,28,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+365,319,147,ITEM-01,43,8249570.29,10805287.00,28,Recommended for approval of Government at the rates recommended by the Technical Committee
+366,320,148,ITEM-01,167,2633995.92,3450008.00,15,Recommended L1 offer of Gitanjali Biswal Enterprises (synthetic) for consideration
+367,321,149,ITEM-01,118,4218086.45,5524850.00,14,Recommended L1 offer of Nilachal Projects & Associates (synthetic) for consideration
+368,322,150,ITEM-01,129,3854510.73,5048638.00,6,Recommended L1 offer of Kishore Rath Enterprises (synthetic) for consideration
+369,323,151,ITEM-01,85,14671755.43,19217066.00,13,Recommended L1 offer of Indrayani Infratech & Co. (synthetic) for consideration
+370,324,151,ITEM-01,85,14671755.43,19217066.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+371,325,151,ITEM-01,85,14671755.43,19217066.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+372,326,152,ITEM-01,80,20095633.63,26321260.00,30,Recommended L1 offer of Ekalavya Constructions & Co. (synthetic) for consideration
+373,327,152,ITEM-01,80,20082560.27,26304138.00,30,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+374,328,152,ITEM-01,80,20082560.27,26304138.00,30,Recommended for approval of Government at the rates recommended by the Technical Committee
+375,329,153,ITEM-01,79,4580718.37,5999825.00,11,Recommended L1 offer of Prayas Engineering Works & Partners (synthetic) for consideration
+376,330,154,ITEM-01,11,12780807.80,16740302.00,26,Recommended L1 offer of Navyug Infratech Pvt Ltd (synthetic) for consideration
+377,331,154,ITEM-01,11,12780807.80,16740302.00,26,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+378,332,154,ITEM-01,11,12780807.80,16740302.00,26,Recommended for approval of Government at the rates recommended by the Technical Committee
+379,333,155,ITEM-01,170,3189377.66,4177448.00,13,Recommended L1 offer of Hemant Sethi Builders (synthetic) for consideration
+380,334,156,ITEM-01,3,52259283.83,68449210.00,18,Recommended L1 offer of Kalinga Pradesh Electrical Projects Corporation Ltd (synthetic) for consideration
+381,335,156,ITEM-01,3,51042297.49,66855201.00,18,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+382,336,156,ITEM-01,3,51042297.49,66855201.00,18,Recommended for approval of Government at the rates recommended by the Technical Committee
+383,337,157,ITEM-01,41,31354366.64,41067951.00,25,Recommended L1 offer of Sankalp Power Systems Pvt Ltd (synthetic) for consideration
+384,338,157,ITEM-01,41,31354366.64,41067951.00,25,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+385,339,157,ITEM-01,41,31354366.64,41067951.00,25,Recommended for approval of Government at the rates recommended by the Technical Committee
+386,340,158,ITEM-01,90,4842828.12,6343136.00,18,Recommended L1 offer of Pavan Projects & Associates (synthetic) for consideration
+387,341,158,ITEM-01,90,4842828.12,6343136.00,18,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+388,342,158,ITEM-01,90,4842828.12,6343136.00,18,Recommended for approval of Government at the rates recommended by the Technical Committee
+389,343,159,ITEM-01,30,10930461.13,14316718.00,13,Recommended L1 offer of Nilachal Constructions Pvt Ltd (synthetic) for consideration
+390,344,159,ITEM-01,30,10930461.13,14316718.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+391,345,159,ITEM-01,30,10930461.13,14316718.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+392,346,160,ITEM-01,49,47011744.41,61575981.00,29,Recommended L1 offer of Deepjyoti Engineering Works Pvt Ltd (synthetic) for consideration
+393,347,160,ITEM-01,49,42204020.36,55278825.00,29,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+394,348,160,ITEM-01,49,47011744.41,61575981.00,29,
+395,349,161,ITEM-01,79,6412679.99,8399328.00,7,Recommended L1 offer of Prayas Engineering Works & Partners (synthetic) for consideration
+396,350,161,ITEM-01,79,6337858.71,8301328.00,7,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+397,351,161,ITEM-01,79,6337858.71,8301328.00,7,Recommended for approval of Government at the rates recommended by the Technical Committee
+398,352,162,ITEM-01,128,7904234.94,10352966.00,9,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+399,353,162,ITEM-01,128,7904234.94,10352966.00,9,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+400,354,162,ITEM-01,128,7904234.94,10352966.00,9,Recommended for approval of Government at the rates recommended by the Technical Committee
+401,349,163,ITEM-02,104,9817863.40,12859437.00,7,Recommended L1 offer of Udaya Buildcon & Co. (synthetic) for consideration
+402,350,163,ITEM-02,104,9817863.40,12859437.00,7,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+403,351,163,ITEM-02,104,9817863.40,12859437.00,7,Recommended for approval of Government at the rates recommended by the Technical Committee
+404,355,164,ITEM-01,92,7265247.37,9516020.00,12,Recommended L1 offer of Vasundhara Buildcon & Associates (synthetic) for consideration
+405,350,164,ITEM-03,92,7265247.37,9516020.00,12,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+406,351,164,ITEM-03,92,7265247.37,9516020.00,12,Recommended for approval of Government at the rates recommended by the Technical Committee
+407,356,165,ITEM-01,8,8694038.24,11387451.00,23,Recommended L1 offer of Kalinga Pradesh Urban Infrastructure Corporation Ltd (synthetic) for consideration
+408,357,165,ITEM-01,8,8483900.38,11112212.00,23,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+409,358,165,ITEM-01,8,8483900.38,11112212.00,23,Recommended for approval of Government at the rates recommended by the Technical Committee
+410,359,166,ITEM-01,61,12602161.09,16506311.00,13,Recommended L1 offer of Sarathi Infratech Pvt Ltd (synthetic) for consideration
+411,344,166,ITEM-02,61,12680410.98,16608802.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+412,345,166,ITEM-02,61,12680410.98,16608802.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+413,360,167,ITEM-01,128,5186632.29,6793450.00,13,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+414,361,167,ITEM-01,128,5186632.29,6793450.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+415,362,167,ITEM-01,128,5186632.29,6793450.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+416,305,168,ITEM-02,99,11424785.99,14964185.00,13,Recommended L1 offer of Utkarsh Power Systems & Associates (synthetic) for consideration
+417,306,168,ITEM-02,99,11503069.82,15066721.00,13,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+418,307,168,ITEM-02,99,11503069.82,15066721.00,13,Recommended for approval of Government at the rates recommended by the Technical Committee
+419,363,169,ITEM-01,83,5240561.57,6864088.00,7,Recommended L1 offer of Bhumika Civil Works & Partners (synthetic) for consideration
+420,357,169,ITEM-02,83,5240561.57,6864088.00,7,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+421,358,169,ITEM-02,83,5240561.57,6864088.00,7,Recommended for approval of Government at the rates recommended by the Technical Committee
+422,364,170,ITEM-01,80,21281506.08,27874517.00,7,Recommended L1 offer of Ekalavya Constructions & Co. (synthetic) for consideration
+423,365,170,ITEM-01,80,20990440.30,27493278.00,7,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+424,366,170,ITEM-01,80,20990440.30,27493278.00,7,Recommended for approval of Government at the rates recommended by the Technical Committee
+425,367,171,ITEM-01,121,7324103.74,9593111.00,8,Recommended L1 offer of Hemant Mohanty Constructions (synthetic) for consideration
+426,368,171,ITEM-01,121,7324103.74,9593111.00,8,Item-wise comparison with base estimate done; rates most favourable to Government recommended
+427,369,171,ITEM-01,121,7324103.74,9593111.00,8,Recommended for approval of Government at the rates recommended by the Technical Committee
+428,370,172,ITEM-01,25,4928231.38,6454997.00,12,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+429,371,173,ITEM-01,25,4967608.52,6506574.00,12,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+430,372,174,ITEM-01,25,5004841.50,6555341.00,8,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+431,317,175,ITEM-02,25,5091983.12,6669479.00,7,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+432,317,176,ITEM-03,25,4798524.00,6285106.00,13,Recommended L1 offer of Tejas Constructions Pvt Ltd (synthetic) for consideration
+433,373,177,ITEM-01,146,5073538.49,6645320.00,12,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+434,373,178,ITEM-02,146,5004189.82,6554488.00,15,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+435,374,179,ITEM-01,146,4926675.65,6452961.00,12,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+436,375,180,ITEM-01,146,4994497.86,6541794.00,11,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+437,27,181,ITEM-02,146,5173152.21,6775795.00,12,Recommended L1 offer of Bikash Dash Constructions (synthetic) for consideration
+438,376,182,ITEM-01,84,4783080.89,6264880.00,14,Recommended L1 offer of Sarathi Engineering Works & Associates (synthetic) for consideration
+439,377,183,ITEM-01,84,4980428.99,6523366.00,7,Recommended L1 offer of Sarathi Engineering Works & Associates (synthetic) for consideration
+440,377,184,ITEM-02,84,4865302.60,6372573.00,9,Recommended L1 offer of Sarathi Engineering Works & Associates (synthetic) for consideration
+441,378,185,ITEM-01,128,4880060.26,6391903.00,15,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+442,378,186,ITEM-02,128,4813079.04,6304171.00,7,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+443,378,187,ITEM-03,128,5071219.34,6642283.00,10,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+444,94,188,ITEM-02,128,4729236.64,6194354.00,14,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+445,379,189,ITEM-01,128,4855406.81,6359612.00,8,Recommended L1 offer of Bikash Mahapatra Engineering (synthetic) for consideration
+446,380,190,ITEM-01,108,4792710.41,6277492.00,13,Recommended L1 offer of Pragati Civil Works & Associates (synthetic) for consideration
+447,226,191,ITEM-02,108,4779420.77,6260085.00,9,Recommended L1 offer of Pragati Civil Works & Associates (synthetic) for consideration
+448,226,192,ITEM-03,108,4893540.43,6409558.00,14,Recommended L1 offer of Pragati Civil Works & Associates (synthetic) for consideration
+449,226,193,ITEM-04,108,5019890.06,6575052.00,13,Recommended L1 offer of Pragati Civil Works & Associates (synthetic) for consideration

@@ -1,0 +1,115 @@
+id,department_id,parent_office_id,level,name,district_id
+1,1,,EIC,"Office of the Engineer-in-Chief, Water Resources Department",2
+2,1,1,CE,"Office of the Chief Engineer, Water Resources",4
+3,1,2,SE,"Water Resources Circle, Dhanagiri",4
+4,1,3,EE,"Water Resources Division No.1, Suryakund",6
+5,1,4,AE,"Water Resources Sub-Division, Suryakund",6
+6,1,3,EE,"Water Resources Division No.2, Ratnagiri Vale",10
+7,1,6,AE,"Water Resources Sub-Division, Ratnagiri Vale",10
+8,1,1,CCE,"Office of the Chief Construction Engineer, Water Resources Zone-I",9
+9,1,8,SE,"Water Resources Circle, Kanakpur",9
+10,1,9,EE,"Water Resources Division No.1, Pushpagram",11
+11,1,10,AE,"Water Resources Sub-Division, Pushpagram",11
+12,1,9,EE,"Water Resources Division No.2, Rajsarovar",3
+13,1,12,AE,"Water Resources Sub-Division, Rajsarovar",3
+14,1,1,CCE,"Office of the Chief Construction Engineer, Water Resources Zone-II",2
+15,1,14,SE,"Water Resources Circle, Neelgiripur",2
+16,1,15,EE,"Water Resources Division No.1, Dhanagiri",4
+17,1,16,AE,"Water Resources Sub-Division, Dhanagiri",4
+18,1,15,EE,"Water Resources Division No.2, Vanshdhara",8
+19,1,18,AE,"Water Resources Sub-Division, Vanshdhara",8
+20,2,,EIC,"Office of the Engineer-in-Chief, Works Department",3
+21,2,20,CE,"Office of the Chief Engineer, Works",7
+22,2,21,SE,"Works Circle, Hiranyapur",7
+23,2,22,EE,"Works Division No.1, Ratnagiri Vale",10
+24,2,23,AE,"Works Sub-Division, Ratnagiri Vale",10
+25,2,22,EE,"Works Division No.2, Neelgiripur",2
+26,2,25,AE,"Works Sub-Division, Neelgiripur",2
+27,2,20,CCE,"Office of the Chief Construction Engineer, Works Zone-I",12
+28,2,27,SE,"Works Circle, Ambikagarh",12
+29,2,28,EE,"Works Division No.1, Rajsarovar",3
+30,2,29,AE,"Works Sub-Division, Rajsarovar",3
+31,2,28,EE,"Works Division No.2, Hiranyapur",7
+32,2,31,AE,"Works Sub-Division, Hiranyapur",7
+33,2,20,CCE,"Office of the Chief Construction Engineer, Works Zone-II",5
+34,2,33,SE,"Works Circle, Megharaj",5
+35,2,34,EE,"Works Division No.1, Vanshdhara",8
+36,2,35,AE,"Works Sub-Division, Vanshdhara",8
+37,2,34,EE,"Works Division No.2, Ambikagarh",12
+38,2,37,AE,"Works Sub-Division, Ambikagarh",12
+39,3,,EIC,"Office of the Engineer-in-Chief, Rural Development Department",1
+40,3,39,CE,"Office of the Chief Engineer, Rural Development",10
+41,3,40,SE,"Rural Development Circle, Ratnagiri Vale",10
+42,3,41,EE,"Rural Development Division No.1, Neelgiripur",2
+43,3,42,AE,"Rural Development Sub-Division, Neelgiripur",2
+44,3,41,EE,"Rural Development Division No.2, Suryakund",6
+45,3,44,AE,"Rural Development Sub-Division, Suryakund",6
+46,3,39,CCE,"Office of the Chief Construction Engineer, Rural Development Zone-I",3
+47,3,46,SE,"Rural Development Circle, Rajsarovar",3
+48,3,47,EE,"Rural Development Division No.1, Hiranyapur",7
+49,3,48,AE,"Rural Development Sub-Division, Hiranyapur",7
+50,3,47,EE,"Rural Development Division No.2, Pushpagram",11
+51,3,50,AE,"Rural Development Sub-Division, Pushpagram",11
+52,3,39,CCE,"Office of the Chief Construction Engineer, Rural Development Zone-II",8
+53,3,52,SE,"Rural Development Circle, Vanshdhara",8
+54,3,53,EE,"Rural Development Division No.1, Ambikagarh",12
+55,3,54,AE,"Rural Development Sub-Division, Ambikagarh",12
+56,3,53,EE,"Rural Development Division No.2, Dhanagiri",4
+57,3,56,AE,"Rural Development Sub-Division, Dhanagiri",4
+58,4,,EIC,"Office of the Engineer-in-Chief, Health & Family Welfare Department",2
+59,4,58,CE,"Office of the Chief Engineer, Health & Family Welfare",1
+60,4,59,SE,"Health & Family Welfare Circle, Sonapatna",1
+61,4,60,EE,"Health & Family Welfare Division No.1, Suryakund",6
+62,4,61,AE,"Health & Family Welfare Sub-Division, Suryakund",6
+63,4,60,EE,"Health & Family Welfare Division No.2, Ratnagiri Vale",10
+64,4,63,AE,"Health & Family Welfare Sub-Division, Ratnagiri Vale",10
+65,4,58,CCE,"Office of the Chief Construction Engineer, Health & Family Welfare Zone-I",6
+66,4,65,SE,"Health & Family Welfare Circle, Suryakund",6
+67,4,66,EE,"Health & Family Welfare Division No.1, Pushpagram",11
+68,4,67,AE,"Health & Family Welfare Sub-Division, Pushpagram",11
+69,4,66,EE,"Health & Family Welfare Division No.2, Rajsarovar",3
+70,4,69,AE,"Health & Family Welfare Sub-Division, Rajsarovar",3
+71,4,58,CCE,"Office of the Chief Construction Engineer, Health & Family Welfare Zone-II",11
+72,4,71,SE,"Health & Family Welfare Circle, Pushpagram",11
+73,4,72,EE,"Health & Family Welfare Division No.1, Dhanagiri",4
+74,4,73,AE,"Health & Family Welfare Sub-Division, Dhanagiri",4
+75,4,72,EE,"Health & Family Welfare Division No.2, Vanshdhara",8
+76,4,75,AE,"Health & Family Welfare Sub-Division, Vanshdhara",8
+77,5,,EIC,"Office of the Engineer-in-Chief, School & Mass Education Department",3
+78,5,77,CE,"Office of the Chief Engineer, School & Mass Education",4
+79,5,78,SE,"School & Mass Education Circle, Dhanagiri",4
+80,5,79,EE,"School & Mass Education Division No.1, Ratnagiri Vale",10
+81,5,80,AE,"School & Mass Education Sub-Division, Ratnagiri Vale",10
+82,5,79,EE,"School & Mass Education Division No.2, Neelgiripur",2
+83,5,82,AE,"School & Mass Education Sub-Division, Neelgiripur",2
+84,5,77,CCE,"Office of the Chief Construction Engineer, School & Mass Education Zone-I",9
+85,5,84,SE,"School & Mass Education Circle, Kanakpur",9
+86,5,85,EE,"School & Mass Education Division No.1, Rajsarovar",3
+87,5,86,AE,"School & Mass Education Sub-Division, Rajsarovar",3
+88,5,85,EE,"School & Mass Education Division No.2, Hiranyapur",7
+89,5,88,AE,"School & Mass Education Sub-Division, Hiranyapur",7
+90,5,77,CCE,"Office of the Chief Construction Engineer, School & Mass Education Zone-II",2
+91,5,90,SE,"School & Mass Education Circle, Neelgiripur",2
+92,5,91,EE,"School & Mass Education Division No.1, Vanshdhara",8
+93,5,92,AE,"School & Mass Education Sub-Division, Vanshdhara",8
+94,5,91,EE,"School & Mass Education Division No.2, Ambikagarh",12
+95,5,94,AE,"School & Mass Education Sub-Division, Ambikagarh",12
+96,6,,EIC,"Office of the Engineer-in-Chief, Housing & Urban Development Department",1
+97,6,96,CE,"Office of the Chief Engineer, Housing & Urban Development",7
+98,6,97,SE,"Housing & Urban Development Circle, Hiranyapur",7
+99,6,98,EE,"Housing & Urban Development Division No.1, Neelgiripur",2
+100,6,99,AE,"Housing & Urban Development Sub-Division, Neelgiripur",2
+101,6,98,EE,"Housing & Urban Development Division No.2, Suryakund",6
+102,6,101,AE,"Housing & Urban Development Sub-Division, Suryakund",6
+103,6,96,CCE,"Office of the Chief Construction Engineer, Housing & Urban Development Zone-I",12
+104,6,103,SE,"Housing & Urban Development Circle, Ambikagarh",12
+105,6,104,EE,"Housing & Urban Development Division No.1, Hiranyapur",7
+106,6,105,AE,"Housing & Urban Development Sub-Division, Hiranyapur",7
+107,6,104,EE,"Housing & Urban Development Division No.2, Pushpagram",11
+108,6,107,AE,"Housing & Urban Development Sub-Division, Pushpagram",11
+109,6,96,CCE,"Office of the Chief Construction Engineer, Housing & Urban Development Zone-II",5
+110,6,109,SE,"Housing & Urban Development Circle, Megharaj",5
+111,6,110,EE,"Housing & Urban Development Division No.1, Ambikagarh",12
+112,6,111,AE,"Housing & Urban Development Sub-Division, Ambikagarh",12
+113,6,110,EE,"Housing & Urban Development Division No.2, Dhanagiri",4
+114,6,113,AE,"Housing & Urban Development Sub-Division, Dhanagiri",4

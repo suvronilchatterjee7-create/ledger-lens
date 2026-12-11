@@ -1,0 +1,2577 @@
+id,project_id,work_id,report_date,physical_progress_pct,financial_progress_pct,reported_expenditure,remarks
+1,1,1,2025-09-30,0.06,0.00,0,Slow progress due to monsoon
+2,1,1,2025-10-31,0.63,0.02,33920.00,Work progressing as per schedule
+3,1,1,2025-11-30,1.75,0.26,458633.00,Work in progress
+4,1,1,2025-12-31,3.45,0.73,1281716.00,Work progressing as per schedule
+5,1,1,2026-01-31,5.65,1.44,2527459.00,Material mobilised; work in progress
+6,1,1,2026-02-28,8.03,2.36,4144004.00,Material mobilised; work in progress
+7,1,1,2026-03-31,11.07,4.09,7188648.00,Work in progress
+8,1,1,2026-04-30,14.37,8.81,15499121.00,Material mobilised; work in progress
+9,1,1,2026-05-31,18.12,13.94,15499121.00,Work in progress
+10,1,1,2026-06-30,22.03,19.76,34777858.00,Material mobilised; work in progress
+11,1,1,2026-07-31,23.93,25.84,45465198.00,Slow progress due to monsoon
+12,1,1,2026-08-31,25.88,28.79,50663693.00,Slow progress due to monsoon
+13,1,1,2026-09-30,27.81,31.82,55992758.00,Slow progress due to monsoon
+14,1,1,2026-10-31,32.37,34.82,61264239.00,Work progressing as per schedule
+15,1,1,2026-11-30,36.94,41.91,73742097.00,Material mobilised; work in progress
+16,1,2,2025-11-30,0.16,0.00,0,Work in progress
+17,1,2,2025-12-31,1.21,0.00,0,Material mobilised; work in progress
+18,1,2,2026-01-31,3.19,0.50,95195.00,Work in progress
+19,1,2,2026-02-28,5.70,0.50,95195.00,Work progressing as per schedule
+20,1,2,2026-03-31,9.19,2.94,559154.00,Work progressing as per schedule
+21,1,2,2026-04-30,11.94,2.94,559154.00,Work in progress
+22,1,2,2026-05-31,16.20,7.20,1370810.00,Material mobilised; work in progress
+23,1,2,2026-06-30,16.20,7.20,1370810.00,Work in progress
+24,1,2,2026-07-31,24.33,15.33,2917371.00,Slow progress due to monsoon
+25,1,2,2026-08-31,24.33,15.33,2917371.00,Slow progress due to monsoon
+26,1,2,2026-09-30,28.52,19.52,3713648.00,Slow progress due to monsoon
+27,1,2,2026-10-31,28.52,19.52,3713648.00,Work progressing as per schedule
+28,1,2,2026-11-30,39.23,30.23,5752354.00,Material mobilised; work in progress
+29,1,3,2026-01-31,0.02,0.00,0,Work in progress
+30,1,3,2026-02-28,1.78,0.00,0,Work in progress
+31,1,3,2026-03-31,6.73,0.21,79749.00,Work in progress
+32,1,3,2026-04-30,9.21,0.21,79749.00,Work progressing as per schedule
+33,1,3,2026-05-31,17.30,8.30,3185548.00,Work in progress
+34,1,3,2026-06-30,17.30,8.30,3185548.00,Work in progress
+35,1,3,2026-07-31,39.06,32.56,12500936.00,Slow progress due to monsoon
+36,1,3,2026-08-31,41.56,32.56,12500936.00,Slow progress due to monsoon
+37,1,3,2026-09-30,49.50,47.98,18423220.00,Slow progress due to monsoon
+38,1,3,2026-10-31,56.98,47.98,18423220.00,Work in progress
+39,1,3,2026-11-30,72.17,72.87,27980593.00,Material mobilised; work in progress
+40,2,4,2025-03-31,0.50,0.00,0,Work in progress
+41,2,4,2025-04-30,2.07,0.00,0,Material mobilised; work in progress
+42,2,4,2025-05-31,4.72,0.65,132796.00,Work progressing as per schedule
+43,2,4,2025-06-30,8.16,0.65,132796.00,Work progressing as per schedule
+44,2,4,2025-07-31,10.03,3.62,739758.00,Slow progress due to monsoon
+45,2,4,2025-08-31,12.06,3.62,739758.00,Slow progress due to monsoon
+46,2,4,2025-09-30,14.15,5.80,1186729.00,Slow progress due to monsoon
+47,2,4,2025-10-31,14.80,5.80,1186729.00,Work in progress
+48,2,4,2025-11-30,19.37,10.37,1186729.00,Work in progress
+49,2,4,2025-12-31,19.37,10.37,2120207.00,Work progressing as per schedule
+50,2,4,2026-01-31,34.11,25.11,5136458.00,Work in progress
+51,2,4,2026-02-28,34.11,25.11,5136458.00,Material mobilised; work in progress
+52,2,4,2026-03-31,50.77,45.35,9275008.00,Work in progress
+53,2,4,2026-04-30,54.35,45.35,9275008.00,Work in progress
+54,2,4,2026-05-31,64.10,64.20,13131505.00,Work in progress
+55,2,4,2026-06-30,70.37,64.20,13131505.00,Work progressing as per schedule
+56,2,4,2026-07-31,73.18,77.76,15903946.00,Slow progress due to monsoon
+57,2,4,2026-08-31,75.91,77.76,15903946.00,Slow progress due to monsoon
+58,2,4,2026-09-30,78.46,82.42,16857936.00,Slow progress due to monsoon
+59,2,4,2026-10-31,83.95,82.42,16857936.00,Work progressing as per schedule
+60,2,4,2026-11-30,88.67,89.19,18242740.00,Work progressing as per schedule
+61,2,5,2025-04-30,0.69,0.00,0,Work in progress
+62,2,5,2025-05-31,4.04,0.00,0,Work in progress
+63,2,5,2025-06-30,9.54,1.42,61422.00,Work progressing as per schedule
+64,2,5,2025-07-31,10.42,1.42,61422.00,Slow progress due to monsoon
+65,2,5,2025-08-31,15.15,6.15,61422.00,Slow progress due to monsoon
+66,2,5,2025-09-30,15.15,6.15,266751.00,Slow progress due to monsoon
+67,2,5,2025-10-31,22.34,13.34,578749.00,Material mobilised; work in progress
+68,2,5,2025-11-30,22.34,13.34,578749.00,Work in progress
+69,2,5,2025-12-31,49.73,40.73,578749.00,Material mobilised; work in progress
+70,2,5,2026-01-31,49.73,40.73,1766466.00,Work in progress
+71,2,5,2026-02-28,70.26,70.07,3039217.00,Material mobilised; work in progress
+72,2,5,2026-03-31,79.07,70.07,3039217.00,Work progressing as per schedule
+73,2,5,2026-04-30,87.67,88.08,3820627.00,Work progressing as per schedule
+74,2,5,2026-05-31,94.13,88.08,3820627.00,Work progressing as per schedule
+75,2,5,2026-06-30,98.29,96.78,3820627.00,Material mobilised; work in progress
+76,2,5,2026-07-31,99.41,96.78,4197716.00,Slow progress due to monsoon
+77,2,5,2026-08-31,99.95,99.69,4324146.00,Slow progress due to monsoon
+78,2,5,2026-09-30,100.00,100.00,4337528.00,Slow progress due to monsoon
+79,2,5,2026-10-31,100.00,100.00,4337528.00,Work completed
+80,3,6,2024-11-30,6.84,0.00,0,Work progressing as per schedule
+81,3,6,2024-12-31,10.86,1.86,0,Work progressing as per schedule
+82,3,6,2025-01-31,24.86,15.86,2856441.00,Material mobilised; work in progress
+83,3,6,2025-02-28,62.57,53.57,2856441.00,Work in progress
+84,3,6,2025-03-31,94.31,85.31,9648948.00,Material mobilised; work in progress
+85,3,6,2025-04-30,100.00,100.00,17781769.00,Work completed
+86,3,6,2025-05-31,100.00,100.00,18012505.00,Work completed
+87,3,7,2024-10-31,0.12,0.00,0,Work in progress
+88,3,7,2024-11-30,4.15,-0.01,0,Work progressing as per schedule
+89,3,7,2024-12-31,8.82,-0.18,-14623.00,Material mobilised; work in progress
+90,3,7,2025-01-31,8.42,-0.58,-46724.00,Work progressing as per schedule
+91,3,7,2025-02-28,15.61,6.61,532154.00,Work in progress
+92,3,7,2025-03-31,28.00,19.00,1530788.00,Work progressing as per schedule
+93,3,7,2025-04-30,44.86,35.86,2888451.00,Material mobilised; work in progress
+94,3,7,2025-05-31,73.97,64.97,5234308.00,Work in progress
+95,3,7,2025-06-30,93.56,85.97,6925833.00,Work in progress
+96,3,7,2025-07-31,96.80,94.66,6925833.00,Slow progress due to monsoon
+97,3,7,2025-08-31,98.98,97.34,7841963.00,Slow progress due to monsoon
+98,3,7,2025-09-30,99.94,99.15,7987385.00,Slow progress due to monsoon
+99,3,7,2025-10-31,100.00,100.00,7991089.00,Work completed
+100,3,7,2025-11-30,100.00,100.00,8055903.00,Work completed
+101,4,8,2025-10-31,0.02,0.00,0,Work progressing as per schedule
+102,4,8,2025-11-30,5.49,0.00,0,Work progressing as per schedule
+103,4,8,2025-12-31,12.43,3.43,0,Work in progress
+104,4,8,2026-01-31,12.43,3.43,233787.00,Work in progress
+105,4,8,2026-02-28,33.82,24.82,1689654.00,Work in progress
+106,4,8,2026-03-31,33.82,24.82,1689654.00,Work in progress
+107,4,8,2026-04-30,74.35,65.35,4449400.00,Work in progress
+108,4,8,2026-05-31,74.35,65.35,4449400.00,Work progressing as per schedule
+109,4,8,2026-06-30,100.00,100.00,6808716.00,Work completed
+110,4,8,2026-07-31,100.00,100.00,6808716.00,Slow progress due to monsoon
+111,4,9,2026-02-28,0.25,0.00,0,Work in progress
+112,4,9,2026-03-31,1.29,0.00,0,Material mobilised; work in progress
+113,4,9,2026-04-30,2.99,0.20,21327.00,Work in progress
+114,4,9,2026-05-31,5.42,0.20,21327.00,Work progressing as per schedule
+115,4,9,2026-06-30,8.36,0.84,89953.00,Work progressing as per schedule
+116,4,9,2026-07-31,9.84,0.84,89953.00,Slow progress due to monsoon
+117,4,9,2026-08-31,10.74,1.74,187688.00,Slow progress due to monsoon
+118,4,9,2026-09-30,10.74,1.74,187688.00,Slow progress due to monsoon
+119,4,9,2026-10-31,11.76,2.76,297365.00,Work in progress
+120,4,9,2026-11-30,11.76,2.76,297365.00,Material mobilised; work in progress
+121,5,10,2025-09-30,0.03,0.00,0,Slow progress due to monsoon
+122,5,10,2025-10-31,0.60,0.00,1000.00,Work progressing as per schedule
+123,5,10,2025-11-30,1.79,0.09,19623.00,Work in progress
+124,5,10,2025-12-31,3.64,0.28,58697.00,Work progressing as per schedule
+125,5,10,2026-01-31,6.06,0.57,119205.00,Work progressing as per schedule
+126,5,10,2026-02-28,8.70,1.29,270483.00,Work progressing as per schedule
+127,5,10,2026-03-31,11.64,2.64,553137.00,Material mobilised; work in progress
+128,5,10,2026-04-30,13.73,4.73,553137.00,Material mobilised; work in progress
+129,5,10,2026-05-31,16.19,7.19,1506011.00,Work progressing as per schedule
+130,5,10,2026-06-30,18.98,9.98,2089866.00,Work in progress
+131,5,10,2026-07-31,21.95,12.95,2713328.00,Slow progress due to monsoon
+132,5,10,2026-08-31,23.67,14.67,2713328.00,Slow progress due to monsoon
+133,5,10,2026-09-30,25.43,16.43,3441776.00,Slow progress due to monsoon
+134,5,10,2026-10-31,27.17,18.17,3805674.00,Work in progress
+135,5,10,2026-11-30,32.44,23.44,4909405.00,Work in progress
+136,5,11,2025-12-31,0.29,0.00,0,Material mobilised; work in progress
+137,5,11,2026-01-31,1.48,0.00,0,Work progressing as per schedule
+138,5,11,2026-02-28,3.28,0.00,0,Work in progress
+139,5,11,2026-03-31,6.00,0.10,23119.00,Work in progress
+140,5,11,2026-04-30,9.30,0.41,23119.00,Material mobilised; work in progress
+141,5,11,2026-05-31,10.39,1.39,319196.00,Work in progress
+142,5,11,2026-06-30,12.46,3.46,319196.00,Work in progress
+143,5,11,2026-07-31,14.72,5.72,1311212.00,Slow progress due to monsoon
+144,5,11,2026-08-31,15.85,6.85,1570216.00,Slow progress due to monsoon
+145,5,11,2026-09-30,17.15,8.15,1868919.00,Slow progress due to monsoon
+146,5,11,2026-10-31,18.77,9.77,1868919.00,Material mobilised; work in progress
+147,5,11,2026-11-30,23.75,14.75,3383933.00,Work in progress
+148,7,14,2025-07-31,0.00,0.00,0,Slow progress due to monsoon
+149,7,14,2025-08-31,0.10,0.00,0,Slow progress due to monsoon
+150,7,14,2025-09-30,0.31,0.02,2328.00,Slow progress due to monsoon
+151,7,14,2025-10-31,1.20,0.02,2328.00,Work in progress
+152,7,14,2025-11-30,2.58,0.23,28129.00,Work progressing as per schedule
+153,7,14,2025-12-31,4.51,0.23,28129.00,Work in progress
+154,7,14,2026-01-31,6.90,0.86,105712.00,Work in progress
+155,7,14,2026-02-28,9.43,0.86,105712.00,Work progressing as per schedule
+156,7,14,2026-03-31,11.76,2.76,341507.00,Work progressing as per schedule
+157,7,14,2026-04-30,11.76,2.76,341507.00,Work progressing as per schedule
+158,7,14,2026-05-31,19.46,10.46,1291770.00,Work progressing as per schedule
+159,7,14,2026-06-30,19.46,10.46,1291770.00,Work progressing as per schedule
+160,7,14,2026-07-31,25.65,22.12,2732969.00,Slow progress due to monsoon
+161,7,14,2026-08-31,27.60,22.12,2732969.00,Slow progress due to monsoon
+162,7,14,2026-09-30,29.53,28.81,2732969.00,Slow progress due to monsoon
+163,7,14,2026-10-31,34.07,28.81,3559492.00,Work progressing as per schedule
+164,7,14,2026-11-30,38.60,40.02,4944226.00,Material mobilised; work in progress
+165,7,15,2025-09-30,0.01,0.00,0,Slow progress due to monsoon
+166,7,15,2025-10-31,0.50,0.00,0,Work in progress
+167,7,15,2025-11-30,1.60,0.01,627.00,Work in progress
+168,7,15,2025-12-31,3.33,0.01,627.00,Work progressing as per schedule
+169,7,15,2026-01-31,5.62,0.06,4148.00,Work progressing as per schedule
+170,7,15,2026-02-28,8.13,0.06,4148.00,Work progressing as per schedule
+171,7,15,2026-03-31,9.14,0.14,10120.00,Work in progress
+172,7,15,2026-04-30,9.14,0.14,10120.00,Work in progress
+173,7,15,2026-05-31,10.20,1.20,88815.00,Material mobilised; work in progress
+174,7,15,2026-06-30,10.20,1.20,88815.00,Work in progress
+175,7,15,2026-07-31,14.43,5.43,88815.00,Slow progress due to monsoon
+176,7,15,2026-08-31,14.43,5.43,403152.00,Slow progress due to monsoon
+177,7,15,2026-09-30,17.76,8.76,403152.00,Slow progress due to monsoon
+178,7,15,2026-10-31,17.76,8.76,650252.00,Work in progress
+179,7,15,2026-11-30,23.53,14.53,1078389.00,Work in progress
+180,8,16,2024-12-31,0.34,0.00,0,Material mobilised; work in progress
+181,8,16,2025-01-31,1.41,0.00,0,Material mobilised; work in progress
+182,8,16,2025-02-28,2.97,0.03,0,Material mobilised; work in progress
+183,8,16,2025-03-31,5.28,0.03,6547.00,Material mobilised; work in progress
+184,8,16,2025-04-30,8.07,0.12,24509.00,Work progressing as per schedule
+185,8,16,2025-05-31,9.12,0.12,24509.00,Work progressing as per schedule
+186,8,16,2025-06-30,10.27,1.27,261465.00,Work progressing as per schedule
+187,8,16,2025-07-31,10.27,1.27,261465.00,Slow progress due to monsoon
+188,8,16,2025-08-31,15.15,6.15,261465.00,Slow progress due to monsoon
+189,8,16,2025-09-30,15.15,6.15,1263980.00,Slow progress due to monsoon
+190,8,16,2025-10-31,18.93,9.93,2041120.00,Work in progress
+191,8,16,2025-11-30,18.93,9.93,2041120.00,Material mobilised; work in progress
+192,8,16,2025-12-31,28.65,19.65,4040369.00,Work in progress
+193,8,16,2026-01-31,28.65,19.65,4040369.00,Work in progress
+194,8,16,2026-02-28,40.17,31.17,6408559.00,Material mobilised; work in progress
+195,8,16,2026-03-31,40.17,31.17,6408559.00,Material mobilised; work in progress
+196,8,16,2026-04-30,51.92,42.92,8824186.00,Work progressing as per schedule
+197,8,16,2026-05-31,51.92,42.92,8824186.00,Material mobilised; work in progress
+198,8,16,2026-06-30,64.89,55.89,11491793.00,Material mobilised; work in progress
+199,8,16,2026-07-31,64.89,55.89,11491793.00,Slow progress due to monsoon
+200,8,16,2026-08-31,71.37,66.17,13604256.00,Slow progress due to monsoon
+201,8,16,2026-09-30,73.51,66.17,13604256.00,Slow progress due to monsoon
+202,8,16,2026-10-31,78.24,72.98,15005373.00,Material mobilised; work in progress
+203,8,16,2026-11-30,81.98,72.98,15005373.00,Work progressing as per schedule
+204,8,17,2025-03-31,0.06,0.00,0,Work progressing as per schedule
+205,8,17,2025-04-30,0.72,0.00,0,Work progressing as per schedule
+206,8,17,2025-05-31,2.12,0.10,36987.00,Work progressing as per schedule
+207,8,17,2025-06-30,4.12,0.10,36987.00,Work in progress
+208,8,17,2025-07-31,5.25,0.58,211342.00,Slow progress due to monsoon
+209,8,17,2025-08-31,6.50,0.58,211342.00,Slow progress due to monsoon
+210,8,17,2025-09-30,7.81,1.06,211342.00,Slow progress due to monsoon
+211,8,17,2025-10-31,10.06,1.06,390163.00,Material mobilised; work in progress
+212,8,17,2025-11-30,11.44,2.44,894739.00,Material mobilised; work in progress
+213,8,17,2025-12-31,11.44,2.44,894739.00,Work in progress
+214,8,17,2026-01-31,16.13,7.13,2614148.00,Material mobilised; work in progress
+215,8,17,2026-02-28,16.13,7.13,2614148.00,Work progressing as per schedule
+216,8,17,2026-03-31,25.62,16.62,6096019.00,Work in progress
+217,8,17,2026-04-30,25.62,16.62,6096019.00,Material mobilised; work in progress
+218,8,17,2026-05-31,39.97,30.97,11360634.00,Work in progress
+219,8,17,2026-06-30,39.97,30.97,11360634.00,Material mobilised; work in progress
+220,8,17,2026-07-31,51.83,47.53,17438591.00,Slow progress due to monsoon
+221,8,17,2026-08-31,54.31,47.53,17438591.00,Slow progress due to monsoon
+222,8,17,2026-09-30,56.70,53.67,19691444.00,Slow progress due to monsoon
+223,8,17,2026-10-31,62.13,53.67,19691444.00,Work progressing as per schedule
+224,8,17,2026-11-30,67.26,67.22,24660285.00,Work in progress
+225,8,18,2025-04-30,0.04,0.00,0,Work in progress
+226,8,18,2025-05-31,1.58,0.01,3303.00,Work progressing as per schedule
+227,8,18,2025-06-30,4.97,0.25,135410.00,Material mobilised; work in progress
+228,8,18,2025-07-31,7.10,0.86,464926.00,Slow progress due to monsoon
+229,8,18,2025-08-31,9.55,1.69,918089.00,Slow progress due to monsoon
+230,8,18,2025-09-30,11.91,2.91,1580546.00,Slow progress due to monsoon
+231,8,18,2025-10-31,13.58,4.58,2487584.00,Material mobilised; work in progress
+232,8,18,2025-11-30,18.51,9.51,5165805.00,Work progressing as per schedule
+233,8,18,2025-12-31,25.66,16.66,9050190.00,Work progressing as per schedule
+234,8,18,2026-01-31,34.26,25.26,9050190.00,Work in progress
+235,8,18,2026-02-28,46.10,37.10,13724958.00,Work in progress
+236,8,18,2026-03-31,57.78,48.78,26507210.00,Material mobilised; work in progress
+237,8,18,2026-04-30,71.13,63.73,26507210.00,Work progressing as per schedule
+238,8,18,2026-05-31,79.32,75.61,41086090.00,Work in progress
+239,8,18,2026-06-30,86.32,85.46,46438079.00,Work in progress
+240,8,18,2026-07-31,89.19,93.36,46438079.00,Slow progress due to monsoon
+241,8,18,2026-08-31,91.79,96.04,52186400.00,Slow progress due to monsoon
+242,8,18,2026-09-30,94.00,97.91,52186400.00,Slow progress due to monsoon
+243,8,18,2026-10-31,97.88,98.67,53617174.00,Work progressing as per schedule
+244,8,18,2026-11-30,99.80,99.54,54089069.00,Material mobilised; work in progress
+245,9,19,2025-02-28,0.18,0.00,0,Work in progress
+246,9,19,2025-03-31,2.24,0.00,0,Material mobilised; work in progress
+247,9,19,2025-04-30,6.16,0.87,0,Work progressing as per schedule
+248,9,19,2025-05-31,9.87,0.87,228870.00,Work progressing as per schedule
+249,9,19,2025-06-30,16.73,7.73,2033396.00,Material mobilised; work in progress
+250,9,19,2025-07-31,16.73,7.73,2033396.00,Slow progress due to monsoon
+251,9,19,2025-08-31,26.17,19.15,2033396.00,Slow progress due to monsoon
+252,9,19,2025-09-30,28.15,19.15,5034917.00,Slow progress due to monsoon
+253,9,19,2025-10-31,38.71,29.71,7811327.00,Material mobilised; work in progress
+254,9,19,2025-11-30,38.71,29.71,7811327.00,Material mobilised; work in progress
+255,9,19,2025-12-31,58.00,55.64,14630673.00,Work in progress
+256,9,19,2026-01-31,64.64,55.64,14630673.00,Work in progress
+257,9,19,2026-02-28,75.27,83.57,21973133.00,Work in progress
+258,9,19,2026-03-31,83.22,83.57,21973133.00,Material mobilised; work in progress
+259,9,19,2026-04-30,89.79,95.14,25016688.00,Material mobilised; work in progress
+260,9,19,2026-05-31,95.11,95.14,25016688.00,Work in progress
+261,9,19,2026-06-30,98.53,98.97,26023095.00,Work in progress
+262,9,19,2026-07-31,99.46,98.97,26023095.00,Slow progress due to monsoon
+263,9,19,2026-08-31,99.94,99.91,26270355.00,Slow progress due to monsoon
+264,9,19,2026-09-30,100.00,100.00,26270355.00,Slow progress due to monsoon
+265,9,19,2026-10-31,100.00,100.00,26294656.00,Work completed
+266,9,20,2025-02-28,5.03,0.00,0,Material mobilised; work in progress
+267,9,20,2025-03-31,9.31,0.31,0,Work in progress
+268,9,20,2025-04-30,23.17,14.17,933915.00,Work progressing as per schedule
+269,9,20,2025-05-31,77.96,68.96,4545980.00,Work in progress
+270,9,20,2025-06-30,98.37,99.72,4545980.00,Material mobilised; work in progress
+271,9,20,2025-07-31,100.00,100.00,6592198.00,Slow progress due to monsoon
+272,9,20,2025-08-31,61.30,100.00,6592198.00,Work in progress
+273,10,21,2026-01-31,0.19,0.00,0,Work in progress
+274,10,21,2026-02-28,1.83,0.00,0,Work in progress
+275,10,21,2026-03-31,5.40,0.17,18447.00,Material mobilised; work in progress
+276,10,21,2026-04-30,9.17,0.17,18447.00,Work progressing as per schedule
+277,10,21,2026-05-31,14.41,5.41,589798.00,Material mobilised; work in progress
+278,10,21,2026-06-30,14.41,5.41,589798.00,Work progressing as per schedule
+279,10,21,2026-07-31,27.70,20.43,2227945.00,Slow progress due to monsoon
+280,10,21,2026-08-31,29.43,20.43,2227945.00,Slow progress due to monsoon
+281,10,21,2026-09-30,35.23,32.00,3489317.00,Slow progress due to monsoon
+282,10,21,2026-10-31,41.00,32.00,3489317.00,Work progressing as per schedule
+283,10,21,2026-11-30,52.95,56.55,3489317.00,Work in progress
+284,10,22,2026-02-28,0.13,0.00,0,Work in progress
+285,10,22,2026-03-31,1.86,0.00,0,Work progressing as per schedule
+286,10,22,2026-04-30,5.24,1.29,222875.00,Material mobilised; work in progress
+287,10,22,2026-05-31,10.26,1.29,222875.00,Work progressing as per schedule
+288,10,22,2026-06-30,16.32,7.32,1263276.00,Work progressing as per schedule
+289,10,22,2026-07-31,16.32,7.32,1263276.00,Slow progress due to monsoon
+290,10,22,2026-08-31,22.89,14.72,2539899.00,Slow progress due to monsoon
+291,10,22,2026-09-30,23.72,14.72,2539899.00,Slow progress due to monsoon
+292,10,22,2026-10-31,29.57,20.57,3550347.00,Material mobilised; work in progress
+293,10,22,2026-11-30,29.57,20.57,3550347.00,Material mobilised; work in progress
+294,11,23,2025-12-31,0.29,0.00,0,Work progressing as per schedule
+295,11,23,2026-01-31,1.56,0.00,0,Work in progress
+296,11,23,2026-02-28,3.50,0.65,0,Work progressing as per schedule
+297,11,23,2026-03-31,6.45,0.65,211811.00,Work in progress
+298,11,23,2026-04-30,10.01,2.67,874795.00,Work in progress
+299,11,23,2026-05-31,11.67,2.67,874795.00,Material mobilised; work in progress
+300,11,23,2026-06-30,16.20,7.20,2361616.00,Work in progress
+301,11,23,2026-07-31,16.20,7.20,2361616.00,Slow progress due to monsoon
+302,11,23,2026-08-31,20.76,11.76,3857815.00,Slow progress due to monsoon
+303,11,23,2026-09-30,20.76,11.76,3857815.00,Slow progress due to monsoon
+304,11,23,2026-10-31,25.55,16.55,5427275.00,Material mobilised; work in progress
+305,11,23,2026-11-30,25.55,16.55,5427275.00,Work progressing as per schedule
+306,11,24,2026-03-31,2.16,0.00,0,Material mobilised; work in progress
+307,11,24,2026-04-30,8.38,0.00,0,Work in progress
+308,11,24,2026-05-31,11.22,2.22,0,Work in progress
+309,11,24,2026-06-30,11.22,2.22,410153.00,Work progressing as per schedule
+310,11,24,2026-07-31,24.45,15.45,2857059.00,Slow progress due to monsoon
+311,11,24,2026-08-31,24.45,15.45,2857059.00,Slow progress due to monsoon
+312,11,24,2026-09-30,42.49,33.49,6192474.00,Slow progress due to monsoon
+313,11,24,2026-10-31,42.49,33.49,6192474.00,Material mobilised; work in progress
+314,11,24,2026-11-30,74.66,75.06,6192474.00,Work in progress
+315,11,25,2026-06-30,0.19,0.00,0,Work in progress
+316,11,25,2026-07-31,0.51,0.00,0,Slow progress due to monsoon
+317,11,25,2026-08-31,0.99,0.06,7052.00,Slow progress due to monsoon
+318,11,25,2026-09-30,1.59,0.06,7052.00,Slow progress due to monsoon
+319,11,25,2026-10-31,3.46,0.20,7052.00,Work progressing as per schedule
+320,11,25,2026-11-30,5.89,0.20,21972.00,Work progressing as per schedule
+321,11,26,2026-06-30,1.07,0.00,0,Material mobilised; work in progress
+322,11,26,2026-07-31,2.48,0.00,0,Slow progress due to monsoon
+323,11,26,2026-08-31,4.40,1.80,653490.00,Slow progress due to monsoon
+324,11,26,2026-09-30,6.72,1.80,653490.00,Slow progress due to monsoon
+325,11,26,2026-10-31,13.55,5.00,1818130.00,Material mobilised; work in progress
+326,11,26,2026-11-30,14.00,5.00,1818130.00,Work progressing as per schedule
+327,12,27,2024-10-31,0.23,0.00,0,Work progressing as per schedule
+328,12,27,2024-11-30,0.99,0.04,12319.00,Material mobilised; work in progress
+329,12,27,2024-12-31,2.27,0.17,51785.00,Work progressing as per schedule
+330,12,27,2025-01-31,4.04,0.39,119288.00,Material mobilised; work in progress
+331,12,27,2025-02-28,6.02,0.70,212052.00,Work progressing as per schedule
+332,12,27,2025-03-31,8.61,1.09,331339.00,Work progressing as per schedule
+333,12,27,2025-04-30,10.92,1.92,584849.00,Material mobilised; work in progress
+334,12,27,2025-05-31,11.92,2.92,888695.00,Work progressing as per schedule
+335,12,27,2025-06-30,13.07,4.07,1238135.00,Work in progress
+336,12,27,2025-07-31,14.47,5.47,1664026.00,Slow progress due to monsoon
+337,12,27,2025-08-31,15.18,6.18,1880714.00,Slow progress due to monsoon
+338,12,27,2025-09-30,15.93,6.93,1880714.00,Slow progress due to monsoon
+339,12,27,2025-10-31,16.72,7.72,2349519.00,Material mobilised; work in progress
+340,12,27,2025-11-30,18.63,9.63,2931816.00,Work progressing as per schedule
+341,12,27,2025-12-31,20.56,11.56,3519627.00,Work in progress
+342,12,27,2026-01-31,22.05,13.05,3972836.00,Work in progress
+343,12,27,2026-02-28,25.80,16.80,5112271.00,Work progressing as per schedule
+344,12,27,2026-03-31,31.68,22.68,6904021.00,Work progressing as per schedule
+345,12,27,2026-04-30,40.62,31.62,9623932.00,Material mobilised; work in progress
+346,12,27,2026-05-31,50.25,41.25,12555661.00,Work progressing as per schedule
+347,12,27,2026-06-30,59.94,50.94,15503418.00,Material mobilised; work in progress
+348,12,27,2026-07-31,65.33,60.13,18300615.00,Slow progress due to monsoon
+349,12,27,2026-08-31,67.33,64.34,19581445.00,Slow progress due to monsoon
+350,12,27,2026-09-30,69.25,68.49,20845342.00,Slow progress due to monsoon
+351,12,27,2026-10-31,73.53,72.31,22005860.00,Work in progress
+352,12,27,2026-11-30,77.50,79.04,22005860.00,Work progressing as per schedule
+353,12,28,2024-12-31,0.18,0.00,0,Work in progress
+354,12,28,2025-01-31,0.81,0.00,0,Material mobilised; work in progress
+355,12,28,2025-02-28,1.76,0.06,106091.00,Material mobilised; work in progress
+356,12,28,2025-03-31,3.19,0.06,106091.00,Work in progress
+357,12,28,2025-04-30,4.94,0.35,646357.00,Material mobilised; work in progress
+358,12,28,2025-05-31,7.09,0.35,646357.00,Work in progress
+359,12,28,2025-06-30,9.48,1.84,3378088.00,Work in progress
+360,12,28,2025-07-31,10.69,1.84,3378088.00,Slow progress due to monsoon
+361,12,28,2025-08-31,11.96,3.95,7253383.00,Slow progress due to monsoon
+362,12,28,2025-09-30,12.95,3.95,7253383.00,Slow progress due to monsoon
+363,12,28,2025-10-31,14.71,5.71,10481664.00,Material mobilised; work in progress
+364,12,28,2025-11-30,14.71,5.71,10481664.00,Work progressing as per schedule
+365,12,28,2025-12-31,22.85,13.85,10481664.00,Material mobilised; work in progress
+366,12,28,2026-01-31,22.85,13.85,25425413.00,Material mobilised; work in progress
+367,12,28,2026-02-28,30.42,26.21,48111297.00,Material mobilised; work in progress
+368,12,28,2026-03-31,34.43,26.21,48111297.00,Work progressing as per schedule
+369,12,28,2026-04-30,38.40,38.94,71484802.00,Work in progress
+370,12,28,2026-05-31,42.59,38.94,71484802.00,Material mobilised; work in progress
+371,12,28,2026-06-30,46.68,54.19,71484802.00,Work progressing as per schedule
+372,12,28,2026-07-31,48.59,54.19,99479182.00,Slow progress due to monsoon
+373,12,28,2026-08-31,56.35,65.35,99479182.00,Slow progress due to monsoon
+374,12,28,2026-09-30,56.35,65.35,119965444.00,Slow progress due to monsoon
+375,12,28,2026-10-31,62.22,71.22,130753742.00,Work progressing as per schedule
+376,12,28,2026-11-30,62.22,71.22,130753742.00,Work in progress
+377,12,29,2025-02-28,0.11,0.00,0,Material mobilised; work in progress
+378,12,29,2025-03-31,0.96,0.00,0,Material mobilised; work in progress
+379,12,29,2025-04-30,2.50,0.03,26685.00,Material mobilised; work in progress
+380,12,29,2025-05-31,4.79,0.03,26685.00,Work in progress
+381,12,29,2025-06-30,7.61,0.81,663788.00,Work progressing as per schedule
+382,12,29,2025-07-31,9.11,0.81,663788.00,Slow progress due to monsoon
+383,12,29,2025-08-31,10.71,1.84,1499164.00,Slow progress due to monsoon
+384,12,29,2025-09-30,10.84,1.84,1499164.00,Slow progress due to monsoon
+385,12,29,2025-10-31,12.33,3.33,2714677.00,Material mobilised; work in progress
+386,12,29,2025-11-30,12.33,3.33,2714677.00,Work in progress
+387,12,29,2025-12-31,19.58,10.58,8624054.00,Material mobilised; work in progress
+388,12,29,2026-01-31,19.58,10.58,8624054.00,Material mobilised; work in progress
+389,12,29,2026-02-28,33.83,24.83,20231276.00,Material mobilised; work in progress
+390,12,29,2026-03-31,33.83,24.83,20231276.00,Work progressing as per schedule
+391,12,29,2026-04-30,46.93,42.30,34471034.00,Work in progress
+392,12,29,2026-05-31,51.30,42.30,34471034.00,Work in progress
+393,12,29,2026-06-30,58.11,64.54,52593016.00,Work in progress
+394,12,29,2026-07-31,60.63,64.54,52593016.00,Slow progress due to monsoon
+395,12,29,2026-08-31,70.15,79.15,64492122.00,Slow progress due to monsoon
+396,12,29,2026-09-30,70.15,79.15,64492122.00,Slow progress due to monsoon
+397,12,29,2026-10-31,76.12,85.12,69359522.00,Material mobilised; work in progress
+398,12,29,2026-11-30,76.12,85.12,69359522.00,Work in progress
+399,12,30,2025-02-28,1.69,0.00,0,Work in progress
+400,12,30,2025-03-31,7.91,0.00,0,Work progressing as per schedule
+401,12,30,2025-04-30,9.75,0.75,38993.00,Work in progress
+402,12,30,2025-05-31,9.75,0.75,38993.00,Material mobilised; work in progress
+403,12,30,2025-06-30,26.88,17.88,38993.00,Work in progress
+404,12,30,2025-07-31,26.88,17.88,930961.00,Slow progress due to monsoon
+405,12,30,2025-08-31,55.86,48.81,2542177.00,Slow progress due to monsoon
+406,12,30,2025-09-30,57.81,48.81,2542177.00,Slow progress due to monsoon
+407,12,30,2025-10-31,73.91,64.91,3380484.00,Work in progress
+408,12,30,2025-11-30,73.91,64.91,3380484.00,Material mobilised; work in progress
+409,12,30,2025-12-31,94.98,90.96,4737008.00,Work progressing as per schedule
+410,12,30,2026-01-31,99.53,90.96,4737008.00,Material mobilised; work in progress
+411,12,30,2026-02-28,100.00,100.00,4737008.00,Work completed
+412,12,30,2026-03-31,100.00,100.00,5207990.00,Work completed
+413,15,35,2025-04-30,0.16,0.00,0,Work in progress
+414,15,35,2025-05-31,3.04,0.00,0,Work in progress
+415,15,35,2025-06-30,8.78,0.83,50429.00,Work progressing as per schedule
+416,15,35,2025-07-31,9.83,0.83,50429.00,Slow progress due to monsoon
+417,15,35,2025-08-31,14.02,5.02,306567.00,Slow progress due to monsoon
+418,15,35,2025-09-30,14.02,5.02,306567.00,Slow progress due to monsoon
+419,15,35,2025-10-31,19.77,10.77,657861.00,Work progressing as per schedule
+420,15,35,2025-11-30,19.77,10.77,657861.00,Work in progress
+421,15,35,2025-12-31,45.46,36.46,2226862.00,Material mobilised; work in progress
+422,15,35,2026-01-31,45.46,36.46,2226862.00,Material mobilised; work in progress
+423,15,35,2026-02-28,76.41,78.46,4792214.00,Work progressing as per schedule
+424,15,35,2026-03-31,86.06,78.46,4792214.00,Material mobilised; work in progress
+425,15,35,2026-04-30,93.42,98.33,6005871.00,Material mobilised; work in progress
+426,15,35,2026-05-31,98.37,98.33,6005871.00,Material mobilised; work in progress
+427,15,35,2026-06-30,100.00,99.92,6005871.00,Work completed
+428,15,35,2026-07-31,100.00,100.00,6107563.00,Slow progress due to monsoon
+429,15,36,2025-05-31,0.00,0.00,0,Material mobilised; work in progress
+430,15,36,2025-06-30,0.67,0.00,0,Material mobilised; work in progress
+431,15,36,2025-07-31,1.37,0.20,0,Slow progress due to monsoon
+432,15,36,2025-08-31,2.29,0.20,29541.00,Slow progress due to monsoon
+433,15,36,2025-09-30,3.40,0.69,100516.00,Slow progress due to monsoon
+434,15,36,2025-10-31,6.64,0.69,100516.00,Work in progress
+435,15,36,2025-11-30,10.63,2.09,306199.00,Material mobilised; work in progress
+436,15,36,2025-12-31,11.09,2.09,306199.00,Work in progress
+437,15,36,2026-01-31,15.84,6.84,1000217.00,Work progressing as per schedule
+438,15,36,2026-02-28,15.84,6.84,1000217.00,Work progressing as per schedule
+439,15,36,2026-03-31,24.54,15.54,2271951.00,Material mobilised; work in progress
+440,15,36,2026-04-30,24.54,15.54,2271951.00,Material mobilised; work in progress
+441,15,36,2026-05-31,35.61,26.61,3891820.00,Material mobilised; work in progress
+442,15,36,2026-06-30,35.61,26.61,3891820.00,Material mobilised; work in progress
+443,15,36,2026-07-31,51.62,42.62,6232162.00,Slow progress due to monsoon
+444,15,36,2026-08-31,51.62,42.62,6232162.00,Slow progress due to monsoon
+445,15,36,2026-09-30,60.67,51.67,7556424.00,Slow progress due to monsoon
+446,15,36,2026-10-31,60.67,51.67,7556424.00,Work in progress
+447,15,36,2026-11-30,75.04,66.04,9656922.00,Material mobilised; work in progress
+448,15,37,2025-05-31,1.07,0.00,0,Material mobilised; work in progress
+449,15,37,2025-06-30,7.54,0.00,0,Work in progress
+450,15,37,2025-07-31,9.00,0.00,0,Slow progress due to monsoon
+451,15,37,2025-08-31,9.00,0.00,0,Slow progress due to monsoon
+452,15,37,2025-09-30,9.14,0.14,0,Slow progress due to monsoon
+453,15,37,2025-10-31,9.14,0.14,4606.00,Material mobilised; work in progress
+454,15,37,2025-11-30,14.43,5.43,177707.00,Material mobilised; work in progress
+455,15,37,2025-12-31,14.43,5.43,177707.00,Work in progress
+456,15,37,2026-01-31,65.11,56.11,1837644.00,Work in progress
+457,15,37,2026-02-28,65.11,56.11,1837644.00,Work in progress
+458,15,37,2026-03-31,96.54,87.54,2867031.00,Work in progress
+459,15,37,2026-04-30,100.00,100.00,3275022.00,Work completed
+460,15,37,2026-05-31,100.00,100.00,3275022.00,Work completed
+461,15,38,2025-08-31,0.01,0.00,0,Slow progress due to monsoon
+462,15,38,2025-09-30,0.12,0.00,0,Slow progress due to monsoon
+463,15,38,2025-10-31,0.82,0.01,3534.00,Material mobilised; work in progress
+464,15,38,2025-11-30,2.06,0.01,3534.00,Work in progress
+465,15,38,2025-12-31,3.88,0.30,77141.00,Material mobilised; work in progress
+466,15,38,2026-01-31,6.20,0.30,77141.00,Work progressing as per schedule
+467,15,38,2026-02-28,8.69,1.32,341931.00,Work in progress
+468,15,38,2026-03-31,10.32,1.32,341931.00,Work progressing as per schedule
+469,15,38,2026-04-30,12.91,3.91,1010209.00,Work progressing as per schedule
+470,15,38,2026-05-31,12.91,3.91,1010209.00,Work in progress
+471,15,38,2026-06-30,17.30,8.30,2142598.00,Work progressing as per schedule
+472,15,38,2026-07-31,17.30,8.30,2142598.00,Slow progress due to monsoon
+473,15,38,2026-08-31,21.68,12.68,3274522.00,Slow progress due to monsoon
+474,15,38,2026-09-30,21.68,12.68,3274522.00,Slow progress due to monsoon
+475,15,38,2026-10-31,25.05,16.05,4143448.00,Material mobilised; work in progress
+476,15,38,2026-11-30,25.06,16.06,4146982.00,Work progressing as per schedule
+477,17,41,2025-11-30,0.00,0.00,0,Material mobilised; work in progress
+478,17,41,2025-12-31,0.35,0.00,15.00,Work progressing as per schedule
+479,17,41,2026-01-31,1.27,0.04,4767.00,Work progressing as per schedule
+480,17,41,2026-02-28,2.57,0.24,26656.00,Work in progress
+481,17,41,2026-03-31,4.49,0.65,70881.00,Material mobilised; work in progress
+482,17,41,2026-04-30,6.79,1.27,139147.00,Work in progress
+483,17,41,2026-05-31,9.59,2.16,236868.00,Work progressing as per schedule
+484,17,41,2026-06-30,12.24,3.24,355596.00,Material mobilised; work in progress
+485,17,41,2026-07-31,13.43,4.43,486090.00,Slow progress due to monsoon
+486,17,41,2026-08-31,14.12,5.12,561938.00,Slow progress due to monsoon
+487,17,41,2026-09-30,14.88,5.88,644891.00,Slow progress due to monsoon
+488,17,41,2026-10-31,15.99,6.99,766393.00,Work in progress
+489,17,41,2026-11-30,18.68,9.68,1061395.00,Work progressing as per schedule
+490,17,42,2025-11-30,0.10,0.00,0,Work in progress
+491,17,42,2025-12-31,7.00,0.00,0,Work progressing as per schedule
+492,17,42,2026-01-31,10.34,1.34,51383.00,Work in progress
+493,17,42,2026-02-28,10.34,1.34,51383.00,Material mobilised; work in progress
+494,17,42,2026-03-31,39.02,30.02,1152285.00,Work in progress
+495,17,42,2026-04-30,39.02,30.02,1152285.00,Work in progress
+496,17,42,2026-05-31,84.90,75.90,2913418.00,Material mobilised; work in progress
+497,17,42,2026-06-30,84.90,75.90,2913418.00,Work progressing as per schedule
+498,17,42,2026-07-31,96.49,87.49,3358087.00,Slow progress due to monsoon
+499,17,42,2026-08-31,96.49,87.49,3358087.00,Slow progress due to monsoon
+500,17,43,2026-04-30,1.18,0.00,0,Work progressing as per schedule
+501,17,43,2026-05-31,5.17,0.00,0,Material mobilised; work in progress
+502,17,43,2026-06-30,9.52,0.52,34177.00,Work in progress
+503,17,43,2026-07-31,9.52,0.52,34177.00,Slow progress due to monsoon
+504,17,43,2026-08-31,10.87,1.87,122735.00,Slow progress due to monsoon
+505,17,43,2026-09-30,10.87,1.87,122735.00,Slow progress due to monsoon
+506,17,43,2026-10-31,14.81,5.81,380753.00,Work in progress
+507,17,43,2026-11-30,14.81,5.81,380753.00,Work in progress
+508,18,44,2025-09-30,0.13,0.00,0,Slow progress due to monsoon
+509,18,44,2025-10-31,1.74,0.00,0,Work progressing as per schedule
+510,18,44,2025-11-30,4.88,0.05,12887.00,Work progressing as per schedule
+511,18,44,2025-12-31,9.05,0.05,12887.00,Work in progress
+512,18,44,2026-01-31,10.75,1.75,454706.00,Material mobilised; work in progress
+513,18,44,2026-02-28,10.75,1.75,454706.00,Work progressing as per schedule
+514,18,44,2026-03-31,15.79,6.79,1761522.00,Work in progress
+515,18,44,2026-04-30,15.79,6.79,1761522.00,Work in progress
+516,18,44,2026-05-31,34.02,25.02,6488639.00,Work progressing as per schedule
+517,18,44,2026-06-30,34.02,25.02,6488639.00,Work progressing as per schedule
+518,18,44,2026-07-31,57.71,54.29,14081168.00,Slow progress due to monsoon
+519,18,44,2026-08-31,61.51,54.29,14081168.00,Slow progress due to monsoon
+520,18,44,2026-09-30,65.14,68.07,17657057.00,Slow progress due to monsoon
+521,18,44,2026-10-31,73.14,68.07,17657057.00,Work in progress
+522,18,44,2026-11-30,80.28,84.01,21790433.00,Work progressing as per schedule
+523,18,45,2025-10-31,0.46,0.00,0,Material mobilised; work in progress
+524,18,45,2025-11-30,1.87,0.00,0,Material mobilised; work in progress
+525,18,45,2025-12-31,4.22,0.12,18230.00,Work in progress
+526,18,45,2026-01-31,7.39,0.12,18230.00,Work in progress
+527,18,45,2026-02-28,10.89,1.92,18230.00,Work in progress
+528,18,45,2026-03-31,10.92,1.92,291100.00,Work progressing as per schedule
+529,18,45,2026-04-30,14.99,5.99,908228.00,Work progressing as per schedule
+530,18,45,2026-05-31,14.99,5.99,908228.00,Work in progress
+531,18,45,2026-06-30,22.02,13.02,1975833.00,Work progressing as per schedule
+532,18,45,2026-07-31,22.02,13.02,1975833.00,Slow progress due to monsoon
+533,18,45,2026-08-31,28.61,19.61,2975247.00,Slow progress due to monsoon
+534,18,45,2026-09-30,28.61,19.61,2975247.00,Slow progress due to monsoon
+535,18,45,2026-10-31,36.23,27.23,2975247.00,Material mobilised; work in progress
+536,18,45,2026-11-30,36.35,27.35,4149641.00,Work in progress
+537,18,46,2026-01-31,0.58,0.00,0,Work in progress
+538,18,46,2026-02-28,2.76,0.00,0,Work progressing as per schedule
+539,18,46,2026-03-31,6.84,0.53,0,Work progressing as per schedule
+540,18,46,2026-04-30,9.53,0.53,333951.00,Work in progress
+541,18,46,2026-05-31,13.20,4.20,2657649.00,Work progressing as per schedule
+542,18,46,2026-06-30,13.20,4.20,2657649.00,Work in progress
+543,18,46,2026-07-31,21.00,12.00,7586530.00,Slow progress due to monsoon
+544,18,46,2026-08-31,21.00,12.00,7586530.00,Slow progress due to monsoon
+545,18,46,2026-09-30,29.40,20.40,12904336.00,Slow progress due to monsoon
+546,18,46,2026-10-31,29.40,20.40,12904336.00,Work progressing as per schedule
+547,18,46,2026-11-30,51.04,42.04,26589161.00,Work progressing as per schedule
+548,20,49,2025-01-31,0.00,0.00,0,Material mobilised; work in progress
+549,20,49,2025-02-28,0.89,0.00,302.00,Work progressing as per schedule
+550,20,49,2025-03-31,3.52,0.08,65807.00,Work progressing as per schedule
+551,20,49,2025-04-30,7.52,0.33,261307.00,Work in progress
+552,20,49,2025-05-31,10.29,1.29,1017499.00,Work progressing as per schedule
+553,20,49,2025-06-30,11.96,2.96,2337931.00,Work in progress
+554,20,49,2025-07-31,13.71,4.71,3721934.00,Slow progress due to monsoon
+555,20,49,2025-08-31,15.36,6.36,5024044.00,Slow progress due to monsoon
+556,20,49,2025-09-30,16.36,7.36,5813863.00,Slow progress due to monsoon
+557,20,49,2025-10-31,19.24,10.24,8091773.00,Material mobilised; work in progress
+558,20,49,2025-11-30,23.46,14.46,11431118.00,Work progressing as per schedule
+559,20,49,2025-12-31,28.71,19.71,15576798.00,Work in progress
+560,20,49,2026-01-31,35.93,26.93,21284965.00,Material mobilised; work in progress
+561,20,49,2026-02-28,50.87,41.87,33093165.00,Work progressing as per schedule
+562,20,49,2026-03-31,62.53,53.53,42306248.00,Material mobilised; work in progress
+563,20,49,2026-04-30,75.00,66.00,42306248.00,Work progressing as per schedule
+564,20,49,2026-05-31,85.76,76.76,60666373.00,Work in progress
+565,20,49,2026-06-30,94.65,85.65,67689694.00,Work in progress
+566,20,49,2026-07-31,96.43,92.83,73366948.00,Slow progress due to monsoon
+567,20,49,2026-08-31,97.83,94.03,74314614.00,Slow progress due to monsoon
+568,20,49,2026-09-30,98.87,97.07,76710582.00,Slow progress due to monsoon
+569,20,49,2026-10-31,99.99,98.26,77658248.00,Work completed
+570,20,49,2026-11-30,100.00,100.00,79029635.00,Work completed
+571,20,50,2025-02-28,0.37,0.00,0,Work progressing as per schedule
+572,20,50,2025-03-31,1.96,0.10,9604.00,Material mobilised; work in progress
+573,20,50,2025-04-30,4.58,0.55,53919.00,Material mobilised; work in progress
+574,20,50,2025-05-31,8.29,1.32,129884.00,Work in progress
+575,20,50,2025-06-30,12.21,3.21,316739.00,Work in progress
+576,20,50,2025-07-31,15.02,7.88,316739.00,Slow progress due to monsoon
+577,20,50,2025-08-31,17.47,10.86,1070961.00,Slow progress due to monsoon
+578,20,50,2025-09-30,19.97,14.02,1070961.00,Slow progress due to monsoon
+579,20,50,2025-10-31,26.09,17.28,1705082.00,Material mobilised; work in progress
+580,20,50,2025-11-30,32.45,25.95,2559718.00,Work in progress
+581,20,50,2025-12-31,39.34,34.54,3407719.00,Material mobilised; work in progress
+582,20,50,2026-01-31,46.42,44.46,3407719.00,Work in progress
+583,20,50,2026-02-28,52.88,51.77,5107476.00,Work in progress
+584,20,50,2026-03-31,59.98,59.04,5824420.00,Material mobilised; work in progress
+585,20,50,2026-04-30,66.68,68.32,6740225.00,Material mobilised; work in progress
+586,20,50,2026-05-31,73.29,77.27,6740225.00,Material mobilised; work in progress
+587,20,50,2026-06-30,79.27,83.42,8229979.00,Work progressing as per schedule
+588,20,50,2026-07-31,81.88,88.40,8721424.00,Slow progress due to monsoon
+589,20,50,2026-08-31,84.37,90.33,8911940.00,Slow progress due to monsoon
+590,20,50,2026-09-30,86.64,92.00,9076345.00,Slow progress due to monsoon
+591,20,50,2026-10-31,91.30,93.43,9217824.00,Material mobilised; work in progress
+592,20,50,2026-11-30,94.99,95.91,9462568.00,Work progressing as per schedule
+593,21,51,2026-02-28,0.07,0.00,0,Work progressing as per schedule
+594,21,51,2026-03-31,0.77,0.00,0,Work progressing as per schedule
+595,21,51,2026-04-30,2.11,0.28,38393.00,Work progressing as per schedule
+596,21,51,2026-05-31,4.14,0.28,38393.00,Material mobilised; work in progress
+597,21,51,2026-06-30,6.67,1.50,38393.00,Material mobilised; work in progress
+598,21,51,2026-07-31,8.03,1.50,208102.00,Slow progress due to monsoon
+599,21,51,2026-08-31,9.48,2.90,403266.00,Slow progress due to monsoon
+600,21,51,2026-09-30,10.99,2.90,403266.00,Slow progress due to monsoon
+601,21,51,2026-10-31,12.97,3.97,551830.00,Work in progress
+602,21,51,2026-11-30,13.24,4.24,590223.00,Material mobilised; work in progress
+603,21,52,2026-06-30,0.08,0.00,0,Work in progress
+604,21,52,2026-07-31,0.88,0.00,0,Slow progress due to monsoon
+605,21,52,2026-08-31,2.48,0.12,16244.00,Slow progress due to monsoon
+606,21,52,2026-09-30,4.72,0.12,16244.00,Slow progress due to monsoon
+607,21,52,2026-10-31,11.42,2.42,334811.00,Work progressing as per schedule
+608,21,52,2026-11-30,11.42,2.42,334811.00,Work in progress
+609,22,53,2025-03-31,0.07,0.00,0,Material mobilised; work in progress
+610,22,53,2025-04-30,0.61,0.00,0,Material mobilised; work in progress
+611,22,53,2025-05-31,1.69,0.09,26970.00,Material mobilised; work in progress
+612,22,53,2025-06-30,3.22,0.09,26970.00,Work in progress
+613,22,53,2025-07-31,4.09,0.48,143286.00,Slow progress due to monsoon
+614,22,53,2025-08-31,5.04,0.48,143286.00,Slow progress due to monsoon
+615,22,53,2025-09-30,6.05,0.84,254392.00,Slow progress due to monsoon
+616,22,53,2025-10-31,8.65,0.84,254392.00,Work progressing as per schedule
+617,22,53,2025-11-30,10.74,1.74,525006.00,Work progressing as per schedule
+618,22,53,2025-12-31,10.74,1.74,525006.00,Material mobilised; work in progress
+619,22,53,2026-01-31,13.97,4.97,1495237.00,Work progressing as per schedule
+620,22,53,2026-02-28,13.97,4.97,1495237.00,Work in progress
+621,22,53,2026-03-31,19.67,10.67,3211660.00,Work progressing as per schedule
+622,22,53,2026-04-30,19.67,10.67,3211660.00,Work in progress
+623,22,53,2026-05-31,27.97,18.97,5711331.00,Work in progress
+624,22,53,2026-06-30,27.97,18.97,5711331.00,Work in progress
+625,22,53,2026-07-31,38.56,29.56,8899093.00,Slow progress due to monsoon
+626,22,53,2026-08-31,38.56,29.56,8899093.00,Slow progress due to monsoon
+627,22,53,2026-09-30,44.31,35.31,10631767.00,Slow progress due to monsoon
+628,22,53,2026-10-31,44.31,35.31,10631767.00,Work in progress
+629,22,53,2026-11-30,54.59,45.67,13750646.00,Work in progress
+630,22,54,2025-05-31,0.01,0.00,0,Work in progress
+631,22,54,2025-06-30,0.37,0.00,114.00,Work in progress
+632,22,54,2025-07-31,0.71,0.02,114.00,Slow progress due to monsoon
+633,22,54,2025-08-31,1.16,0.04,9517.00,Slow progress due to monsoon
+634,22,54,2025-09-30,1.68,0.16,42103.00,Slow progress due to monsoon
+635,22,54,2025-10-31,3.23,0.34,92570.00,Material mobilised; work in progress
+636,22,54,2025-11-30,5.15,0.89,241150.00,Work progressing as per schedule
+637,22,54,2025-12-31,7.54,1.65,444463.00,Material mobilised; work in progress
+638,22,54,2026-01-31,10.31,2.60,699776.00,Work in progress
+639,22,54,2026-02-28,12.69,3.69,699776.00,Work in progress
+640,22,54,2026-03-31,13.80,4.80,1293900.00,Work progressing as per schedule
+641,22,54,2026-04-30,15.18,6.18,1664518.00,Material mobilised; work in progress
+642,22,54,2026-05-31,17.75,8.75,2358236.00,Material mobilised; work in progress
+643,22,54,2026-06-30,20.62,11.62,3132728.00,Work in progress
+644,22,54,2026-07-31,23.68,14.68,3957851.00,Slow progress due to monsoon
+645,22,54,2026-08-31,25.24,16.24,4378505.00,Slow progress due to monsoon
+646,22,54,2026-09-30,26.78,17.78,4791971.00,Slow progress due to monsoon
+647,22,54,2026-10-31,27.95,18.95,4791971.00,Work in progress
+648,22,54,2026-11-30,30.74,21.74,5860646.00,Work progressing as per schedule
+649,22,55,2025-07-31,0.09,0.00,0,Slow progress due to monsoon
+650,22,55,2025-08-31,0.39,0.00,0,Slow progress due to monsoon
+651,22,55,2025-09-30,0.86,0.05,6924.00,Slow progress due to monsoon
+652,22,55,2025-10-31,2.60,0.05,6924.00,Work in progress
+653,22,55,2025-11-30,5.08,1.63,233016.00,Work progressing as per schedule
+654,22,55,2025-12-31,8.40,1.63,233016.00,Material mobilised; work in progress
+655,22,55,2026-01-31,12.39,6.15,879482.00,Material mobilised; work in progress
+656,22,55,2026-02-28,15.15,6.15,879482.00,Work in progress
+657,22,55,2026-03-31,21.52,13.29,1898989.00,Material mobilised; work in progress
+658,22,55,2026-04-30,22.29,13.29,1898989.00,Work progressing as per schedule
+659,22,55,2026-05-31,32.54,27.66,3952859.00,Work in progress
+660,22,55,2026-06-30,36.66,27.66,3952859.00,Material mobilised; work in progress
+661,22,55,2026-07-31,41.12,44.25,6323950.00,Slow progress due to monsoon
+662,22,55,2026-08-31,43.91,44.25,6323950.00,Slow progress due to monsoon
+663,22,55,2026-09-30,46.62,50.38,7199708.00,Slow progress due to monsoon
+664,22,55,2026-10-31,52.87,50.38,7199708.00,Work progressing as per schedule
+665,22,55,2026-11-30,58.89,62.04,8865567.00,Material mobilised; work in progress
+666,23,56,2025-01-31,0.11,0.00,0,Work in progress
+667,23,56,2025-02-28,0.67,0.00,0,Work in progress
+668,23,56,2025-03-31,1.80,0.19,28384.00,Work in progress
+669,23,56,2025-04-30,3.37,0.19,28384.00,Work in progress
+670,23,56,2025-05-31,5.46,1.82,271886.00,Material mobilised; work in progress
+671,23,56,2025-06-30,7.89,1.82,271886.00,Material mobilised; work in progress
+672,23,56,2025-07-31,9.15,5.52,823666.00,Slow progress due to monsoon
+673,23,56,2025-08-31,10.48,5.52,823666.00,Slow progress due to monsoon
+674,23,56,2025-09-30,11.84,7.66,823666.00,Slow progress due to monsoon
+675,23,56,2025-10-31,15.21,7.66,1142576.00,Material mobilised; work in progress
+676,23,56,2025-11-30,18.75,11.56,1723903.00,Material mobilised; work in progress
+677,23,56,2025-12-31,20.56,11.56,1723903.00,Material mobilised; work in progress
+678,23,56,2026-01-31,26.84,18.10,1723903.00,Work progressing as per schedule
+679,23,56,2026-02-28,27.10,18.10,2699594.00,Work progressing as per schedule
+680,23,56,2026-03-31,35.25,26.62,3970184.00,Material mobilised; work in progress
+681,23,56,2026-04-30,35.62,26.62,3970184.00,Work progressing as per schedule
+682,23,56,2026-05-31,44.39,37.50,5593507.00,Work progressing as per schedule
+683,23,56,2026-06-30,46.50,37.50,5593507.00,Material mobilised; work in progress
+684,23,56,2026-07-31,51.11,46.06,5593507.00,Slow progress due to monsoon
+685,23,56,2026-08-31,53.24,46.06,6870235.00,Slow progress due to monsoon
+686,23,56,2026-09-30,55.30,51.48,7677684.00,Slow progress due to monsoon
+687,23,56,2026-10-31,59.99,51.48,7677684.00,Work progressing as per schedule
+688,23,56,2026-11-30,64.46,60.15,8970946.00,Material mobilised; work in progress
+689,23,57,2025-02-28,0.68,0.00,0,Material mobilised; work in progress
+690,23,57,2025-03-31,2.92,0.00,0,Material mobilised; work in progress
+691,23,57,2025-04-30,6.41,0.53,0,Work progressing as per schedule
+692,23,57,2025-05-31,9.53,0.53,810713.00,Work progressing as per schedule
+693,23,57,2025-06-30,13.01,4.01,6096741.00,Work in progress
+694,23,57,2025-07-31,13.01,4.01,6096741.00,Slow progress due to monsoon
+695,23,57,2025-08-31,22.67,13.82,20983672.00,Slow progress due to monsoon
+696,23,57,2025-09-30,22.82,13.82,20983672.00,Slow progress due to monsoon
+697,23,57,2025-10-31,30.00,21.00,31885561.00,Work progressing as per schedule
+698,23,57,2025-11-30,30.00,21.00,31885561.00,Material mobilised; work in progress
+699,23,57,2025-12-31,48.70,39.97,60690634.00,Work progressing as per schedule
+700,23,57,2026-01-31,48.97,39.97,60690634.00,Work in progress
+701,23,57,2026-02-28,63.88,59.82,90836376.00,Material mobilised; work in progress
+702,23,57,2026-03-31,68.82,59.82,90836376.00,Work progressing as per schedule
+703,23,57,2026-04-30,78.32,78.61,119376343.00,Work in progress
+704,23,57,2026-05-31,84.72,78.61,119376343.00,Work progressing as per schedule
+705,23,57,2026-06-30,90.09,90.99,138175416.00,Material mobilised; work in progress
+706,23,57,2026-07-31,92.25,90.99,138175416.00,Slow progress due to monsoon
+707,23,57,2026-08-31,94.19,96.51,146558535.00,Slow progress due to monsoon
+708,23,57,2026-09-30,95.83,96.51,146558535.00,Slow progress due to monsoon
+709,23,57,2026-10-31,98.62,98.33,149326946.00,Work in progress
+710,23,57,2026-11-30,99.91,98.33,149326946.00,Work completed
+711,23,58,2025-05-31,0.02,0.00,0,Work progressing as per schedule
+712,23,58,2025-06-30,0.79,0.00,0,Material mobilised; work in progress
+713,23,58,2025-07-31,1.53,0.05,69077.00,Slow progress due to monsoon
+714,23,58,2025-08-31,2.49,0.05,69077.00,Slow progress due to monsoon
+715,23,58,2025-09-30,3.62,0.16,216687.00,Slow progress due to monsoon
+716,23,58,2025-10-31,6.91,0.16,216687.00,Material mobilised; work in progress
+717,23,58,2025-11-30,10.93,2.31,3076482.00,Work progressing as per schedule
+718,23,58,2025-12-31,11.31,2.31,3076482.00,Material mobilised; work in progress
+719,23,58,2026-01-31,18.90,9.90,13172722.00,Material mobilised; work in progress
+720,23,58,2026-02-28,18.90,9.90,13172722.00,Work in progress
+721,23,58,2026-03-31,31.11,22.11,29411786.00,Work in progress
+722,23,58,2026-04-30,31.11,22.11,29411786.00,Material mobilised; work in progress
+723,23,58,2026-05-31,46.64,39.70,52825259.00,Material mobilised; work in progress
+724,23,58,2026-06-30,48.70,39.70,52825259.00,Work in progress
+725,23,58,2026-07-31,56.48,62.42,83046218.00,Slow progress due to monsoon
+726,23,58,2026-08-31,59.58,62.42,83046218.00,Slow progress due to monsoon
+727,23,58,2026-09-30,64.42,73.42,97684745.00,Slow progress due to monsoon
+728,23,58,2026-10-31,34.93,73.42,97684745.00,Work in progress
+729,23,58,2026-11-30,42.60,83.82,111527434.00,Work in progress
+730,23,59,2025-06-30,0.04,0.00,0,Material mobilised; work in progress
+731,23,59,2025-07-31,0.29,0.00,0,Slow progress due to monsoon
+732,23,59,2025-08-31,0.76,0.05,3780.00,Slow progress due to monsoon
+733,23,59,2025-09-30,1.41,0.22,17855.00,Slow progress due to monsoon
+734,23,59,2025-10-31,3.62,0.46,37536.00,Material mobilised; work in progress
+735,23,59,2025-11-30,6.62,1.45,117028.00,Work progressing as per schedule
+736,23,59,2025-12-31,10.50,2.94,117028.00,Work progressing as per schedule
+737,23,59,2026-01-31,14.96,5.96,481947.00,Material mobilised; work in progress
+738,23,59,2026-02-28,19.23,10.23,481947.00,Material mobilised; work in progress
+739,23,59,2026-03-31,24.33,15.33,1238830.00,Work progressing as per schedule
+740,23,59,2026-04-30,31.18,22.66,1830562.00,Material mobilised; work in progress
+741,23,59,2026-05-31,37.49,31.44,2540220.00,Material mobilised; work in progress
+742,23,59,2026-06-30,43.79,40.70,3288256.00,Material mobilised; work in progress
+743,23,59,2026-07-31,46.75,49.21,3975936.00,Slow progress due to monsoon
+744,23,59,2026-08-31,49.72,53.66,4335645.00,Slow progress due to monsoon
+745,23,59,2026-09-30,52.60,58.00,4686359.00,Slow progress due to monsoon
+746,23,59,2026-10-31,59.17,62.42,5043689.00,Work progressing as per schedule
+747,23,59,2026-11-30,69.40,78.40,6334924.00,Work progressing as per schedule
+748,24,60,2025-01-31,0.25,0.00,0,Work in progress
+749,24,60,2025-02-28,4.00,0.00,0,Work in progress
+750,24,60,2025-03-31,9.00,0.00,0,Work progressing as per schedule
+751,24,60,2025-04-30,15.61,6.61,1126299.00,Work in progress
+752,24,60,2025-05-31,24.82,15.82,2694768.00,Material mobilised; work in progress
+753,24,60,2025-06-30,37.42,28.42,2694768.00,Material mobilised; work in progress
+754,24,60,2025-07-31,59.34,53.20,9064106.00,Slow progress due to monsoon
+755,24,60,2025-08-31,65.95,66.09,11260748.00,Slow progress due to monsoon
+756,24,60,2025-09-30,72.09,81.05,11260748.00,Slow progress due to monsoon
+757,24,60,2025-10-31,84.68,89.94,15323712.00,Work in progress
+758,24,60,2025-11-30,93.95,96.70,16476708.00,Work progressing as per schedule
+759,24,60,2025-12-31,99.31,98.70,16816475.00,Work in progress
+760,24,60,2026-01-31,100.00,100.00,17012860.00,Work completed
+761,24,60,2026-02-28,100.00,100.00,17038196.00,Work completed
+762,24,61,2025-03-31,0.00,0.00,0,Material mobilised; work in progress
+763,24,61,2025-04-30,0.49,0.00,0,Material mobilised; work in progress
+764,24,61,2025-05-31,1.91,0.03,2762.00,Work progressing as per schedule
+765,24,61,2025-06-30,4.10,0.20,2762.00,Work progressing as per schedule
+766,24,61,2025-07-31,5.36,0.77,72007.00,Slow progress due to monsoon
+767,24,61,2025-08-31,6.77,1.16,72007.00,Slow progress due to monsoon
+768,24,61,2025-09-30,8.27,1.59,149700.00,Slow progress due to monsoon
+769,24,61,2025-10-31,11.05,2.05,193253.00,Material mobilised; work in progress
+770,24,61,2025-11-30,12.26,3.26,306548.00,Work in progress
+771,24,61,2025-12-31,13.59,4.59,432014.00,Work in progress
+772,24,61,2026-01-31,15.12,6.12,575670.00,Work progressing as per schedule
+773,24,61,2026-02-28,16.96,7.96,575670.00,Work progressing as per schedule
+774,24,61,2026-03-31,19.94,10.94,1028675.00,Material mobilised; work in progress
+775,24,61,2026-04-30,25.75,16.75,1576066.00,Work in progress
+776,24,61,2026-05-31,33.96,24.96,2348403.00,Material mobilised; work in progress
+777,24,61,2026-06-30,43.66,34.66,3260047.00,Work progressing as per schedule
+778,24,61,2026-07-31,55.03,46.03,4330360.00,Slow progress due to monsoon
+779,24,61,2026-08-31,60.51,51.51,4845509.00,Slow progress due to monsoon
+780,24,61,2026-09-30,63.86,57.35,5394930.00,Slow progress due to monsoon
+781,24,61,2026-10-31,69.70,62.47,5394930.00,Material mobilised; work in progress
+782,24,61,2026-11-30,32.39,73.54,6917869.00,Work in progress
+783,24,62,2025-06-30,0.15,0.00,0,Work in progress
+784,24,62,2025-07-31,0.40,0.02,5108.00,Slow progress due to monsoon
+785,24,62,2025-08-31,0.75,0.05,13507.00,Slow progress due to monsoon
+786,24,62,2025-09-30,1.21,0.09,25771.00,Slow progress due to monsoon
+787,24,62,2025-10-31,2.61,0.15,25771.00,Work in progress
+788,24,62,2025-11-30,4.44,0.34,94096.00,Material mobilised; work in progress
+789,24,62,2025-12-31,6.77,0.69,190076.00,Work progressing as per schedule
+790,24,62,2026-01-31,9.51,1.19,190076.00,Work progressing as per schedule
+791,24,62,2026-02-28,11.05,2.05,569224.00,Work progressing as per schedule
+792,24,62,2026-03-31,12.02,3.02,569224.00,Work in progress
+793,24,62,2026-04-30,13.68,4.68,835779.00,Material mobilised; work in progress
+794,24,62,2026-05-31,16.36,7.36,2040311.00,Work in progress
+795,24,62,2026-06-30,20.12,11.12,3082234.00,Material mobilised; work in progress
+796,24,62,2026-07-31,23.99,14.99,4154530.00,Slow progress due to monsoon
+797,24,62,2026-08-31,25.85,16.85,4669568.00,Slow progress due to monsoon
+798,24,62,2026-09-30,27.84,18.84,5219537.00,Slow progress due to monsoon
+799,24,62,2026-10-31,30.01,21.01,5822922.00,Work in progress
+800,24,62,2026-11-30,35.12,26.12,7237393.00,Material mobilised; work in progress
+801,24,63,2025-08-31,0.32,0.00,0,Slow progress due to monsoon
+802,24,63,2025-09-30,1.49,0.01,10107.00,Slow progress due to monsoon
+803,24,63,2025-10-31,7.06,0.05,47604.00,Work progressing as per schedule
+804,24,63,2025-11-30,11.14,2.14,1955603.00,Work in progress
+805,24,63,2025-12-31,15.39,6.39,5849354.00,Work progressing as per schedule
+806,24,63,2026-01-31,22.72,13.72,12554367.00,Material mobilised; work in progress
+807,24,63,2026-02-28,33.82,24.82,22709874.00,Work progressing as per schedule
+808,24,63,2026-03-31,44.01,35.01,32034251.00,Material mobilised; work in progress
+809,24,63,2026-04-30,65.96,56.96,52120853.00,Work in progress
+810,24,63,2026-05-31,84.53,75.53,52120853.00,Work in progress
+811,24,63,2026-06-30,95.21,89.47,81864679.00,Work in progress
+812,24,63,2026-07-31,97.63,96.19,88016905.00,Slow progress due to monsoon
+813,24,63,2026-08-31,99.25,98.16,89818011.00,Slow progress due to monsoon
+814,24,63,2026-09-30,99.96,99.29,90855648.00,Slow progress due to monsoon
+815,24,63,2026-10-31,100.00,100.00,91501458.00,Work completed
+816,24,63,2026-11-30,100.00,100.00,91501458.00,Work completed
+817,25,64,2024-09-30,0.17,0.00,0,Slow progress due to monsoon
+818,25,64,2024-10-31,6.21,0.00,0,Work in progress
+819,25,64,2024-11-30,10.03,1.03,0,Material mobilised; work in progress
+820,25,64,2024-12-31,10.03,1.03,346977.00,Work progressing as per schedule
+821,25,64,2025-01-31,26.19,17.19,5806933.00,Material mobilised; work in progress
+822,25,64,2025-02-28,26.19,17.19,5806933.00,Work progressing as per schedule
+823,25,64,2025-03-31,86.94,85.53,28897014.00,Material mobilised; work in progress
+824,25,64,2025-04-30,94.53,85.53,28897014.00,Material mobilised; work in progress
+825,25,64,2025-05-31,100.00,98.65,33330595.00,Work completed
+826,25,64,2025-06-30,100.00,100.00,33785303.00,Work completed
+827,25,65,2024-09-30,0.05,0.00,0,Slow progress due to monsoon
+828,25,65,2024-10-31,9.00,0.00,0,Work progressing as per schedule
+829,25,65,2024-11-30,9.33,0.33,75454.00,Work in progress
+830,25,65,2024-12-31,9.33,0.33,75454.00,Material mobilised; work in progress
+831,25,65,2025-01-31,57.04,48.04,10964657.00,Work progressing as per schedule
+832,25,65,2025-02-28,57.04,48.04,10964657.00,Work in progress
+833,25,65,2025-03-31,100.00,100.00,22663176.00,Work completed
+834,25,65,2025-04-30,100.00,100.00,22823018.00,Work completed
+835,25,66,2024-09-30,0.00,0.00,0,Slow progress due to monsoon
+836,25,66,2024-10-31,7.50,0.00,0,Material mobilised; work in progress
+837,25,66,2024-11-30,12.34,3.34,653742.00,Work in progress
+838,25,66,2024-12-31,12.34,3.34,653742.00,Material mobilised; work in progress
+839,25,66,2025-01-31,39.27,30.27,5929801.00,Material mobilised; work in progress
+840,25,66,2025-02-28,39.27,30.27,5929801.00,Work in progress
+841,25,66,2025-03-31,99.79,99.15,5929801.00,Material mobilised; work in progress
+842,25,66,2025-04-30,100.00,100.00,19592797.00,Work completed
+843,25,66,2025-05-31,100.00,100.00,19592797.00,Work completed
+844,25,67,2024-10-31,1.07,0.00,0,Work in progress
+845,25,67,2024-11-30,7.10,0.21,44008.00,Material mobilised; work in progress
+846,25,67,2024-12-31,10.38,1.38,290799.00,Work progressing as per schedule
+847,25,67,2025-01-31,12.45,3.45,725727.00,Material mobilised; work in progress
+848,25,67,2025-02-28,15.72,6.72,1412686.00,Work progressing as per schedule
+849,25,67,2025-03-31,31.16,22.16,4660927.00,Work progressing as per schedule
+850,25,67,2025-04-30,63.99,54.99,4660927.00,Work in progress
+851,25,67,2025-05-31,87.67,91.87,19322063.00,Material mobilised; work in progress
+852,25,67,2025-06-30,96.18,102.50,21559367.00,Work progressing as per schedule
+853,25,67,2025-07-31,100.00,117.87,24791098.00,Slow progress due to monsoon
+854,25,67,2025-08-31,100.00,118.25,24791098.00,Slow progress due to monsoon
+855,25,67,2025-09-30,100.00,118.48,24914459.00,Slow progress due to monsoon
+856,25,67,2025-10-31,100.00,118.48,24919673.00,Work completed
+857,26,68,2024-12-31,0.00,0.00,0,Work in progress
+858,26,68,2025-01-31,0.73,0.00,0,Work in progress
+859,26,68,2025-02-28,2.43,0.07,0,Work progressing as per schedule
+860,26,68,2025-03-31,5.34,0.07,47083.00,Work in progress
+861,26,68,2025-04-30,9.07,0.74,47083.00,Work progressing as per schedule
+862,26,68,2025-05-31,9.74,0.74,503796.00,Work progressing as per schedule
+863,26,68,2025-06-30,11.02,2.02,1381764.00,Work in progress
+864,26,68,2025-07-31,11.02,2.02,1381764.00,Slow progress due to monsoon
+865,26,68,2025-08-31,12.61,3.61,2475953.00,Slow progress due to monsoon
+866,26,68,2025-09-30,12.61,3.61,2475953.00,Slow progress due to monsoon
+867,26,68,2025-10-31,14.68,5.68,3891744.00,Material mobilised; work in progress
+868,26,68,2025-11-30,14.68,5.68,3891744.00,Material mobilised; work in progress
+869,26,68,2025-12-31,22.74,13.74,9416397.00,Material mobilised; work in progress
+870,26,68,2026-01-31,22.74,13.74,9416397.00,Material mobilised; work in progress
+871,26,68,2026-02-28,42.34,33.34,9416397.00,Work in progress
+872,26,68,2026-03-31,42.34,33.34,22846309.00,Work in progress
+873,26,68,2026-04-30,70.29,61.29,42000461.00,Material mobilised; work in progress
+874,26,68,2026-05-31,70.29,61.29,42000461.00,Material mobilised; work in progress
+875,26,68,2026-06-30,85.19,81.85,56092383.00,Material mobilised; work in progress
+876,26,68,2026-07-31,87.46,81.85,56092383.00,Slow progress due to monsoon
+877,26,68,2026-08-31,89.58,90.80,62225731.00,Slow progress due to monsoon
+878,26,68,2026-09-30,91.48,90.80,62225731.00,Slow progress due to monsoon
+879,26,68,2026-10-31,55.99,94.75,64934871.00,Work in progress
+880,26,68,2026-11-30,55.81,94.75,64934871.00,Work in progress
+881,26,69,2025-01-31,0.05,0.00,0,Material mobilised; work in progress
+882,26,69,2025-02-28,0.97,0.01,747.00,Work in progress
+883,26,69,2025-03-31,3.24,0.14,14756.00,Work progressing as per schedule
+884,26,69,2025-04-30,6.56,0.46,49334.00,Work in progress
+885,26,69,2025-05-31,10.28,1.28,136037.00,Work progressing as per schedule
+886,26,69,2025-06-30,11.73,2.73,289947.00,Material mobilised; work in progress
+887,26,69,2025-07-31,13.92,4.92,522773.00,Slow progress due to monsoon
+888,26,69,2025-08-31,15.77,6.77,719865.00,Slow progress due to monsoon
+889,26,69,2025-09-30,18.68,9.68,1028651.00,Slow progress due to monsoon
+890,26,69,2025-10-31,21.92,12.92,1373209.00,Material mobilised; work in progress
+891,26,69,2025-11-30,30.14,21.14,2246562.00,Work progressing as per schedule
+892,26,69,2025-12-31,38.99,29.99,3187355.00,Work in progress
+893,26,69,2026-01-31,48.93,39.93,4244729.00,Work in progress
+894,26,69,2026-02-28,59.61,52.69,5600597.00,Material mobilised; work in progress
+895,26,69,2026-03-31,66.86,64.76,5600597.00,Material mobilised; work in progress
+896,26,69,2026-04-30,73.54,74.98,7969706.00,Work progressing as per schedule
+897,26,69,2026-05-31,79.97,83.84,8911853.00,Work progressing as per schedule
+898,26,69,2026-06-30,85.59,90.55,8911853.00,Work in progress
+899,26,69,2026-07-31,87.96,95.34,10133980.00,Slow progress due to monsoon
+900,26,69,2026-08-31,90.16,96.83,10292095.00,Slow progress due to monsoon
+901,26,69,2026-09-30,92.11,98.08,10424963.00,Slow progress due to monsoon
+902,26,69,2026-10-31,95.87,98.60,10480234.00,Work in progress
+903,26,69,2026-11-30,98.43,99.48,10574378.00,Work progressing as per schedule
+904,27,70,2026-01-31,0.65,0.00,0,Material mobilised; work in progress
+905,27,70,2026-02-28,2.27,0.00,0,Material mobilised; work in progress
+906,27,70,2026-03-31,5.10,0.25,17616.00,Work progressing as per schedule
+907,27,70,2026-04-30,8.77,0.25,17616.00,Work in progress
+908,27,70,2026-05-31,12.99,3.99,276980.00,Material mobilised; work in progress
+909,27,70,2026-06-30,12.99,3.99,276980.00,Material mobilised; work in progress
+910,27,70,2026-07-31,21.06,12.06,836407.00,Slow progress due to monsoon
+911,27,70,2026-08-31,21.06,12.06,836407.00,Slow progress due to monsoon
+912,27,70,2026-09-30,26.20,17.20,1193096.00,Slow progress due to monsoon
+913,27,70,2026-10-31,26.20,17.20,1193096.00,Material mobilised; work in progress
+914,27,70,2026-11-30,38.45,29.45,2043199.00,Work progressing as per schedule
+915,27,71,2026-02-28,0.00,0.00,0,Work progressing as per schedule
+916,27,71,2026-03-31,0.46,0.00,226.00,Work in progress
+917,27,71,2026-04-30,1.59,0.10,28394.00,Work in progress
+918,27,71,2026-05-31,3.41,0.34,98195.00,Work progressing as per schedule
+919,27,71,2026-06-30,5.76,0.72,98195.00,Work progressing as per schedule
+920,27,71,2026-07-31,7.03,1.22,355878.00,Slow progress due to monsoon
+921,27,71,2026-08-31,8.41,1.49,434458.00,Slow progress due to monsoon
+922,27,71,2026-09-30,9.84,1.78,434458.00,Slow progress due to monsoon
+923,27,71,2026-10-31,11.09,2.09,608160.00,Work in progress
+924,27,71,2026-11-30,12.29,3.29,608160.00,Work progressing as per schedule
+925,28,72,2024-11-30,0.11,0.00,0,Work progressing as per schedule
+926,28,72,2024-12-31,5.39,0.03,4937.00,Work progressing as per schedule
+927,28,72,2025-01-31,10.40,1.40,234960.00,Material mobilised; work in progress
+928,28,72,2025-02-28,13.42,4.42,234960.00,Work in progress
+929,28,72,2025-03-31,25.17,16.17,2712625.00,Work progressing as per schedule
+930,28,72,2025-04-30,55.72,46.72,7835661.00,Work progressing as per schedule
+931,28,72,2025-05-31,69.69,60.69,10179162.00,Work in progress
+932,28,72,2025-06-30,93.82,90.84,15235195.00,Work progressing as per schedule
+933,28,72,2025-07-31,97.37,96.32,16153384.00,Slow progress due to monsoon
+934,28,72,2025-08-31,99.48,98.16,16462302.00,Slow progress due to monsoon
+935,28,72,2025-09-30,100.00,98.16,16462302.00,Slow progress due to monsoon
+936,28,72,2025-10-31,100.00,100.00,16771220.00,Work completed
+937,28,73,2024-10-31,0.72,0.00,0,Work in progress
+938,28,73,2024-11-30,9.00,0.00,0,Material mobilised; work in progress
+939,28,73,2024-12-31,14.76,5.76,382567.00,Work in progress
+940,28,73,2025-01-31,14.76,5.76,382567.00,Material mobilised; work in progress
+941,28,73,2025-02-28,72.07,63.07,4192608.00,Work in progress
+942,28,73,2025-03-31,72.07,63.07,4192608.00,Work progressing as per schedule
+943,28,73,2025-04-30,100.00,100.00,6647152.00,Work completed
+944,28,73,2025-05-31,100.00,100.00,6647152.00,Work completed
+945,28,74,2024-12-31,0.83,0.00,0,Work progressing as per schedule
+946,28,74,2025-01-31,9.00,0.00,0,Work in progress
+947,28,74,2025-02-28,11.03,2.03,689109.00,Work progressing as per schedule
+948,28,74,2025-03-31,11.03,2.03,689109.00,Work in progress
+949,28,74,2025-04-30,39.05,30.05,689109.00,Work progressing as per schedule
+950,28,74,2025-05-31,39.05,30.05,10201786.00,Work in progress
+951,28,74,2025-06-30,98.69,90.84,30844969.00,Material mobilised; work in progress
+952,28,74,2025-07-31,99.84,90.84,30844969.00,Slow progress due to monsoon
+953,28,74,2025-08-31,100.00,100.00,33953547.00,Slow progress due to monsoon
+954,29,75,2024-10-31,2.99,0.00,0,Work progressing as per schedule
+955,29,75,2024-11-30,9.21,0.21,29548.00,Work in progress
+956,29,75,2024-12-31,11.12,2.12,299028.00,Material mobilised; work in progress
+957,29,75,2025-01-31,26.72,17.72,2499516.00,Work progressing as per schedule
+958,29,75,2025-02-28,81.24,72.24,10187028.00,Material mobilised; work in progress
+959,29,75,2025-03-31,99.76,95.84,13515539.00,Work in progress
+960,29,75,2025-04-30,100.00,100.00,14099745.00,Work completed
+961,29,75,2025-05-31,100.00,100.00,14101743.00,Work completed
+962,29,76,2024-11-30,1.62,0.00,0,Material mobilised; work in progress
+963,29,76,2024-12-31,9.69,0.69,259760.00,Material mobilised; work in progress
+964,29,76,2025-01-31,13.97,4.97,1879251.00,Work in progress
+965,29,76,2025-02-28,21.49,12.49,4725553.00,Material mobilised; work in progress
+966,29,76,2025-03-31,35.52,26.52,10028746.00,Material mobilised; work in progress
+967,29,76,2025-04-30,60.22,51.22,19374300.00,Work progressing as per schedule
+968,29,76,2025-05-31,85.78,85.58,32368094.00,Work progressing as per schedule
+969,29,76,2025-06-30,100.00,109.86,41551911.00,Work completed
+970,29,76,2025-07-31,100.00,121.34,41551911.00,Slow progress due to monsoon
+971,29,76,2025-08-31,100.00,122.89,46479471.00,Slow progress due to monsoon
+972,29,76,2025-09-30,100.00,123.70,46479471.00,Slow progress due to monsoon
+973,29,76,2025-10-31,100.00,123.70,46786208.00,Work completed
+974,30,77,2025-06-30,0.09,0.00,0,Material mobilised; work in progress
+975,30,77,2025-07-31,0.92,0.00,0,Slow progress due to monsoon
+976,30,77,2025-08-31,2.58,0.02,859.00,Slow progress due to monsoon
+977,30,77,2025-09-30,4.91,0.02,859.00,Slow progress due to monsoon
+978,30,77,2025-10-31,9.66,0.66,859.00,Work progressing as per schedule
+979,30,77,2025-11-30,9.66,0.66,30737.00,Material mobilised; work in progress
+980,30,77,2025-12-31,18.44,9.44,438569.00,Work in progress
+981,30,77,2026-01-31,18.44,9.44,438569.00,Work progressing as per schedule
+982,30,77,2026-02-28,51.40,42.40,1970492.00,Work in progress
+983,30,77,2026-03-31,51.40,42.40,1970492.00,Work progressing as per schedule
+984,30,77,2026-04-30,81.85,72.85,2291682.20,Material mobilised; work in progress
+985,30,77,2026-05-31,81.85,72.85,3385536.00,Work progressing as per schedule
+986,30,77,2026-06-30,97.51,93.77,4358058.00,Work progressing as per schedule
+987,30,77,2026-07-31,99.13,93.77,4358058.00,Slow progress due to monsoon
+988,30,77,2026-08-31,99.93,99.36,4617810.00,Slow progress due to monsoon
+989,30,77,2026-09-30,100.00,100.00,4617810.00,Slow progress due to monsoon
+990,30,77,2026-10-31,100.00,100.00,4647400.00,Work completed
+991,30,78,2025-10-31,0.00,0.00,0,Work in progress
+992,30,78,2025-11-30,0.35,0.00,101.00,Material mobilised; work in progress
+993,30,78,2025-12-31,1.25,0.06,101.00,Material mobilised; work in progress
+994,30,78,2026-01-31,2.66,0.21,25480.00,Material mobilised; work in progress
+995,30,78,2026-02-28,4.35,0.45,54358.00,Material mobilised; work in progress
+996,30,78,2026-03-31,6.65,0.73,88854.00,Work in progress
+997,30,78,2026-04-30,9.25,1.11,135656.00,Work in progress
+998,30,78,2026-05-31,10.79,1.79,217610.00,Work progressing as per schedule
+999,30,78,2026-06-30,12.24,3.24,395191.00,Work in progress
+1000,30,78,2026-07-31,13.81,4.81,585501.00,Slow progress due to monsoon
+1001,30,78,2026-08-31,14.61,5.61,683526.00,Slow progress due to monsoon
+1002,30,78,2026-09-30,15.58,6.58,683526.00,Slow progress due to monsoon
+1003,30,78,2026-10-31,16.55,7.55,920094.00,Material mobilised; work in progress
+1004,30,78,2026-11-30,18.89,9.89,1204604.00,Work in progress
+1005,30,79,2025-12-31,0.08,0.00,0,Work progressing as per schedule
+1006,30,79,2026-01-31,1.38,0.00,0,Material mobilised; work in progress
+1007,30,79,2026-02-28,3.77,0.42,80701.00,Material mobilised; work in progress
+1008,30,79,2026-03-31,7.63,0.42,80701.00,Material mobilised; work in progress
+1009,30,79,2026-04-30,11.94,2.94,80701.00,Work in progress
+1010,30,79,2026-05-31,11.94,2.94,566778.00,Work progressing as per schedule
+1011,30,79,2026-06-30,19.13,10.13,1953796.00,Material mobilised; work in progress
+1012,30,79,2026-07-31,19.13,10.13,1953796.00,Slow progress due to monsoon
+1013,30,79,2026-08-31,28.73,19.73,3806169.00,Slow progress due to monsoon
+1014,30,79,2026-09-30,28.73,19.73,3806169.00,Slow progress due to monsoon
+1015,30,79,2026-10-31,39.66,30.66,5915502.00,Material mobilised; work in progress
+1016,30,79,2026-11-30,39.66,30.66,5915502.00,Material mobilised; work in progress
+1017,30,80,2025-11-30,0.44,0.00,0,Work in progress
+1018,30,80,2025-12-31,5.94,0.00,0,Work progressing as per schedule
+1019,30,80,2026-01-31,9.00,0.00,0,Work in progress
+1020,30,80,2026-02-28,12.45,3.45,196982.00,Work in progress
+1021,30,80,2026-03-31,25.04,16.04,916951.00,Work in progress
+1022,30,80,2026-04-30,44.10,35.10,2006255.00,Work progressing as per schedule
+1023,30,80,2026-05-31,75.97,70.48,2006255.00,Work in progress
+1024,30,80,2026-06-30,88.31,83.77,4788891.00,Work in progress
+1025,30,80,2026-07-31,92.82,97.66,4788891.00,Slow progress due to monsoon
+1026,30,80,2026-08-31,96.36,98.56,5582630.00,Slow progress due to monsoon
+1027,30,80,2026-09-30,98.71,99.27,5674788.00,Slow progress due to monsoon
+1028,30,80,2026-10-31,100.00,100.00,5674788.00,Work completed
+1029,30,80,2026-11-30,100.00,100.00,5716518.00,Work completed
+1030,31,81,2024-09-30,0.18,0.00,0,Slow progress due to monsoon
+1031,31,81,2024-10-31,3.62,0.00,0,Work in progress
+1032,31,81,2024-11-30,10.14,1.14,925141.00,Work progressing as per schedule
+1033,31,81,2024-12-31,10.14,1.14,925141.00,Work in progress
+1034,31,81,2025-01-31,26.99,17.99,14629693.00,Work in progress
+1035,31,81,2025-02-28,26.99,17.99,14629693.00,Work progressing as per schedule
+1036,31,81,2025-03-31,57.59,53.72,43692861.00,Material mobilised; work in progress
+1037,31,81,2025-04-30,62.72,53.72,43692861.00,Material mobilised; work in progress
+1038,31,81,2025-05-31,81.73,84.58,68790075.00,Work progressing as per schedule
+1039,31,81,2025-06-30,90.89,84.58,68790075.00,Work in progress
+1040,31,81,2025-07-31,94.24,98.14,79816442.00,Slow progress due to monsoon
+1041,31,81,2025-08-31,96.90,98.14,79816442.00,Slow progress due to monsoon
+1042,31,81,2025-09-30,98.73,99.73,81114362.00,Slow progress due to monsoon
+1043,31,81,2025-10-31,100.00,99.73,81114362.00,Work completed
+1044,31,81,2025-11-30,100.00,100.00,81330492.00,Work completed
+1045,31,82,2024-12-31,0.29,0.00,0,Work progressing as per schedule
+1046,31,82,2025-01-31,3.54,0.01,1823.00,Work in progress
+1047,31,82,2025-02-28,9.15,0.17,37806.00,Work in progress
+1048,31,82,2025-03-31,10.23,1.23,269262.00,Work progressing as per schedule
+1049,31,82,2025-04-30,14.09,5.09,1117235.00,Work in progress
+1050,31,82,2025-05-31,22.55,13.55,2972057.00,Work progressing as per schedule
+1051,31,82,2025-06-30,36.73,27.73,6082906.00,Material mobilised; work in progress
+1052,31,82,2025-07-31,53.36,44.36,9730818.00,Slow progress due to monsoon
+1053,31,82,2025-08-31,62.00,54.21,11891403.00,Slow progress due to monsoon
+1054,31,82,2025-09-30,67.12,63.96,14028737.00,Slow progress due to monsoon
+1055,31,82,2025-10-31,78.11,71.90,15770931.00,Work in progress
+1056,31,82,2025-11-30,87.25,85.34,18718049.00,Material mobilised; work in progress
+1057,31,82,2025-12-31,94.53,93.81,20577071.00,Work progressing as per schedule
+1058,31,82,2026-01-31,98.95,97.58,21403913.00,Material mobilised; work in progress
+1059,31,82,2026-02-28,100.00,99.54,21403913.00,Work completed
+1060,31,82,2026-03-31,100.00,100.00,21934735.00,Work completed
+1061,31,83,2025-01-31,0.11,0.00,0,Work in progress
+1062,31,83,2025-02-28,0.75,0.01,6619.00,Material mobilised; work in progress
+1063,31,83,2025-03-31,2.08,0.16,72923.00,Work progressing as per schedule
+1064,31,83,2025-04-30,3.96,0.66,292900.00,Work progressing as per schedule
+1065,31,83,2025-05-31,6.44,1.41,292900.00,Work in progress
+1066,31,83,2025-06-30,9.33,2.42,1077146.00,Work progressing as per schedule
+1067,31,83,2025-07-31,10.83,3.69,1645142.00,Slow progress due to monsoon
+1068,31,83,2025-08-31,12.41,4.36,1941487.00,Slow progress due to monsoon
+1069,31,83,2025-09-30,14.02,5.06,2255261.00,Slow progress due to monsoon
+1070,31,83,2025-10-31,14.78,5.78,2574785.00,Material mobilised; work in progress
+1071,31,83,2025-11-30,16.55,7.55,3362415.00,Work progressing as per schedule
+1072,31,83,2025-12-31,18.40,9.40,3362415.00,Work progressing as per schedule
+1073,31,83,2026-01-31,20.81,11.81,5262895.00,Material mobilised; work in progress
+1074,31,83,2026-02-28,23.61,14.61,6510391.00,Work in progress
+1075,31,83,2026-03-31,26.83,17.83,7942653.00,Material mobilised; work in progress
+1076,31,83,2026-04-30,31.32,22.32,7942653.00,Material mobilised; work in progress
+1077,31,83,2026-05-31,36.27,27.27,12151520.00,Work progressing as per schedule
+1078,31,83,2026-06-30,43.43,34.43,12151520.00,Work progressing as per schedule
+1079,31,83,2026-07-31,51.78,42.78,19058792.00,Slow progress due to monsoon
+1080,31,83,2026-08-31,56.06,47.06,20964546.00,Slow progress due to monsoon
+1081,31,83,2026-09-30,60.52,51.52,22955796.00,Slow progress due to monsoon
+1082,31,83,2026-10-31,67.10,58.10,25883791.00,Material mobilised; work in progress
+1083,31,83,2026-11-30,73.12,66.88,29798351.00,Work progressing as per schedule
+1084,32,84,2024-11-30,1.71,0.00,0,Work progressing as per schedule
+1085,32,84,2024-12-31,9.27,0.27,41072.00,Work in progress
+1086,32,84,2025-01-31,12.86,3.86,580006.00,Work progressing as per schedule
+1087,32,84,2025-02-28,23.69,14.69,2205005.00,Material mobilised; work in progress
+1088,32,84,2025-03-31,44.27,35.27,5295301.00,Material mobilised; work in progress
+1089,32,84,2025-04-30,73.27,64.27,9650907.00,Material mobilised; work in progress
+1090,32,84,2025-05-31,88.02,85.67,12863805.00,Work progressing as per schedule
+1091,32,84,2025-06-30,97.22,94.24,14150800.00,Material mobilised; work in progress
+1092,32,84,2025-07-31,99.40,99.24,14900977.00,Slow progress due to monsoon
+1093,32,84,2025-08-31,100.00,99.95,15007999.00,Slow progress due to monsoon
+1094,32,84,2025-09-30,100.00,100.00,15015087.00,Slow progress due to monsoon
+1095,32,85,2024-11-30,2.98,0.00,0,Work in progress
+1096,32,85,2024-12-31,9.00,0.00,0,Work in progress
+1097,32,85,2025-01-31,9.84,0.84,154763.00,Work progressing as per schedule
+1098,32,85,2025-02-28,9.84,0.84,154763.00,Work progressing as per schedule
+1099,32,85,2025-03-31,44.72,35.72,6585414.00,Material mobilised; work in progress
+1100,32,85,2025-04-30,44.72,35.72,6585414.00,Work progressing as per schedule
+1101,32,85,2025-05-31,92.63,83.63,15417372.00,Material mobilised; work in progress
+1102,32,85,2025-06-30,100.00,100.00,18434529.00,Work completed
+1103,32,85,2025-07-31,100.00,100.00,18434529.00,Slow progress due to monsoon
+1104,32,86,2024-10-31,1.09,0.00,0,Material mobilised; work in progress
+1105,32,86,2024-11-30,7.22,0.00,0,Work progressing as per schedule
+1106,32,86,2024-12-31,9.74,0.74,262301.00,Work progressing as per schedule
+1107,32,86,2025-01-31,9.74,0.74,262301.00,Work progressing as per schedule
+1108,32,86,2025-02-28,27.39,18.39,6495926.00,Work progressing as per schedule
+1109,32,86,2025-03-31,27.39,18.39,6495926.00,Work progressing as per schedule
+1110,32,86,2025-04-30,74.37,65.37,23091434.00,Work progressing as per schedule
+1111,32,86,2025-05-31,74.37,65.37,23091434.00,Work progressing as per schedule
+1112,32,86,2025-06-30,96.67,97.20,34336068.00,Work in progress
+1113,32,86,2025-07-31,98.91,97.20,34336068.00,Slow progress due to monsoon
+1114,32,86,2025-08-31,99.94,99.35,35095110.00,Slow progress due to monsoon
+1115,32,86,2025-09-30,100.00,100.00,35325854.00,Slow progress due to monsoon
+1116,32,86,2025-10-31,100.00,100.00,35325854.00,Work completed
+1117,33,87,2026-03-31,0.46,0.00,0,Work in progress
+1118,33,87,2026-04-30,3.60,0.00,0,Work in progress
+1119,33,87,2026-05-31,9.54,0.55,173983.00,Work in progress
+1120,33,87,2026-06-30,9.55,0.55,173983.00,Work in progress
+1121,33,87,2026-07-31,13.00,4.00,1273872.00,Slow progress due to monsoon
+1122,33,87,2026-08-31,13.00,4.00,1273872.00,Slow progress due to monsoon
+1123,33,87,2026-09-30,16.83,7.83,2496241.00,Slow progress due to monsoon
+1124,33,87,2026-10-31,16.83,7.83,2496241.00,Work progressing as per schedule
+1125,33,87,2026-11-30,28.39,19.39,6179491.00,Material mobilised; work in progress
+1126,33,88,2026-04-30,0.37,0.00,0,Material mobilised; work in progress
+1127,33,88,2026-05-31,2.17,0.00,0,Work progressing as per schedule
+1128,33,88,2026-06-30,5.19,0.15,25889.00,Work progressing as per schedule
+1129,33,88,2026-07-31,6.99,0.15,25889.00,Slow progress due to monsoon
+1130,33,88,2026-08-31,9.01,0.50,25889.00,Slow progress due to monsoon
+1131,33,88,2026-09-30,9.50,0.50,83525.00,Slow progress due to monsoon
+1132,33,88,2026-10-31,10.48,1.48,248677.00,Work progressing as per schedule
+1133,33,88,2026-11-30,10.48,1.48,248677.00,Material mobilised; work in progress
+1134,33,89,2026-07-31,0.01,0.00,0,Slow progress due to monsoon
+1135,33,89,2026-08-31,0.24,0.00,0,Slow progress due to monsoon
+1136,33,89,2026-09-30,0.73,0.04,23537.00,Slow progress due to monsoon
+1137,33,89,2026-10-31,2.76,0.04,23537.00,Material mobilised; work in progress
+1138,33,89,2026-11-30,5.85,0.64,349213.00,Work in progress
+1139,34,90,2026-01-31,0.14,0.00,0,Work in progress
+1140,34,90,2026-02-28,5.48,0.00,0,Material mobilised; work in progress
+1141,34,90,2026-03-31,9.15,0.15,6906.00,Material mobilised; work in progress
+1142,34,90,2026-04-30,9.15,0.15,6906.00,Material mobilised; work in progress
+1143,34,90,2026-05-31,36.61,27.61,1275813.00,Work progressing as per schedule
+1144,34,90,2026-06-30,36.61,27.61,1275813.00,Material mobilised; work in progress
+1145,34,90,2026-07-31,81.71,85.88,3967893.00,Slow progress due to monsoon
+1146,34,90,2026-08-31,88.32,85.88,3967893.00,Slow progress due to monsoon
+1147,34,90,2026-09-30,93.54,96.16,4442436.00,Slow progress due to monsoon
+1148,34,90,2026-10-31,99.86,96.16,4442436.00,Work in progress
+1149,34,90,2026-11-30,100.00,100.00,4618536.00,Work completed
+1150,34,91,2026-05-31,0.19,0.00,0,Work in progress
+1151,34,91,2026-06-30,2.25,0.05,0,Material mobilised; work in progress
+1152,34,91,2026-07-31,3.92,0.61,1137520.00,Slow progress due to monsoon
+1153,34,91,2026-08-31,5.98,1.06,1976156.00,Slow progress due to monsoon
+1154,34,91,2026-09-30,8.34,1.68,3117240.00,Slow progress due to monsoon
+1155,34,91,2026-10-31,11.73,2.73,5062855.00,Work in progress
+1156,34,91,2026-11-30,15.75,6.75,12528200.00,Work in progress
+1157,35,92,2025-10-31,0.36,0.00,0,Material mobilised; work in progress
+1158,35,92,2025-11-30,1.77,0.00,0,Material mobilised; work in progress
+1159,35,92,2025-12-31,4.25,0.42,26864.00,Material mobilised; work in progress
+1160,35,92,2026-01-31,7.66,0.42,26864.00,Work in progress
+1161,35,92,2026-02-28,11.44,3.86,248781.00,Work in progress
+1162,35,92,2026-03-31,12.86,3.86,248781.00,Material mobilised; work in progress
+1163,35,92,2026-04-30,19.24,10.24,659886.00,Work progressing as per schedule
+1164,35,92,2026-05-31,19.24,10.24,659886.00,Material mobilised; work in progress
+1165,35,92,2026-06-30,28.75,19.75,1273223.00,Material mobilised; work in progress
+1166,35,92,2026-07-31,28.75,19.75,1273223.00,Slow progress due to monsoon
+1167,35,92,2026-08-31,39.54,30.87,1989828.00,Slow progress due to monsoon
+1168,35,92,2026-09-30,39.87,30.87,1989828.00,Slow progress due to monsoon
+1169,35,92,2026-10-31,49.09,40.09,1989828.00,Work in progress
+1170,35,92,2026-11-30,49.09,40.09,2584277.00,Material mobilised; work in progress
+1171,35,93,2026-01-31,0.56,0.00,0,Work progressing as per schedule
+1172,35,93,2026-02-28,1.97,0.02,7484.00,Material mobilised; work in progress
+1173,35,93,2026-03-31,4.44,0.12,40322.00,Work progressing as per schedule
+1174,35,93,2026-04-30,7.65,1.55,505492.00,Material mobilised; work in progress
+1175,35,93,2026-05-31,11.71,4.20,1371602.00,Material mobilised; work in progress
+1176,35,93,2026-06-30,16.27,8.06,2630337.00,Work progressing as per schedule
+1177,35,93,2026-07-31,18.58,12.64,4124077.00,Slow progress due to monsoon
+1178,35,93,2026-08-31,20.99,15.13,4936415.00,Slow progress due to monsoon
+1179,35,93,2026-09-30,23.41,17.73,5785624.00,Slow progress due to monsoon
+1180,35,93,2026-10-31,29.27,20.35,5785624.00,Work progressing as per schedule
+1181,35,93,2026-11-30,35.26,26.72,8721049.00,Material mobilised; work in progress
+1182,35,94,2025-12-31,0.00,0.00,0,Material mobilised; work in progress
+1183,35,94,2026-01-31,1.92,0.00,0,Work progressing as per schedule
+1184,35,94,2026-02-28,6.42,0.35,0,Work in progress
+1185,35,94,2026-03-31,9.35,0.35,18442.00,Work progressing as per schedule
+1186,35,94,2026-04-30,13.90,4.90,259280.00,Material mobilised; work in progress
+1187,35,94,2026-05-31,13.90,4.90,259280.00,Work progressing as per schedule
+1188,35,94,2026-06-30,31.33,22.33,1182508.00,Work in progress
+1189,35,94,2026-07-31,31.33,22.33,1182508.00,Slow progress due to monsoon
+1190,35,94,2026-08-31,56.05,47.44,2512126.00,Slow progress due to monsoon
+1191,35,94,2026-09-30,56.44,47.44,2512126.00,Slow progress due to monsoon
+1192,35,94,2026-10-31,72.00,63.00,3336100.00,Work in progress
+1193,35,94,2026-11-30,72.00,63.00,3336100.00,Work in progress
+1194,36,95,2024-12-31,0.26,0.00,0,Material mobilised; work in progress
+1195,36,95,2025-01-31,1.38,0.00,0,Material mobilised; work in progress
+1196,36,95,2025-02-28,3.10,0.11,36573.00,Work in progress
+1197,36,95,2025-03-31,5.72,0.11,36573.00,Work progressing as per schedule
+1198,36,95,2025-04-30,8.90,1.06,343365.00,Work in progress
+1199,36,95,2025-05-31,10.06,1.06,343365.00,Work progressing as per schedule
+1200,36,95,2025-06-30,14.35,5.35,1726893.00,Material mobilised; work in progress
+1201,36,95,2025-07-31,14.35,5.35,1726893.00,Slow progress due to monsoon
+1202,36,95,2025-08-31,21.37,12.98,4188945.00,Slow progress due to monsoon
+1203,36,95,2025-09-30,21.98,12.98,4188945.00,Slow progress due to monsoon
+1204,36,95,2025-10-31,27.38,18.38,5930800.00,Work progressing as per schedule
+1205,36,95,2025-11-30,27.38,18.38,5930800.00,Work progressing as per schedule
+1206,36,95,2025-12-31,40.13,33.65,10859025.00,Work in progress
+1207,36,95,2026-01-31,42.65,33.65,10859025.00,Work progressing as per schedule
+1208,36,95,2026-02-28,51.45,50.62,16334863.00,Work in progress
+1209,36,95,2026-03-31,57.40,50.62,16334863.00,Work progressing as per schedule
+1210,36,95,2026-04-30,63.07,65.67,21191107.00,Material mobilised; work in progress
+1211,36,95,2026-05-31,68.77,65.67,21191107.00,Material mobilised; work in progress
+1212,36,95,2026-06-30,74.05,78.58,25357991.00,Work progressing as per schedule
+1213,36,95,2026-07-31,76.41,78.58,25357991.00,Slow progress due to monsoon
+1214,36,95,2026-08-31,78.70,85.80,27687943.00,Slow progress due to monsoon
+1215,36,95,2026-09-30,80.84,85.80,27687943.00,Slow progress due to monsoon
+1216,36,95,2026-10-31,85.44,89.14,28762717.00,Material mobilised; work in progress
+1217,36,95,2026-11-30,89.42,89.14,28762717.00,Material mobilised; work in progress
+1218,36,96,2025-03-31,0.49,0.00,0,Work progressing as per schedule
+1219,36,96,2025-04-30,2.06,0.00,0,Work in progress
+1220,36,96,2025-05-31,4.69,0.23,139576.00,Work in progress
+1221,36,96,2025-06-30,8.12,0.23,139576.00,Work progressing as per schedule
+1222,36,96,2025-07-31,9.98,1.15,715288.00,Slow progress due to monsoon
+1223,36,96,2025-08-31,10.15,1.15,715288.00,Slow progress due to monsoon
+1224,36,96,2025-09-30,11.46,2.46,1525682.00,Slow progress due to monsoon
+1225,36,96,2025-10-31,11.46,2.46,1525682.00,Work progressing as per schedule
+1226,36,96,2025-11-30,14.08,5.08,1525682.00,Work progressing as per schedule
+1227,36,96,2025-12-31,14.08,5.08,3147364.00,Work in progress
+1228,36,96,2026-01-31,19.69,10.69,6620038.00,Work in progress
+1229,36,96,2026-02-28,19.69,10.69,6620038.00,Work progressing as per schedule
+1230,36,96,2026-03-31,28.83,19.83,12285472.00,Material mobilised; work in progress
+1231,36,96,2026-04-30,28.83,19.83,12285472.00,Work in progress
+1232,36,96,2026-05-31,49.35,40.35,24998155.00,Work in progress
+1233,36,96,2026-06-30,49.35,40.35,24998155.00,Material mobilised; work in progress
+1234,36,96,2026-07-31,72.92,64.48,39949698.00,Slow progress due to monsoon
+1235,36,96,2026-08-31,73.48,64.48,39949698.00,Slow progress due to monsoon
+1236,36,96,2026-09-30,78.20,74.61,46221779.00,Slow progress due to monsoon
+1237,36,96,2026-10-31,83.61,74.61,46221779.00,Material mobilised; work in progress
+1238,36,96,2026-11-30,88.44,85.66,53072744.00,Work in progress
+1239,36,97,2025-04-30,0.37,0.00,0,Work in progress
+1240,36,97,2025-05-31,1.96,0.05,42260.00,Work in progress
+1241,36,97,2025-06-30,4.58,0.28,225364.00,Work in progress
+1242,36,97,2025-07-31,6.13,0.82,651801.00,Slow progress due to monsoon
+1243,36,97,2025-08-31,7.88,1.43,1132424.00,Slow progress due to monsoon
+1244,36,97,2025-09-30,9.74,2.22,1758875.00,Slow progress due to monsoon
+1245,36,97,2025-10-31,12.06,3.06,2427177.00,Work progressing as per schedule
+1246,36,97,2025-11-30,14.98,5.98,4740287.00,Work in progress
+1247,36,97,2025-12-31,18.36,9.36,7417316.00,Work in progress
+1248,36,97,2026-01-31,22.92,13.92,11026802.00,Work in progress
+1249,36,97,2026-02-28,33.32,24.32,11026802.00,Work in progress
+1250,36,97,2026-03-31,43.65,34.65,27457013.00,Material mobilised; work in progress
+1251,36,97,2026-04-30,52.88,45.91,36375510.00,Material mobilised; work in progress
+1252,36,97,2026-05-31,59.98,56.23,44552740.00,Work progressing as per schedule
+1253,36,97,2026-06-30,66.68,66.99,44552740.00,Material mobilised; work in progress
+1254,36,97,2026-07-31,69.70,76.60,60698543.00,Slow progress due to monsoon
+1255,36,97,2026-08-31,72.65,80.94,64136940.00,Slow progress due to monsoon
+1256,36,97,2026-09-30,76.18,85.18,67490670.00,Slow progress due to monsoon
+1257,36,97,2026-10-31,81.42,88.90,70444737.00,Work in progress
+1258,36,97,2026-11-30,86.64,94.30,74724114.00,Work progressing as per schedule
+1259,36,98,2025-06-30,0.00,0.00,0,Work in progress
+1260,36,98,2025-07-31,0.10,0.00,11.00,Slow progress due to monsoon
+1261,36,98,2025-08-31,0.38,0.02,2252.00,Slow progress due to monsoon
+1262,36,98,2025-09-30,0.80,0.07,8315.00,Slow progress due to monsoon
+1263,36,98,2025-10-31,2.34,0.15,17693.00,Work in progress
+1264,36,98,2025-11-30,4.52,0.44,51610.00,Material mobilised; work in progress
+1265,36,98,2025-12-31,7.43,0.93,107970.00,Work progressing as per schedule
+1266,36,98,2026-01-31,10.70,1.70,197719.00,Work progressing as per schedule
+1267,36,98,2026-02-28,13.33,4.33,504269.00,Work progressing as per schedule
+1268,36,98,2026-03-31,16.21,7.21,504269.00,Work progressing as per schedule
+1269,36,98,2026-04-30,19.92,10.92,839948.00,Material mobilised; work in progress
+1270,36,98,2026-05-31,24.29,15.29,1780865.00,Material mobilised; work in progress
+1271,36,98,2026-06-30,29.59,20.59,2397776.00,Material mobilised; work in progress
+1272,36,98,2026-07-31,35.57,26.57,3094264.00,Slow progress due to monsoon
+1273,36,98,2026-08-31,38.81,29.81,3471550.00,Slow progress due to monsoon
+1274,36,98,2026-09-30,41.50,33.50,3901421.00,Slow progress due to monsoon
+1275,36,98,2026-10-31,46.50,37.50,3901421.00,Work progressing as per schedule
+1276,36,98,2026-11-30,52.83,46.76,5445086.00,Work in progress
+1277,37,99,2025-11-30,0.97,0.00,0,Work in progress
+1278,37,99,2025-12-31,4.62,0.00,0,Work in progress
+1279,37,99,2026-01-31,10.18,1.18,63784.00,Material mobilised; work in progress
+1280,37,99,2026-02-28,10.18,1.18,63784.00,Work in progress
+1281,37,99,2026-03-31,13.80,4.80,258924.00,Work progressing as per schedule
+1282,37,99,2026-04-30,13.80,4.80,258924.00,Material mobilised; work in progress
+1283,37,99,2026-05-31,27.42,18.42,994521.00,Material mobilised; work in progress
+1284,37,99,2026-06-30,27.42,18.42,994521.00,Work progressing as per schedule
+1285,37,99,2026-07-31,50.16,41.16,2222053.00,Slow progress due to monsoon
+1286,37,99,2026-08-31,50.16,41.16,2222053.00,Slow progress due to monsoon
+1287,37,99,2026-09-30,64.83,55.83,3014306.00,Slow progress due to monsoon
+1288,37,99,2026-10-31,64.83,55.83,3014306.00,Work in progress
+1289,37,99,2026-11-30,84.60,75.60,4081767.00,Work in progress
+1290,37,100,2026-01-31,0.03,0.00,0,Material mobilised; work in progress
+1291,37,100,2026-02-28,0.51,0.00,0,Work in progress
+1292,37,100,2026-03-31,1.73,0.07,9753.00,Work progressing as per schedule
+1293,37,100,2026-04-30,3.54,0.07,9753.00,Work in progress
+1294,37,100,2026-05-31,6.00,0.49,67356.00,Material mobilised; work in progress
+1295,37,100,2026-06-30,8.90,0.49,67356.00,Work in progress
+1296,37,100,2026-07-31,10.23,1.23,169560.00,Slow progress due to monsoon
+1297,37,100,2026-08-31,10.23,1.23,169560.00,Slow progress due to monsoon
+1298,37,100,2026-09-30,10.66,1.66,228938.00,Slow progress due to monsoon
+1299,37,100,2026-10-31,10.66,1.66,228938.00,Material mobilised; work in progress
+1300,37,100,2026-11-30,11.83,2.83,389773.00,Material mobilised; work in progress
+1301,38,101,2025-05-31,0.47,0.00,0,Work progressing as per schedule
+1302,38,101,2025-06-30,2.02,0.00,0,Work progressing as per schedule
+1303,38,101,2025-07-31,3.08,0.07,0,Slow progress due to monsoon
+1304,38,101,2025-08-31,4.35,0.07,22887.00,Slow progress due to monsoon
+1305,38,101,2025-09-30,5.76,0.16,49834.00,Slow progress due to monsoon
+1306,38,101,2025-10-31,9.16,0.16,49834.00,Work in progress
+1307,38,101,2025-11-30,10.68,1.68,535622.00,Work progressing as per schedule
+1308,38,101,2025-12-31,10.68,1.68,535622.00,Material mobilised; work in progress
+1309,38,101,2026-01-31,16.32,7.32,2330624.00,Work in progress
+1310,38,101,2026-02-28,16.32,7.32,2330624.00,Material mobilised; work in progress
+1311,38,101,2026-03-31,24.89,15.89,5059799.00,Work progressing as per schedule
+1312,38,101,2026-04-30,24.89,15.89,5059799.00,Work progressing as per schedule
+1313,38,101,2026-05-31,41.83,32.83,7410950.83,Work progressing as per schedule
+1314,38,101,2026-06-30,41.83,32.83,10452681.00,Work progressing as per schedule
+1315,38,101,2026-07-31,60.59,53.38,10452681.00,Slow progress due to monsoon
+1316,38,101,2026-08-31,62.38,53.38,16997224.00,Slow progress due to monsoon
+1317,38,101,2026-09-30,66.48,62.93,20040147.00,Slow progress due to monsoon
+1318,38,101,2026-10-31,71.93,62.93,20040147.00,Material mobilised; work in progress
+1319,38,101,2026-11-30,78.67,74.35,23675692.00,Work progressing as per schedule
+1320,38,102,2025-07-31,0.16,0.00,0,Slow progress due to monsoon
+1321,38,102,2025-08-31,1.16,0.00,0,Slow progress due to monsoon
+1322,38,102,2025-09-30,2.94,0.21,4247.00,Slow progress due to monsoon
+1323,38,102,2025-10-31,9.21,0.21,4247.00,Material mobilised; work in progress
+1324,38,102,2025-11-30,13.65,4.65,92695.00,Work progressing as per schedule
+1325,38,102,2025-12-31,13.65,4.65,92695.00,Material mobilised; work in progress
+1326,38,102,2026-01-31,33.71,24.71,492973.00,Work in progress
+1327,38,102,2026-02-28,33.71,24.71,492973.00,Work progressing as per schedule
+1328,38,102,2026-03-31,58.11,49.11,979659.00,Material mobilised; work in progress
+1329,38,102,2026-04-30,58.11,49.11,979659.00,Work progressing as per schedule
+1330,38,102,2026-05-31,77.47,68.47,1365922.00,Material mobilised; work in progress
+1331,38,102,2026-06-30,77.47,68.47,1365922.00,Work progressing as per schedule
+1332,38,102,2026-07-31,85.34,76.34,1522950.00,Slow progress due to monsoon
+1333,38,102,2026-08-31,85.34,76.34,1522950.00,Slow progress due to monsoon
+1334,38,102,2026-09-30,100.00,100.00,1784436.00,Slow progress due to monsoon
+1335,38,102,2026-10-31,100.00,100.00,1994897.00,Work completed
+1336,38,103,2025-09-30,0.03,0.00,0,Slow progress due to monsoon
+1337,38,103,2025-10-31,6.20,0.01,0,Work in progress
+1338,38,103,2025-11-30,10.73,1.73,55962.00,Work progressing as per schedule
+1339,38,103,2025-12-31,19.69,10.69,345809.00,Material mobilised; work in progress
+1340,38,103,2026-01-31,36.69,27.69,895951.00,Work progressing as per schedule
+1341,38,103,2026-02-28,56.73,47.73,1544504.00,Work progressing as per schedule
+1342,38,103,2026-03-31,86.72,77.72,2514908.00,Material mobilised; work in progress
+1343,38,103,2026-04-30,99.85,98.77,3196367.00,Material mobilised; work in progress
+1344,38,103,2026-05-31,100.00,100.00,3196367.00,Work completed
+1345,38,103,2026-06-30,100.00,100.00,3236023.00,Work completed
+1346,38,104,2025-11-30,0.02,0.00,0,Material mobilised; work in progress
+1347,38,104,2025-12-31,0.66,0.00,0,Work progressing as per schedule
+1348,38,104,2026-01-31,2.13,0.03,3116.00,Work progressing as per schedule
+1349,38,104,2026-02-28,4.10,0.03,3116.00,Work in progress
+1350,38,104,2026-03-31,6.95,0.35,35883.00,Work in progress
+1351,38,104,2026-04-30,9.35,0.35,35883.00,Work in progress
+1352,38,104,2026-05-31,10.79,1.79,185129.00,Work progressing as per schedule
+1353,38,104,2026-06-30,10.79,1.79,185129.00,Material mobilised; work in progress
+1354,38,104,2026-07-31,15.66,6.66,689839.00,Slow progress due to monsoon
+1355,38,104,2026-08-31,15.66,6.66,689839.00,Slow progress due to monsoon
+1356,38,104,2026-09-30,18.76,9.76,689839.00,Slow progress due to monsoon
+1357,38,104,2026-10-31,18.76,9.76,1011867.00,Work in progress
+1358,38,104,2026-11-30,25.48,16.48,1707506.00,Work in progress
+1359,39,105,2025-01-31,0.35,0.00,0,Work in progress
+1360,39,105,2025-02-28,2.35,0.00,0,Work in progress
+1361,39,105,2025-03-31,6.39,1.03,177396.00,Work in progress
+1362,39,105,2025-04-30,10.03,1.03,177396.00,Work in progress
+1363,39,105,2025-05-31,14.20,5.20,177396.00,Material mobilised; work in progress
+1364,39,105,2025-06-30,14.20,5.20,897875.00,Material mobilised; work in progress
+1365,39,105,2025-07-31,29.15,20.15,3475899.00,Slow progress due to monsoon
+1366,39,105,2025-08-31,29.15,20.15,3475899.00,Slow progress due to monsoon
+1367,39,105,2025-09-30,38.49,31.86,5497257.00,Slow progress due to monsoon
+1368,39,105,2025-10-31,40.86,31.86,5497257.00,Work in progress
+1369,39,105,2025-11-30,55.23,46.23,7976731.00,Work progressing as per schedule
+1370,39,105,2025-12-31,55.23,46.23,7976731.00,Work in progress
+1371,39,105,2026-01-31,70.41,61.41,10595105.00,Work in progress
+1372,39,105,2026-02-28,70.41,61.41,10595105.00,Work progressing as per schedule
+1373,39,105,2026-03-31,88.79,85.04,14670959.00,Work progressing as per schedule
+1374,39,105,2026-04-30,94.04,85.04,14670959.00,Material mobilised; work in progress
+1375,39,105,2026-05-31,94.04,85.04,14670959.00,Work in progress
+1376,39,105,2026-06-30,94.04,85.04,14670959.00,Material mobilised; work in progress
+1377,39,105,2026-07-31,94.04,85.04,14670959.00,Slow progress due to monsoon
+1378,39,105,2026-08-31,62.79,100.00,17252772.00,Work in progress
+1379,39,106,2025-01-31,0.43,0.00,0,Work progressing as per schedule
+1380,39,106,2025-02-28,2.13,0.00,0,Work progressing as per schedule
+1381,39,106,2025-03-31,5.38,0.22,62369.00,Work progressing as per schedule
+1382,39,106,2025-04-30,9.22,0.22,62369.00,Work in progress
+1383,39,106,2025-05-31,11.67,2.67,759135.00,Work in progress
+1384,39,106,2025-06-30,11.67,2.67,759135.00,Work progressing as per schedule
+1385,39,106,2025-07-31,19.93,10.93,3109991.00,Slow progress due to monsoon
+1386,39,106,2025-08-31,19.93,10.93,3109991.00,Slow progress due to monsoon
+1387,39,106,2025-09-30,24.73,15.73,4475599.00,Slow progress due to monsoon
+1388,39,106,2025-10-31,24.73,15.73,4475599.00,Material mobilised; work in progress
+1389,39,106,2025-11-30,36.97,27.97,7958223.00,Material mobilised; work in progress
+1390,39,106,2025-12-31,36.97,27.97,7958223.00,Work progressing as per schedule
+1391,39,106,2026-01-31,57.98,48.98,7958223.00,Work progressing as per schedule
+1392,39,106,2026-02-28,57.98,48.98,13937287.00,Work progressing as per schedule
+1393,39,106,2026-03-31,76.70,70.76,13937287.00,Material mobilised; work in progress
+1394,39,106,2026-04-30,79.76,70.76,20134882.00,Work in progress
+1395,39,106,2026-05-31,88.88,87.36,24858420.00,Work in progress
+1396,39,106,2026-06-30,93.52,87.36,24858420.00,Material mobilised; work in progress
+1397,39,106,2026-07-31,95.30,96.50,27458249.00,Slow progress due to monsoon
+1398,39,106,2026-08-31,96.82,96.50,27458249.00,Slow progress due to monsoon
+1399,39,106,2026-09-30,98.03,98.26,27959443.00,Slow progress due to monsoon
+1400,39,106,2026-10-31,99.74,98.26,27959443.00,Material mobilised; work in progress
+1401,39,106,2026-11-30,100.00,100.00,28221145.00,Work completed
+1402,39,107,2025-04-30,0.30,0.00,0,Work in progress
+1403,39,107,2025-05-31,1.29,0.01,1388.00,Work in progress
+1404,39,107,2025-06-30,2.87,0.04,6010.00,Work progressing as per schedule
+1405,39,107,2025-07-31,3.80,0.12,17921.00,Slow progress due to monsoon
+1406,39,107,2025-08-31,4.84,0.34,49851.00,Slow progress due to monsoon
+1407,39,107,2025-09-30,5.96,0.69,101282.00,Slow progress due to monsoon
+1408,39,107,2025-10-31,8.89,1.23,180098.00,Work progressing as per schedule
+1409,39,107,2025-11-30,11.86,2.86,419410.00,Material mobilised; work in progress
+1410,39,107,2025-12-31,13.81,4.81,706897.00,Material mobilised; work in progress
+1411,39,107,2026-01-31,16.46,7.46,1094896.00,Work in progress
+1412,39,107,2026-02-28,19.38,10.38,1524770.00,Material mobilised; work in progress
+1413,39,107,2026-03-31,22.22,13.22,1941131.00,Work progressing as per schedule
+1414,39,107,2026-04-30,25.72,16.72,2455671.00,Work in progress
+1415,39,107,2026-05-31,31.06,22.06,3239742.00,Material mobilised; work in progress
+1416,39,107,2026-06-30,37.63,28.63,4203906.00,Work progressing as per schedule
+1417,39,107,2026-07-31,44.89,35.89,5269890.00,Slow progress due to monsoon
+1418,39,107,2026-08-31,48.50,39.50,5799260.00,Slow progress due to monsoon
+1419,39,107,2026-09-30,50.97,43.24,6349737.00,Slow progress due to monsoon
+1420,39,107,2026-10-31,55.88,46.88,6883119.00,Material mobilised; work in progress
+1421,39,107,2026-11-30,61.30,55.34,8125560.00,Work in progress
+1422,40,108,2026-01-31,0.41,0.00,0,Material mobilised; work in progress
+1423,40,108,2026-02-28,2.43,0.00,0,Work progressing as per schedule
+1424,40,108,2026-03-31,6.41,0.00,0,Material mobilised; work in progress
+1425,40,108,2026-04-30,9.00,0.00,0,Material mobilised; work in progress
+1426,40,108,2026-05-31,9.00,0.00,0,Work in progress
+1427,40,108,2026-06-30,9.00,0.00,0,Work in progress
+1428,40,108,2026-07-31,22.14,13.14,2998524.00,Slow progress due to monsoon
+1429,40,108,2026-08-31,22.14,13.14,2998524.00,Slow progress due to monsoon
+1430,40,108,2026-09-30,37.35,28.35,6471716.00,Slow progress due to monsoon
+1431,40,108,2026-10-31,37.35,28.35,6471716.00,Material mobilised; work in progress
+1432,40,108,2026-11-30,55.53,52.66,12019626.00,Work in progress
+1433,40,109,2026-01-31,2.10,0.00,0,Material mobilised; work in progress
+1434,40,109,2026-02-28,8.48,0.00,0,Work progressing as per schedule
+1435,40,109,2026-03-31,11.26,2.26,25134.00,Work progressing as per schedule
+1436,40,109,2026-04-30,11.26,2.26,25134.00,Material mobilised; work in progress
+1437,40,109,2026-05-31,33.42,24.42,271638.00,Work in progress
+1438,40,109,2026-06-30,33.42,24.42,271638.00,Material mobilised; work in progress
+1439,40,109,2026-07-31,68.10,59.10,657327.00,Slow progress due to monsoon
+1440,40,109,2026-08-31,68.10,59.10,657327.00,Slow progress due to monsoon
+1441,40,109,2026-09-30,82.74,91.74,1020381.00,Slow progress due to monsoon
+1442,40,109,2026-10-31,91.81,91.74,1020381.00,Material mobilised; work in progress
+1443,40,109,2026-11-30,98.34,98.08,1090877.00,Work in progress
+1444,40,110,2026-03-31,0.40,0.00,0,Material mobilised; work in progress
+1445,40,110,2026-04-30,3.16,0.00,0,Work in progress
+1446,40,110,2026-05-31,8.39,0.40,20763.00,Material mobilised; work in progress
+1447,40,110,2026-06-30,9.40,0.40,20763.00,Work progressing as per schedule
+1448,40,110,2026-07-31,11.21,2.21,115338.00,Slow progress due to monsoon
+1449,40,110,2026-08-31,11.21,2.21,115338.00,Slow progress due to monsoon
+1450,40,110,2026-09-30,15.81,6.81,354884.00,Slow progress due to monsoon
+1451,40,110,2026-10-31,15.81,6.81,354884.00,Work in progress
+1452,40,110,2026-11-30,30.20,21.20,1105286.00,Work in progress
+1453,41,111,2025-10-31,0.15,0.00,0,Work progressing as per schedule
+1454,41,111,2025-11-30,0.97,0.00,0,Work in progress
+1455,41,111,2025-12-31,2.53,0.22,47304.00,Work in progress
+1456,41,111,2026-01-31,4.74,0.22,47304.00,Work in progress
+1457,41,111,2026-02-28,7.25,1.14,246253.00,Material mobilised; work in progress
+1458,41,111,2026-03-31,10.14,1.14,246253.00,Material mobilised; work in progress
+1459,41,111,2026-04-30,12.55,3.55,764708.00,Work progressing as per schedule
+1460,41,111,2026-05-31,12.55,3.55,764708.00,Work in progress
+1461,41,111,2026-06-30,17.46,8.46,1825868.00,Work progressing as per schedule
+1462,41,111,2026-07-31,17.46,8.46,1825868.00,Slow progress due to monsoon
+1463,41,111,2026-08-31,23.00,14.00,3019583.00,Slow progress due to monsoon
+1464,41,111,2026-09-30,23.00,14.00,3019583.00,Slow progress due to monsoon
+1465,41,111,2026-10-31,27.68,18.68,3019583.00,Material mobilised; work in progress
+1466,41,111,2026-11-30,27.68,18.68,4030369.00,Material mobilised; work in progress
+1467,41,112,2025-11-30,0.02,0.00,0,Work progressing as per schedule
+1468,41,112,2025-12-31,0.48,0.00,0,Work progressing as per schedule
+1469,41,112,2026-01-31,1.56,0.05,21192.00,Material mobilised; work in progress
+1470,41,112,2026-02-28,3.01,0.05,21192.00,Material mobilised; work in progress
+1471,41,112,2026-03-31,5.12,0.29,132092.00,Material mobilised; work in progress
+1472,41,112,2026-04-30,7.61,0.29,132092.00,Material mobilised; work in progress
+1473,41,112,2026-05-31,10.62,1.64,748601.00,Work progressing as per schedule
+1474,41,112,2026-06-30,10.64,1.64,748601.00,Work in progress
+1475,41,112,2026-07-31,13.11,4.11,1875306.00,Slow progress due to monsoon
+1476,41,112,2026-08-31,13.11,4.11,1875306.00,Slow progress due to monsoon
+1477,41,112,2026-09-30,14.86,5.86,1875306.00,Slow progress due to monsoon
+1478,41,112,2026-10-31,14.86,5.86,2674949.00,Work in progress
+1479,41,112,2026-11-30,18.04,9.04,4128887.00,Work progressing as per schedule
+1480,41,113,2026-02-28,0.36,0.00,0,Work in progress
+1481,41,113,2026-03-31,1.62,0.00,0,Work progressing as per schedule
+1482,41,113,2026-04-30,3.63,1.37,1380925.00,Work in progress
+1483,41,113,2026-05-31,6.45,1.37,1380925.00,Work in progress
+1484,41,113,2026-06-30,9.81,6.09,6155781.00,Work progressing as per schedule
+1485,41,113,2026-07-31,11.57,6.09,6155781.00,Slow progress due to monsoon
+1486,41,113,2026-08-31,13.45,11.34,11468411.00,Slow progress due to monsoon
+1487,41,113,2026-09-30,15.36,11.34,11468411.00,Slow progress due to monsoon
+1488,41,113,2026-10-31,20.10,15.26,11468411.00,Material mobilised; work in progress
+1489,41,113,2026-11-30,25.09,16.63,16813004.00,Material mobilised; work in progress
+1490,42,114,2025-10-31,0.90,0.00,0,Work in progress
+1491,42,114,2025-11-30,4.00,0.09,105939.00,Material mobilised; work in progress
+1492,42,114,2025-12-31,9.18,0.38,469531.00,Material mobilised; work in progress
+1493,42,114,2026-01-31,9.88,0.88,1078551.00,Work in progress
+1494,42,114,2026-02-28,10.64,1.64,2024873.00,Work progressing as per schedule
+1495,42,114,2026-03-31,12.25,3.25,4006779.00,Work in progress
+1496,42,114,2026-04-30,20.24,11.24,13840676.00,Work progressing as per schedule
+1497,42,114,2026-05-31,30.68,21.68,26689716.00,Work progressing as per schedule
+1498,42,114,2026-06-30,47.71,38.71,47663841.00,Material mobilised; work in progress
+1499,42,114,2026-07-31,65.64,56.86,70006293.00,Slow progress due to monsoon
+1500,42,114,2026-08-31,69.87,64.19,79030610.00,Slow progress due to monsoon
+1501,42,114,2026-09-30,73.83,71.33,87818044.00,Slow progress due to monsoon
+1502,42,114,2026-10-31,82.23,76.64,94364988.00,Material mobilised; work in progress
+1503,42,114,2026-11-30,89.20,85.58,105367558.00,Work in progress
+1504,42,115,2025-10-31,0.06,0.00,0,Work progressing as per schedule
+1505,42,115,2025-11-30,0.58,0.00,113.00,Work in progress
+1506,42,115,2025-12-31,1.66,0.01,1088.00,Work progressing as per schedule
+1507,42,115,2026-01-31,3.24,0.02,3092.00,Material mobilised; work in progress
+1508,42,115,2026-02-28,5.07,0.18,28641.00,Work progressing as per schedule
+1509,42,115,2026-03-31,7.50,0.59,92098.00,Work in progress
+1510,42,115,2026-04-30,10.16,1.16,179449.00,Work in progress
+1511,42,115,2026-05-31,10.83,1.83,283172.00,Material mobilised; work in progress
+1512,42,115,2026-06-30,11.60,2.60,403756.00,Work progressing as per schedule
+1513,42,115,2026-07-31,12.43,3.43,532096.00,Slow progress due to monsoon
+1514,42,115,2026-08-31,12.84,3.84,595309.00,Slow progress due to monsoon
+1515,42,115,2026-09-30,13.88,4.88,595309.00,Slow progress due to monsoon
+1516,42,115,2026-10-31,15.34,6.34,984068.00,Work in progress
+1517,42,115,2026-11-30,18.91,9.91,1537134.00,Work progressing as per schedule
+1518,42,116,2025-12-31,0.03,0.00,0,Work progressing as per schedule
+1519,42,116,2026-01-31,0.43,0.00,0,Work in progress
+1520,42,116,2026-02-28,1.20,0.00,0,Material mobilised; work in progress
+1521,42,116,2026-03-31,2.47,0.02,2932.00,Work progressing as per schedule
+1522,42,116,2026-04-30,4.08,0.19,24096.00,Work progressing as per schedule
+1523,42,116,2026-05-31,6.13,0.40,24096.00,Material mobilised; work in progress
+1524,42,116,2026-06-30,8.45,0.66,85305.00,Material mobilised; work in progress
+1525,42,116,2026-07-31,9.63,0.97,124014.00,Slow progress due to monsoon
+1526,42,116,2026-08-31,10.12,1.12,143770.00,Slow progress due to monsoon
+1527,42,116,2026-09-30,10.28,1.28,164578.00,Slow progress due to monsoon
+1528,42,116,2026-10-31,10.45,1.45,185676.00,Work progressing as per schedule
+1529,42,116,2026-11-30,15.38,6.38,818594.00,Work in progress
+1530,42,117,2026-03-31,0.18,0.00,0,Work in progress
+1531,42,117,2026-04-30,1.14,0.00,0,Work in progress
+1532,42,117,2026-05-31,2.96,0.12,46883.00,Material mobilised; work in progress
+1533,42,117,2026-06-30,5.44,0.12,46883.00,Work in progress
+1534,42,117,2026-07-31,6.82,0.59,223363.00,Slow progress due to monsoon
+1535,42,117,2026-08-31,8.33,0.59,223363.00,Slow progress due to monsoon
+1536,42,117,2026-09-30,9.91,0.91,341764.00,Slow progress due to monsoon
+1537,42,117,2026-10-31,9.91,0.91,341764.00,Material mobilised; work in progress
+1538,42,117,2026-11-30,10.61,1.61,341764.00,Material mobilised; work in progress
+1539,43,118,2024-09-30,0.01,0.00,0,Slow progress due to monsoon
+1540,43,118,2024-10-31,7.39,0.00,0,Work progressing as per schedule
+1541,43,118,2024-11-30,12.34,3.34,205213.00,Material mobilised; work in progress
+1542,43,118,2024-12-31,12.34,3.34,205213.00,Material mobilised; work in progress
+1543,43,118,2025-01-31,59.66,50.66,3115403.00,Material mobilised; work in progress
+1544,43,118,2025-02-28,59.66,50.66,3115403.00,Work in progress
+1545,43,118,2025-03-31,97.43,88.43,5438462.00,Work progressing as per schedule
+1546,43,118,2025-04-30,100.00,92.08,5662930.00,Work completed
+1547,43,118,2025-05-31,100.00,92.08,5662930.00,Work completed
+1548,43,119,2024-09-30,0.49,0.00,0,Slow progress due to monsoon
+1549,43,119,2024-10-31,6.43,0.04,1615.00,Work in progress
+1550,43,119,2024-11-30,10.07,1.07,47248.00,Material mobilised; work in progress
+1551,43,119,2024-12-31,18.72,9.72,430165.00,Material mobilised; work in progress
+1552,43,119,2025-01-31,40.13,31.13,1376969.00,Work in progress
+1553,43,119,2025-02-28,63.90,64.55,2855428.00,Material mobilised; work in progress
+1554,43,119,2025-03-31,79.30,85.82,3796596.00,Work in progress
+1555,43,119,2025-04-30,91.18,95.88,4241403.00,Material mobilised; work in progress
+1556,43,119,2025-05-31,98.62,99.43,4398335.00,Work progressing as per schedule
+1557,43,119,2025-06-30,57.82,100.00,4419776.00,Work in progress
+1558,43,119,2025-07-31,62.27,100.00,4423750.00,Work in progress
+1559,44,120,2024-12-31,0.01,0.00,0,Work progressing as per schedule
+1560,44,120,2025-01-31,0.67,0.00,0,Work progressing as per schedule
+1561,44,120,2025-02-28,2.06,0.00,0,Work progressing as per schedule
+1562,44,120,2025-03-31,4.41,0.00,0,Work in progress
+1563,44,120,2025-04-30,7.41,0.39,219820.00,Work progressing as per schedule
+1564,44,120,2025-05-31,9.39,0.39,219820.00,Work progressing as per schedule
+1565,44,120,2025-06-30,10.57,1.57,879281.00,Material mobilised; work in progress
+1566,44,120,2025-07-31,10.57,1.57,879281.00,Slow progress due to monsoon
+1567,44,120,2025-08-31,11.35,2.35,879281.00,Slow progress due to monsoon
+1568,44,120,2025-09-30,11.35,2.35,1318922.00,Slow progress due to monsoon
+1569,44,120,2025-10-31,12.24,3.24,1814129.00,Material mobilised; work in progress
+1570,44,120,2025-11-30,12.24,3.24,1814129.00,Work in progress
+1571,44,120,2025-12-31,20.38,11.38,6379247.00,Material mobilised; work in progress
+1572,44,120,2026-01-31,20.38,11.38,6379247.00,Work progressing as per schedule
+1573,44,120,2026-02-28,38.86,29.86,6379247.00,Work in progress
+1574,44,120,2026-03-31,38.86,29.86,6379247.00,Material mobilised; work in progress
+1575,44,120,2026-04-30,62.08,53.08,29764176.00,Work progressing as per schedule
+1576,44,120,2026-05-31,62.08,53.08,29764176.00,Material mobilised; work in progress
+1577,44,120,2026-06-30,74.17,69.47,38955222.00,Work in progress
+1578,44,120,2026-07-31,76.61,69.47,38955222.00,Slow progress due to monsoon
+1579,44,120,2026-08-31,78.98,76.19,42723644.00,Slow progress due to monsoon
+1580,44,120,2026-09-30,81.18,76.19,42723644.00,Slow progress due to monsoon
+1581,44,120,2026-10-31,85.91,87.58,49111350.00,Work in progress
+1582,44,120,2026-11-30,89.98,87.58,49111350.00,Work in progress
+1583,44,121,2025-01-31,0.28,0.00,0,Material mobilised; work in progress
+1584,44,121,2025-02-28,1.20,0.00,0,Work progressing as per schedule
+1585,44,121,2025-03-31,2.89,0.00,0,Work progressing as per schedule
+1586,44,121,2025-04-30,5.15,0.00,0,Work in progress
+1587,44,121,2025-05-31,8.07,0.00,0,Work progressing as per schedule
+1588,44,121,2025-06-30,9.00,0.00,0,Work in progress
+1589,44,121,2025-07-31,9.00,0.00,0,Slow progress due to monsoon
+1590,44,121,2025-08-31,9.00,0.00,0,Slow progress due to monsoon
+1591,44,121,2025-09-30,9.49,0.49,295438.00,Slow progress due to monsoon
+1592,44,121,2025-10-31,9.49,0.49,295438.00,Work progressing as per schedule
+1593,44,121,2025-11-30,10.48,1.48,886314.00,Work in progress
+1594,44,121,2025-12-31,10.48,1.48,886314.00,Work progressing as per schedule
+1595,44,121,2026-01-31,20.54,11.54,6908503.00,Work in progress
+1596,44,121,2026-02-28,20.54,11.54,6908503.00,Work progressing as per schedule
+1597,44,121,2026-03-31,30.10,21.10,12632521.00,Material mobilised; work in progress
+1598,44,121,2026-04-30,30.10,21.10,12632521.00,Work in progress
+1599,44,121,2026-05-31,43.54,34.54,20675408.00,Work progressing as per schedule
+1600,44,121,2026-06-30,43.54,34.54,20675408.00,Work progressing as per schedule
+1601,44,121,2026-07-31,61.88,52.88,31653460.00,Slow progress due to monsoon
+1602,44,121,2026-08-31,61.88,52.88,31653460.00,Slow progress due to monsoon
+1603,44,121,2026-09-30,68.19,59.19,41739483.82,Slow progress due to monsoon
+1604,44,121,2026-10-31,68.19,59.19,35432499.00,Material mobilised; work in progress
+1605,44,121,2026-11-30,79.46,73.29,43872119.00,Work in progress
+1606,44,122,2025-02-28,0.20,0.00,0,Work in progress
+1607,44,122,2025-03-31,3.12,0.03,1232.00,Work progressing as per schedule
+1608,44,122,2025-04-30,8.85,0.46,1232.00,Work in progress
+1609,44,122,2025-05-31,11.57,2.57,19605.00,Material mobilised; work in progress
+1610,44,122,2025-06-30,16.65,7.65,326022.00,Work in progress
+1611,44,122,2025-07-31,27.17,18.17,774021.00,Slow progress due to monsoon
+1612,44,122,2025-08-31,34.40,25.40,1081843.00,Slow progress due to monsoon
+1613,44,122,2025-09-30,42.17,34.26,1459365.00,Slow progress due to monsoon
+1614,44,122,2025-10-31,51.91,42.91,1827910.00,Work in progress
+1615,44,122,2025-11-30,65.53,59.89,2551148.00,Work progressing as per schedule
+1616,44,122,2025-12-31,76.49,74.83,2551148.00,Work in progress
+1617,44,122,2026-01-31,86.04,87.32,3719589.00,Material mobilised; work in progress
+1618,44,122,2026-02-28,92.93,95.07,4049587.00,Work progressing as per schedule
+1619,44,122,2026-03-31,98.07,98.75,4206359.00,Work in progress
+1620,44,122,2026-04-30,99.99,100.00,4259502.00,Work completed
+1621,44,122,2026-05-31,100.00,100.00,4259502.00,Work completed
+1622,44,122,2026-06-30,100.00,100.00,4259502.00,Work completed
+1623,45,123,2026-01-31,0.22,0.00,0,Work in progress
+1624,45,123,2026-02-28,1.02,0.00,0,Work in progress
+1625,45,123,2026-03-31,2.53,0.11,30794.00,Work in progress
+1626,45,123,2026-04-30,4.57,0.11,30794.00,Material mobilised; work in progress
+1627,45,123,2026-05-31,7.23,0.72,206160.00,Work progressing as per schedule
+1628,45,123,2026-06-30,9.72,0.72,206160.00,Work in progress
+1629,45,123,2026-07-31,10.99,1.99,568990.00,Slow progress due to monsoon
+1630,45,123,2026-08-31,10.99,1.99,568990.00,Slow progress due to monsoon
+1631,45,123,2026-09-30,11.79,2.79,797444.00,Slow progress due to monsoon
+1632,45,123,2026-10-31,11.79,2.79,797444.00,Material mobilised; work in progress
+1633,45,123,2026-11-30,13.48,4.48,1281527.00,Work in progress
+1634,45,124,2026-03-31,0.07,0.00,0,Work progressing as per schedule
+1635,45,124,2026-04-30,0.60,0.00,0,Material mobilised; work in progress
+1636,45,124,2026-05-31,1.65,0.01,9636.00,Work progressing as per schedule
+1637,45,124,2026-06-30,3.13,0.01,9636.00,Work in progress
+1638,45,124,2026-07-31,3.96,0.18,127481.00,Slow progress due to monsoon
+1639,45,124,2026-08-31,4.87,0.18,127481.00,Slow progress due to monsoon
+1640,45,124,2026-09-30,5.84,0.41,290118.00,Slow progress due to monsoon
+1641,45,124,2026-10-31,8.34,0.41,290118.00,Material mobilised; work in progress
+1642,45,124,2026-11-30,10.83,1.83,1289382.00,Work progressing as per schedule
+1643,46,125,2025-04-30,0.11,0.00,0,Work progressing as per schedule
+1644,46,125,2025-05-31,2.11,0.00,0,Work progressing as per schedule
+1645,46,125,2025-06-30,6.17,0.09,0,Work in progress
+1646,46,125,2025-07-31,8.68,0.09,2288.00,Slow progress due to monsoon
+1647,46,125,2025-08-31,9.78,0.78,2288.00,Slow progress due to monsoon
+1648,46,125,2025-09-30,9.78,0.78,20624.00,Slow progress due to monsoon
+1649,46,125,2025-10-31,12.54,3.54,93148.00,Work progressing as per schedule
+1650,46,125,2025-11-30,12.54,3.54,93148.00,Material mobilised; work in progress
+1651,46,125,2025-12-31,40.97,33.27,874951.00,Work progressing as per schedule
+1652,46,125,2026-01-31,42.27,33.27,874951.00,Work progressing as per schedule
+1653,46,125,2026-02-28,61.53,70.53,1854816.00,Work in progress
+1654,46,125,2026-03-31,69.61,70.53,1854816.00,Material mobilised; work in progress
+1655,46,125,2026-04-30,82.71,91.71,2411816.00,Work progressing as per schedule
+1656,46,125,2026-05-31,86.11,91.71,2411816.00,Work in progress
+1657,46,125,2026-06-30,92.36,99.25,2610107.00,Work progressing as per schedule
+1658,46,125,2026-07-31,94.72,99.25,2610107.00,Slow progress due to monsoon
+1659,46,125,2026-08-31,96.69,99.82,2610107.00,Slow progress due to monsoon
+1660,46,125,2026-09-30,98.18,99.82,2624897.00,Slow progress due to monsoon
+1661,46,125,2026-10-31,99.95,99.94,2628082.00,Work completed
+1662,46,125,2026-11-30,100.00,100.00,1676716.32,Work completed
+1663,46,126,2025-07-31,0.01,0.00,0,Slow progress due to monsoon
+1664,46,126,2025-08-31,0.10,0.00,0,Slow progress due to monsoon
+1665,46,126,2025-09-30,0.28,0.00,0,Slow progress due to monsoon
+1666,46,126,2025-10-31,1.00,0.00,0,Work progressing as per schedule
+1667,46,126,2025-11-30,2.09,0.00,0,Work progressing as per schedule
+1668,46,126,2025-12-31,3.61,0.00,0,Work in progress
+1669,46,126,2026-01-31,5.49,0.00,0,Material mobilised; work in progress
+1670,46,126,2026-02-28,7.49,0.00,0,Work in progress
+1671,46,126,2026-03-31,9.00,0.00,0,Material mobilised; work in progress
+1672,46,126,2026-04-30,9.00,0.00,0,Work in progress
+1673,46,126,2026-05-31,9.00,0.00,0,Material mobilised; work in progress
+1674,46,126,2026-06-30,9.00,0.00,0,Work in progress
+1675,46,126,2026-07-31,9.00,0.00,0,Slow progress due to monsoon
+1676,46,126,2026-08-31,9.00,0.00,0,Slow progress due to monsoon
+1677,46,126,2026-09-30,9.00,0.00,0,Slow progress due to monsoon
+1678,46,126,2026-10-31,14.58,5.58,599381.00,Work progressing as per schedule
+1679,46,126,2026-11-30,14.58,5.58,599381.00,Work progressing as per schedule
+1680,46,127,2025-08-31,0.56,0.00,0,Slow progress due to monsoon
+1681,46,127,2025-09-30,2.73,0.00,0,Slow progress due to monsoon
+1682,46,127,2025-10-31,9.23,0.23,14980.00,Work progressing as per schedule
+1683,46,127,2025-11-30,9.23,0.23,14980.00,Work progressing as per schedule
+1684,46,127,2025-12-31,24.87,15.87,1033967.00,Material mobilised; work in progress
+1685,46,127,2026-01-31,24.87,15.87,1033967.00,Work in progress
+1686,46,127,2026-02-28,71.76,62.76,1033967.00,Work progressing as per schedule
+1687,46,127,2026-03-31,71.76,62.76,4087798.00,Work progressing as per schedule
+1688,46,127,2026-04-30,99.52,92.89,4087798.00,Work in progress
+1689,46,127,2026-05-31,100.00,100.00,6050418.00,Work completed
+1690,46,127,2026-06-30,100.00,100.00,6513878.00,Work completed
+1691,47,128,2025-05-31,0.01,0.00,0,Material mobilised; work in progress
+1692,47,128,2025-06-30,0.95,0.00,0,Work in progress
+1693,47,128,2025-07-31,1.89,0.04,39446.00,Slow progress due to monsoon
+1694,47,128,2025-08-31,3.13,0.04,39446.00,Slow progress due to monsoon
+1695,47,128,2025-09-30,4.59,0.12,129821.00,Slow progress due to monsoon
+1696,47,128,2025-10-31,8.85,0.12,129821.00,Work progressing as per schedule
+1697,47,128,2025-11-30,9.73,0.73,764306.00,Material mobilised; work in progress
+1698,47,128,2025-12-31,9.73,0.73,764306.00,Work progressing as per schedule
+1699,47,128,2026-01-31,12.62,3.62,3814395.00,Material mobilised; work in progress
+1700,47,128,2026-02-28,12.62,3.62,3814395.00,Material mobilised; work in progress
+1701,47,128,2026-03-31,25.65,16.65,17532438.00,Material mobilised; work in progress
+1702,47,128,2026-04-30,25.65,16.65,17532438.00,Work in progress
+1703,47,128,2026-05-31,49.06,40.06,42170510.00,Work progressing as per schedule
+1704,47,128,2026-06-30,49.06,40.06,42170510.00,Work in progress
+1705,47,128,2026-07-31,68.87,73.63,42170510.00,Slow progress due to monsoon
+1706,47,128,2026-08-31,72.22,73.63,77516392.00,Slow progress due to monsoon
+1707,47,128,2026-09-30,77.78,86.78,91361551.00,Slow progress due to monsoon
+1708,47,128,2026-10-31,82.11,86.78,91361551.00,Material mobilised; work in progress
+1709,47,128,2026-11-30,88.64,97.64,102794432.00,Work in progress
+1710,47,129,2025-08-31,0.02,0.00,0,Slow progress due to monsoon
+1711,47,129,2025-09-30,0.26,0.00,0,Slow progress due to monsoon
+1712,47,129,2025-10-31,1.82,0.00,0,Material mobilised; work in progress
+1713,47,129,2025-11-30,4.55,0.00,0,Material mobilised; work in progress
+1714,47,129,2025-12-31,8.46,0.00,0,Work progressing as per schedule
+1715,47,129,2026-01-31,9.18,0.18,65285.00,Work in progress
+1716,47,129,2026-02-28,9.60,0.60,212389.00,Material mobilised; work in progress
+1717,47,129,2026-03-31,11.67,2.67,946200.00,Work progressing as per schedule
+1718,47,129,2026-04-30,15.71,6.71,2376627.00,Work in progress
+1719,47,129,2026-05-31,21.33,12.33,4369076.00,Work progressing as per schedule
+1720,47,129,2026-06-30,27.81,18.81,6663621.00,Material mobilised; work in progress
+1721,47,129,2026-07-31,35.13,26.13,9256692.00,Slow progress due to monsoon
+1722,47,129,2026-08-31,40.48,31.48,11150145.00,Slow progress due to monsoon
+1723,47,129,2026-09-30,46.37,37.37,13236077.00,Slow progress due to monsoon
+1724,47,129,2026-10-31,51.56,42.56,13236077.00,Work progressing as per schedule
+1725,47,129,2026-11-30,63.43,54.43,19282271.00,Work progressing as per schedule
+1726,48,130,2025-08-31,0.05,0.00,0,Slow progress due to monsoon
+1727,48,130,2025-09-30,0.33,0.01,0,Slow progress due to monsoon
+1728,48,130,2025-10-31,1.83,0.06,3856.00,Material mobilised; work in progress
+1729,48,130,2025-11-30,4.32,0.31,21104.00,Work progressing as per schedule
+1730,48,130,2025-12-31,7.84,0.85,56991.00,Material mobilised; work in progress
+1731,48,130,2026-01-31,10.95,1.95,130925.00,Work in progress
+1732,48,130,2026-02-28,13.01,4.01,130925.00,Work progressing as per schedule
+1733,48,130,2026-03-31,15.73,6.73,452158.00,Material mobilised; work in progress
+1734,48,130,2026-04-30,19.76,10.76,452158.00,Work progressing as per schedule
+1735,48,130,2026-05-31,24.38,15.38,1034150.00,Work progressing as per schedule
+1736,48,130,2026-06-30,32.27,23.27,1034150.00,Work in progress
+1737,48,130,2026-07-31,40.83,31.83,2139507.00,Slow progress due to monsoon
+1738,48,130,2026-08-31,44.73,35.73,2401819.00,Slow progress due to monsoon
+1739,48,130,2026-09-30,48.66,39.66,2665712.00,Slow progress due to monsoon
+1740,48,130,2026-10-31,52.68,43.68,2936508.00,Work progressing as per schedule
+1741,48,130,2026-11-30,62.74,53.74,3612476.00,Material mobilised; work in progress
+1742,48,131,2025-10-31,0.22,0.00,0,Material mobilised; work in progress
+1743,48,131,2025-11-30,1.42,0.00,0,Work progressing as per schedule
+1744,48,131,2025-12-31,3.66,0.00,0,Material mobilised; work in progress
+1745,48,131,2026-01-31,6.82,0.00,0,Material mobilised; work in progress
+1746,48,131,2026-02-28,10.38,2.17,443016.00,Material mobilised; work in progress
+1747,48,131,2026-03-31,11.17,2.17,443016.00,Work progressing as per schedule
+1748,48,131,2026-04-30,16.00,7.00,1428029.00,Work progressing as per schedule
+1749,48,131,2026-05-31,18.17,9.17,1428029.00,Work in progress
+1750,48,131,2026-06-30,23.34,14.34,2926219.00,Material mobilised; work in progress
+1751,48,131,2026-07-31,33.57,24.57,5013658.00,Slow progress due to monsoon
+1752,48,131,2026-08-31,36.50,27.50,5611729.00,Slow progress due to monsoon
+1753,48,131,2026-09-30,40.25,35.68,7280467.00,Slow progress due to monsoon
+1754,48,131,2026-10-31,46.88,38.61,7878443.00,Material mobilised; work in progress
+1755,48,131,2026-11-30,53.34,47.25,9639718.00,Work progressing as per schedule
+1756,48,132,2026-02-28,0.44,0.00,0,Work in progress
+1757,48,132,2026-03-31,2.35,0.00,0,Work in progress
+1758,48,132,2026-04-30,5.47,0.00,0,Material mobilised; work in progress
+1759,48,132,2026-05-31,9.00,0.00,0,Work progressing as per schedule
+1760,48,132,2026-06-30,9.41,0.41,163635.00,Work progressing as per schedule
+1761,48,132,2026-07-31,9.41,0.41,163635.00,Slow progress due to monsoon
+1762,48,132,2026-08-31,12.05,3.05,1217250.00,Slow progress due to monsoon
+1763,48,132,2026-09-30,12.05,3.05,1217250.00,Slow progress due to monsoon
+1764,48,132,2026-10-31,16.66,7.66,3059429.00,Material mobilised; work in progress
+1765,48,132,2026-11-30,16.66,7.66,3059429.00,Work in progress
+1766,48,133,2026-02-28,0.02,0.00,0,Material mobilised; work in progress
+1767,48,133,2026-03-31,0.66,0.00,0,Material mobilised; work in progress
+1768,48,133,2026-04-30,2.12,0.54,78692.00,Material mobilised; work in progress
+1769,48,133,2026-05-31,4.40,0.54,78692.00,Material mobilised; work in progress
+1770,48,133,2026-06-30,7.29,3.85,563379.00,Work in progress
+1771,48,133,2026-07-31,8.85,3.85,563379.00,Slow progress due to monsoon
+1772,48,133,2026-08-31,10.53,9.68,1416422.00,Slow progress due to monsoon
+1773,48,133,2026-09-30,12.26,9.68,1416422.00,Slow progress due to monsoon
+1774,48,133,2026-10-31,16.62,14.15,2070953.00,Work in progress
+1775,48,133,2026-11-30,21.29,14.69,2149645.00,Work progressing as per schedule
+1776,49,134,2025-04-30,1.14,0.00,0,Work in progress
+1777,49,134,2025-05-31,4.64,0.00,0,Work progressing as per schedule
+1778,49,134,2025-06-30,9.75,0.75,229577.00,Material mobilised; work in progress
+1779,49,134,2025-07-31,9.75,0.75,229577.00,Slow progress due to monsoon
+1780,49,134,2025-08-31,11.29,2.29,698176.00,Slow progress due to monsoon
+1781,49,134,2025-09-30,11.29,2.29,698176.00,Slow progress due to monsoon
+1782,49,134,2025-10-31,13.94,4.94,1507734.00,Work progressing as per schedule
+1783,49,134,2025-11-30,13.94,4.94,1507734.00,Material mobilised; work in progress
+1784,49,134,2025-12-31,31.98,22.98,7012205.00,Work progressing as per schedule
+1785,49,134,2026-01-31,31.98,22.98,7012205.00,Material mobilised; work in progress
+1786,49,134,2026-02-28,66.64,58.41,17820895.00,Work progressing as per schedule
+1787,49,134,2026-03-31,67.41,58.41,17820895.00,Material mobilised; work in progress
+1788,49,134,2026-04-30,83.83,82.19,25073641.00,Work in progress
+1789,49,134,2026-05-31,90.77,82.19,25073641.00,Material mobilised; work in progress
+1790,49,134,2026-06-30,95.87,96.46,29428701.00,Work in progress
+1791,49,134,2026-07-31,97.61,96.46,29428701.00,Slow progress due to monsoon
+1792,49,134,2026-08-31,98.90,98.98,30196422.00,Slow progress due to monsoon
+1793,49,134,2026-09-30,99.69,98.98,30196422.00,Slow progress due to monsoon
+1794,49,134,2026-10-31,100.00,100.00,30196422.00,Work completed
+1795,49,134,2026-11-30,100.00,100.00,30508517.00,Work completed
+1796,49,135,2025-06-30,0.07,0.00,0,Work progressing as per schedule
+1797,49,135,2025-07-31,0.34,0.00,0,Slow progress due to monsoon
+1798,49,135,2025-08-31,0.83,0.00,0,Slow progress due to monsoon
+1799,49,135,2025-09-30,1.48,0.00,0,Slow progress due to monsoon
+1800,49,135,2025-10-31,3.63,0.00,0,Work progressing as per schedule
+1801,49,135,2025-11-30,6.52,0.13,22425.00,Work progressing as per schedule
+1802,49,135,2025-12-31,9.59,0.59,98526.00,Material mobilised; work in progress
+1803,49,135,2026-01-31,10.42,1.42,237023.00,Material mobilised; work in progress
+1804,49,135,2026-02-28,12.69,3.69,614018.00,Work in progress
+1805,49,135,2026-03-31,16.22,7.22,1202945.00,Material mobilised; work in progress
+1806,49,135,2026-04-30,20.66,11.66,1941988.00,Material mobilised; work in progress
+1807,49,135,2026-05-31,25.35,16.35,2722792.00,Material mobilised; work in progress
+1808,49,135,2026-06-30,31.07,22.07,3675138.00,Work progressing as per schedule
+1809,49,135,2026-07-31,37.53,28.53,4751487.00,Slow progress due to monsoon
+1810,49,135,2026-08-31,40.81,31.81,5298382.00,Slow progress due to monsoon
+1811,49,135,2026-09-30,44.32,35.32,5882261.00,Slow progress due to monsoon
+1812,49,135,2026-10-31,47.64,38.64,6435334.00,Work in progress
+1813,49,135,2026-11-30,57.01,48.01,7995163.00,Work in progress
+1814,50,136,2026-01-31,3.66,0.00,0,Material mobilised; work in progress
+1815,50,136,2026-02-28,10.57,1.57,0,Material mobilised; work in progress
+1816,50,136,2026-03-31,16.66,7.66,549946.00,Material mobilised; work in progress
+1817,50,136,2026-04-30,31.86,22.86,1641650.00,Work in progress
+1818,50,136,2026-05-31,61.81,52.81,3791775.00,Work in progress
+1819,50,136,2026-06-30,86.31,77.31,5551258.00,Work in progress
+1820,50,136,2026-07-31,96.29,87.29,6267601.00,Slow progress due to monsoon
+1821,50,136,2026-08-31,98.35,89.35,6267601.00,Slow progress due to monsoon
+1822,50,136,2026-09-30,100.00,93.36,6460866.00,Slow progress due to monsoon
+1823,50,136,2026-10-31,100.00,93.36,6703815.00,Work completed
+1824,50,137,2026-05-31,0.05,0.00,0,Work in progress
+1825,50,137,2026-06-30,0.97,0.00,0,Material mobilised; work in progress
+1826,50,137,2026-07-31,1.76,0.02,12815.00,Slow progress due to monsoon
+1827,50,137,2026-08-31,2.78,0.02,12815.00,Slow progress due to monsoon
+1828,50,137,2026-09-30,3.95,0.05,36624.00,Slow progress due to monsoon
+1829,50,137,2026-10-31,7.33,0.05,36624.00,Work in progress
+1830,50,137,2026-11-30,9.90,0.90,626527.00,Work in progress
+1831,50,138,2026-06-30,0.93,0.00,0,Work in progress
+1832,50,138,2026-07-31,3.14,0.00,0,Slow progress due to monsoon
+1833,50,138,2026-08-31,6.50,1.62,1460878.00,Slow progress due to monsoon
+1834,50,138,2026-09-30,10.62,1.62,1460878.00,Slow progress due to monsoon
+1835,50,138,2026-10-31,18.11,9.11,8210018.00,Work in progress
+1836,50,138,2026-11-30,19.73,10.73,9670896.00,Work progressing as per schedule
+1837,50,139,2026-08-31,0.02,0.00,0,Slow progress due to monsoon
+1838,50,139,2026-09-30,0.57,0.00,0,Slow progress due to monsoon
+1839,50,139,2026-10-31,4.41,0.06,0,Work progressing as per schedule
+1840,50,139,2026-11-30,9.06,0.06,6943.00,Work progressing as per schedule
+1841,51,140,2025-08-31,0.00,0.00,0,Slow progress due to monsoon
+1842,51,140,2025-09-30,0.15,0.00,0,Slow progress due to monsoon
+1843,51,140,2025-10-31,1.40,0.08,25004.00,Material mobilised; work in progress
+1844,51,140,2025-11-30,3.74,0.08,25004.00,Work in progress
+1845,51,140,2025-12-31,7.20,2.65,790099.00,Work progressing as per schedule
+1846,51,140,2026-01-31,11.57,2.65,790099.00,Material mobilised; work in progress
+1847,51,140,2026-02-28,16.21,8.95,2665471.00,Work in progress
+1848,51,140,2026-03-31,17.95,8.95,2665471.00,Material mobilised; work in progress
+1849,51,140,2026-04-30,27.51,18.51,2665471.00,Work progressing as per schedule
+1850,51,140,2026-05-31,27.51,18.51,5511808.00,Material mobilised; work in progress
+1851,51,140,2026-06-30,41.54,36.03,10729583.00,Work in progress
+1852,51,140,2026-07-31,44.74,36.03,10729583.00,Slow progress due to monsoon
+1853,51,140,2026-08-31,47.96,48.07,14313157.00,Slow progress due to monsoon
+1854,51,140,2026-09-30,51.09,48.07,14313157.00,Slow progress due to monsoon
+1855,51,140,2026-10-31,58.23,54.45,16214909.00,Work progressing as per schedule
+1856,51,140,2026-11-30,63.45,54.45,16214909.00,Work progressing as per schedule
+1857,51,141,2025-07-31,0.16,0.00,0,Slow progress due to monsoon
+1858,51,141,2025-08-31,1.21,0.00,0,Slow progress due to monsoon
+1859,51,141,2025-09-30,3.09,0.08,3999.00,Slow progress due to monsoon
+1860,51,141,2025-10-31,9.08,0.08,3999.00,Work progressing as per schedule
+1861,51,141,2025-11-30,11.23,2.23,112401.00,Work in progress
+1862,51,141,2025-12-31,11.23,2.23,112401.00,Work progressing as per schedule
+1863,51,141,2026-01-31,27.32,18.32,923181.00,Work progressing as per schedule
+1864,51,141,2026-02-28,27.32,18.32,923181.00,Work progressing as per schedule
+1865,51,141,2026-03-31,70.76,61.76,3112218.00,Material mobilised; work in progress
+1866,51,141,2026-04-30,70.76,61.76,3112218.00,Work in progress
+1867,51,141,2026-05-31,96.33,105.33,5307797.00,Material mobilised; work in progress
+1868,51,141,2026-06-30,98.37,105.33,5307797.00,Work in progress
+1869,51,141,2026-07-31,100.00,117.85,5938702.00,Slow progress due to monsoon
+1870,51,141,2026-08-31,100.00,117.85,5938702.00,Slow progress due to monsoon
+1871,51,141,2026-09-30,100.00,118.80,5986342.00,Slow progress due to monsoon
+1872,51,142,2025-11-30,0.39,0.00,0,Material mobilised; work in progress
+1873,51,142,2025-12-31,1.89,0.00,0,Work progressing as per schedule
+1874,51,142,2026-01-31,4.42,1.26,1286488.00,Work in progress
+1875,51,142,2026-02-28,7.49,1.26,1286488.00,Work progressing as per schedule
+1876,51,142,2026-03-31,11.67,5.25,5358866.00,Material mobilised; work in progress
+1877,51,142,2026-04-30,14.25,5.25,5358866.00,Material mobilised; work in progress
+1878,51,142,2026-05-31,21.83,16.77,17104427.00,Material mobilised; work in progress
+1879,51,142,2026-06-30,25.77,16.77,17104427.00,Work progressing as per schedule
+1880,51,142,2026-07-31,30.37,38.66,17104427.00,Slow progress due to monsoon
+1881,51,142,2026-08-31,33.23,38.66,39436162.00,Slow progress due to monsoon
+1882,51,142,2026-09-30,40.98,49.98,50982238.00,Slow progress due to monsoon
+1883,51,142,2026-10-31,42.70,49.98,50982238.00,Work progressing as per schedule
+1884,51,142,2026-11-30,60.17,69.17,70555849.00,Work in progress
+1885,52,143,2025-08-31,0.27,0.00,0,Slow progress due to monsoon
+1886,52,143,2025-09-30,1.37,0.00,0,Slow progress due to monsoon
+1887,52,143,2025-10-31,6.81,0.12,0,Work progressing as per schedule
+1888,52,143,2025-11-30,9.12,0.12,30790.00,Work progressing as per schedule
+1889,52,143,2025-12-31,14.48,5.48,1368885.00,Work in progress
+1890,52,143,2026-01-31,14.48,5.48,1368885.00,Work progressing as per schedule
+1891,52,143,2026-02-28,42.56,33.56,1368885.00,Work progressing as per schedule
+1892,52,143,2026-03-31,42.56,33.56,8377756.00,Work in progress
+1893,52,143,2026-04-30,76.50,71.23,8377756.00,Material mobilised; work in progress
+1894,52,143,2026-05-31,80.23,71.23,17781649.00,Material mobilised; work in progress
+1895,52,143,2026-06-30,94.83,93.40,23315893.00,Material mobilised; work in progress
+1896,52,143,2026-07-31,97.35,93.40,23315893.00,Slow progress due to monsoon
+1897,52,143,2026-08-31,99.07,99.15,24752981.00,Slow progress due to monsoon
+1898,52,143,2026-09-30,99.91,99.15,24752981.00,Slow progress due to monsoon
+1899,52,143,2026-10-31,100.00,100.00,24760172.00,Work completed
+1900,52,143,2026-11-30,100.00,100.00,24964421.00,Work completed
+1901,52,144,2025-11-30,0.66,0.00,0,Work progressing as per schedule
+1902,52,144,2025-12-31,2.81,0.00,0,Material mobilised; work in progress
+1903,52,144,2026-01-31,6.29,2.08,1875696.00,Work in progress
+1904,52,144,2026-02-28,10.43,2.08,1875696.00,Work progressing as per schedule
+1905,52,144,2026-03-31,15.96,9.58,8649328.00,Material mobilised; work in progress
+1906,52,144,2026-04-30,18.58,9.58,8649328.00,Work progressing as per schedule
+1907,52,144,2026-05-31,29.07,24.48,22091802.00,Material mobilised; work in progress
+1908,52,144,2026-06-30,33.48,24.48,22091802.00,Work in progress
+1909,52,144,2026-07-31,40.04,49.04,22091802.00,Slow progress due to monsoon
+1910,52,144,2026-08-31,43.24,49.04,44262456.00,Slow progress due to monsoon
+1911,52,144,2026-09-30,56.17,65.17,58823212.00,Slow progress due to monsoon
+1912,52,144,2026-10-31,56.17,65.17,58823212.00,Work progressing as per schedule
+1913,52,144,2026-11-30,70.68,79.68,71925000.00,Material mobilised; work in progress
+1914,52,145,2026-01-31,0.05,0.00,0,Material mobilised; work in progress
+1915,52,145,2026-02-28,0.44,0.00,0,Work in progress
+1916,52,145,2026-03-31,1.34,0.10,27976.00,Work progressing as per schedule
+1917,52,145,2026-04-30,2.64,0.10,27976.00,Work progressing as per schedule
+1918,52,145,2026-05-31,4.40,0.60,166267.00,Work progressing as per schedule
+1919,52,145,2026-06-30,6.47,0.60,166267.00,Work progressing as per schedule
+1920,52,145,2026-07-31,7.55,1.46,407035.00,Slow progress due to monsoon
+1921,52,145,2026-08-31,8.70,1.46,407035.00,Slow progress due to monsoon
+1922,52,145,2026-09-30,9.87,2.99,833914.00,Slow progress due to monsoon
+1923,52,145,2026-10-31,11.99,2.99,833914.00,Material mobilised; work in progress
+1924,52,145,2026-11-30,15.87,6.87,1914448.00,Material mobilised; work in progress
+1925,53,146,2025-05-31,0.05,0.00,0,Material mobilised; work in progress
+1926,53,146,2025-06-30,0.47,0.00,0,Work progressing as per schedule
+1927,53,146,2025-07-31,0.81,0.06,0,Slow progress due to monsoon
+1928,53,146,2025-08-31,1.23,0.06,5104.00,Slow progress due to monsoon
+1929,53,146,2025-09-30,1.71,0.15,5104.00,Slow progress due to monsoon
+1930,53,146,2025-10-31,3.09,0.15,13163.00,Material mobilised; work in progress
+1931,53,146,2025-11-30,4.78,0.39,33189.00,Material mobilised; work in progress
+1932,53,146,2025-12-31,6.85,0.39,33189.00,Work progressing as per schedule
+1933,53,146,2026-01-31,9.25,3.53,302002.00,Work progressing as per schedule
+1934,53,146,2026-02-28,11.66,3.53,302002.00,Work in progress
+1935,53,146,2026-03-31,14.58,9.10,778104.00,Material mobilised; work in progress
+1936,53,146,2026-04-30,17.64,9.10,778104.00,Work progressing as per schedule
+1937,53,146,2026-05-31,21.01,16.45,1406470.00,Work in progress
+1938,53,146,2026-06-30,24.45,16.45,1406470.00,Work in progress
+1939,53,146,2026-07-31,26.10,25.67,2195342.00,Slow progress due to monsoon
+1940,53,146,2026-08-31,27.79,25.67,2195342.00,Slow progress due to monsoon
+1941,53,146,2026-09-30,29.45,30.32,2592740.00,Slow progress due to monsoon
+1942,53,146,2026-10-31,33.35,30.32,2592740.00,Work in progress
+1943,53,146,2026-11-30,37.22,39.21,3353316.00,Material mobilised; work in progress
+1944,53,147,2025-06-30,0.21,0.00,0,Material mobilised; work in progress
+1945,53,147,2025-07-31,0.54,0.00,0,Slow progress due to monsoon
+1946,53,147,2025-08-31,1.04,0.03,3755.00,Slow progress due to monsoon
+1947,53,147,2025-09-30,1.65,0.03,3755.00,Slow progress due to monsoon
+1948,53,147,2025-10-31,3.57,0.15,16484.00,Material mobilised; work in progress
+1949,53,147,2025-11-30,6.04,0.15,16484.00,Work progressing as per schedule
+1950,53,147,2025-12-31,9.16,0.96,103255.00,Material mobilised; work in progress
+1951,53,147,2026-01-31,9.96,0.96,103255.00,Work in progress
+1952,53,147,2026-02-28,11.84,2.84,306571.00,Material mobilised; work in progress
+1953,53,147,2026-03-31,11.84,2.84,306571.00,Work progressing as per schedule
+1954,53,147,2026-04-30,15.36,6.36,687307.00,Work in progress
+1955,53,147,2026-05-31,15.36,6.36,687307.00,Work progressing as per schedule
+1956,53,147,2026-06-30,22.91,13.91,1502908.00,Material mobilised; work in progress
+1957,53,147,2026-07-31,22.91,13.91,1502908.00,Slow progress due to monsoon
+1958,53,147,2026-08-31,31.13,22.13,2391293.00,Slow progress due to monsoon
+1959,53,147,2026-09-30,31.13,22.13,2391293.00,Slow progress due to monsoon
+1960,53,147,2026-10-31,36.42,27.42,2962565.00,Work progressing as per schedule
+1961,53,147,2026-11-30,36.42,27.42,2962565.00,Material mobilised; work in progress
+1962,53,148,2025-05-31,0.02,0.00,0,Work progressing as per schedule
+1963,53,148,2025-06-30,2.28,0.00,41.00,Work progressing as per schedule
+1964,53,148,2025-07-31,4.50,0.20,41.00,Slow progress due to monsoon
+1965,53,148,2025-08-31,7.36,0.58,20144.00,Slow progress due to monsoon
+1966,53,148,2025-09-30,10.58,1.58,20144.00,Slow progress due to monsoon
+1967,53,148,2025-10-31,12.29,3.29,113632.00,Work in progress
+1968,53,148,2025-11-30,21.00,12.00,414141.00,Work in progress
+1969,53,148,2025-12-31,35.39,26.39,910422.00,Work in progress
+1970,53,148,2026-01-31,53.56,44.56,1537179.00,Work progressing as per schedule
+1971,53,148,2026-02-28,66.89,64.74,1537179.00,Work in progress
+1972,53,148,2026-03-31,78.29,81.34,2806213.00,Work in progress
+1973,53,148,2026-04-30,87.70,93.68,3231859.00,Work in progress
+1974,53,148,2026-05-31,95.06,97.91,3377811.00,Work progressing as per schedule
+1975,53,148,2026-06-30,99.19,99.35,3427645.00,Material mobilised; work in progress
+1976,53,148,2026-07-31,99.94,99.89,4194221.34,Slow progress due to monsoon
+1977,53,148,2026-08-31,100.00,100.00,3450003.00,Slow progress due to monsoon
+1978,53,148,2026-09-30,100.00,100.00,3450003.00,Slow progress due to monsoon
+1979,54,149,2024-11-30,0.40,0.00,0,Work in progress
+1980,54,149,2024-12-31,4.26,0.02,1061.00,Work progressing as per schedule
+1981,54,149,2025-01-31,9.82,0.82,45259.00,Work in progress
+1982,54,149,2025-02-28,17.51,8.51,45259.00,Work progressing as per schedule
+1983,54,149,2025-03-31,30.39,21.39,1181730.00,Material mobilised; work in progress
+1984,54,149,2025-04-30,44.62,40.32,2227714.00,Work in progress
+1985,54,149,2025-05-31,57.74,61.15,3378475.00,Work in progress
+1986,54,149,2025-06-30,69.99,75.31,4160494.00,Work progressing as per schedule
+1987,54,149,2025-07-31,84.27,93.27,5153161.00,Slow progress due to monsoon
+1988,54,149,2025-08-31,91.32,100.32,5542782.00,Slow progress due to monsoon
+1989,54,149,2025-09-30,97.61,106.61,5542782.00,Slow progress due to monsoon
+1990,54,149,2025-10-31,100.00,111.39,6154230.00,Work completed
+1991,54,149,2025-11-30,100.00,118.22,6531544.00,Work completed
+1992,54,149,2025-12-31,100.00,120.83,6675556.00,Work completed
+1993,54,149,2026-01-31,100.00,121.30,6701640.00,Work completed
+1994,54,150,2024-12-31,1.75,0.00,0,Material mobilised; work in progress
+1995,54,150,2025-01-31,9.00,0.00,0,Material mobilised; work in progress
+1996,54,150,2025-02-28,12.53,3.53,0,Work in progress
+1997,54,150,2025-03-31,12.53,3.53,178043.00,Work progressing as per schedule
+1998,54,150,2025-04-30,51.16,42.16,2128295.00,Work progressing as per schedule
+1999,54,150,2025-05-31,51.16,42.16,2128295.00,Material mobilised; work in progress
+2000,54,150,2025-06-30,99.68,103.40,2128295.00,Work in progress
+2001,54,150,2025-07-31,100.00,118.70,5220511.00,Slow progress due to monsoon
+2002,54,150,2025-08-31,100.00,118.70,5992729.00,Slow progress due to monsoon
+2003,55,151,2025-11-30,0.89,0.00,0,Work progressing as per schedule
+2004,55,151,2025-12-31,6.19,0.28,54896.00,Work in progress
+2005,55,151,2026-01-31,10.97,1.97,379723.00,Work progressing as per schedule
+2006,55,151,2026-02-28,13.87,4.87,940249.00,Work in progress
+2007,55,151,2026-03-31,19.84,10.84,2093743.00,Work progressing as per schedule
+2008,55,151,2026-04-30,31.83,22.83,4408016.00,Work in progress
+2009,55,151,2026-05-31,48.65,39.65,4408016.00,Material mobilised; work in progress
+2010,55,151,2026-06-30,74.19,65.19,12587928.00,Work progressing as per schedule
+2011,55,151,2026-07-31,84.86,83.87,16194983.00,Slow progress due to monsoon
+2012,55,151,2026-08-31,89.36,90.14,17405671.00,Slow progress due to monsoon
+2013,55,151,2026-09-30,93.08,95.48,18437430.00,Slow progress due to monsoon
+2014,55,151,2026-10-31,98.79,98.27,18976137.00,Material mobilised; work in progress
+2015,55,151,2026-11-30,100.00,99.52,19181318.00,Work completed
+2016,55,152,2025-12-31,0.00,0.00,0,Work in progress
+2017,55,152,2026-01-31,0.45,0.00,0,Material mobilised; work in progress
+2018,55,152,2026-02-28,1.46,0.00,0,Work progressing as per schedule
+2019,55,152,2026-03-31,3.20,0.00,0,Work in progress
+2020,55,152,2026-04-30,5.46,0.00,0,Material mobilised; work in progress
+2021,55,152,2026-05-31,8.34,0.00,0,Work progressing as per schedule
+2022,55,152,2026-06-30,9.00,0.00,0,Work in progress
+2023,55,152,2026-07-31,9.00,0.00,0,Slow progress due to monsoon
+2024,55,152,2026-08-31,9.00,0.00,0,Slow progress due to monsoon
+2025,55,152,2026-09-30,9.00,0.00,0,Slow progress due to monsoon
+2026,55,152,2026-10-31,11.36,2.36,621627.00,Work in progress
+2027,55,152,2026-11-30,11.36,2.36,621627.00,Work progressing as per schedule
+2028,55,153,2026-01-31,0.85,0.00,0,Work progressing as per schedule
+2029,55,153,2026-02-28,3.80,0.00,0,Work progressing as per schedule
+2030,55,153,2026-03-31,9.20,0.46,27503.00,Material mobilised; work in progress
+2031,55,153,2026-04-30,9.46,0.46,27503.00,Material mobilised; work in progress
+2032,55,153,2026-05-31,12.19,3.19,191141.00,Work progressing as per schedule
+2033,55,153,2026-06-30,12.19,3.19,191141.00,Material mobilised; work in progress
+2034,55,153,2026-07-31,22.55,13.55,812855.00,Slow progress due to monsoon
+2035,55,153,2026-08-31,22.55,13.55,812855.00,Slow progress due to monsoon
+2036,55,153,2026-09-30,32.33,23.33,1399995.00,Slow progress due to monsoon
+2037,55,153,2026-10-31,32.33,23.33,1399995.00,Material mobilised; work in progress
+2038,55,153,2026-11-30,58.11,49.11,1399995.00,Material mobilised; work in progress
+2039,55,154,2026-05-31,0.17,0.00,0,Work in progress
+2040,55,154,2026-06-30,1.10,0.00,0,Work progressing as per schedule
+2041,55,154,2026-07-31,1.80,0.27,45135.00,Slow progress due to monsoon
+2042,55,154,2026-08-31,2.65,0.27,45135.00,Slow progress due to monsoon
+2043,55,154,2026-09-30,3.62,0.65,108439.00,Slow progress due to monsoon
+2044,55,154,2026-10-31,6.34,0.65,108439.00,Work progressing as per schedule
+2045,55,154,2026-11-30,9.58,2.29,108439.00,Work in progress
+2046,56,155,2026-01-31,0.49,0.00,0,Work in progress
+2047,56,155,2026-02-28,3.25,0.03,1296.00,Material mobilised; work in progress
+2048,56,155,2026-03-31,8.78,0.54,22398.00,Work progressing as per schedule
+2049,56,155,2026-04-30,10.95,1.95,81604.00,Work in progress
+2050,56,155,2026-05-31,13.18,4.18,81604.00,Work in progress
+2051,56,155,2026-06-30,17.62,8.62,360032.00,Material mobilised; work in progress
+2052,56,155,2026-07-31,28.99,19.99,835156.00,Slow progress due to monsoon
+2053,56,155,2026-08-31,36.90,27.90,1165431.00,Slow progress due to monsoon
+2054,56,155,2026-09-30,45.01,36.01,1504497.00,Slow progress due to monsoon
+2055,56,155,2026-10-31,52.71,43.71,1825817.00,Material mobilised; work in progress
+2056,56,155,2026-11-30,71.41,64.61,2698933.00,Work progressing as per schedule
+2057,56,156,2026-04-30,0.81,0.00,0,Work in progress
+2058,56,156,2026-05-31,3.31,0.00,0,Work progressing as per schedule
+2059,56,156,2026-06-30,7.16,0.00,0,Material mobilised; work in progress
+2060,56,156,2026-07-31,9.00,0.00,0,Slow progress due to monsoon
+2061,56,156,2026-08-31,9.00,0.00,0,Slow progress due to monsoon
+2062,56,156,2026-09-30,9.00,0.00,0,Slow progress due to monsoon
+2063,56,156,2026-10-31,11.70,2.70,1801872.00,Work progressing as per schedule
+2064,56,156,2026-11-30,11.70,2.70,1801872.00,Work in progress
+2065,56,157,2026-06-30,0.02,0.00,0,Material mobilised; work in progress
+2066,56,157,2026-07-31,0.21,0.00,0,Slow progress due to monsoon
+2067,56,157,2026-08-31,0.60,0.03,12245.00,Slow progress due to monsoon
+2068,56,157,2026-09-30,1.16,0.03,12245.00,Slow progress due to monsoon
+2069,56,157,2026-10-31,3.09,0.16,67397.00,Work progressing as per schedule
+2070,56,157,2026-11-30,5.73,0.16,67397.00,Work in progress
+2071,56,158,2026-09-30,0.06,0.00,0,Slow progress due to monsoon
+2072,56,158,2026-10-31,1.79,0.00,0,Work in progress
+2073,56,158,2026-11-30,5.50,0.06,3591.00,Work progressing as per schedule
+2074,57,159,2025-03-31,0.09,0.00,0,Work in progress
+2075,57,159,2025-04-30,2.00,0.00,0,Work in progress
+2076,57,159,2025-05-31,6.29,0.88,125428.00,Material mobilised; work in progress
+2077,57,159,2025-06-30,9.88,0.88,125428.00,Work progressing as per schedule
+2078,57,159,2025-07-31,15.23,6.23,892191.00,Slow progress due to monsoon
+2079,57,159,2025-08-31,15.23,6.23,892191.00,Slow progress due to monsoon
+2080,57,159,2025-09-30,21.24,12.24,1752150.00,Slow progress due to monsoon
+2081,57,159,2025-10-31,21.24,12.24,1752150.00,Material mobilised; work in progress
+2082,57,159,2025-11-30,34.86,25.86,1752150.00,Work progressing as per schedule
+2083,57,159,2025-12-31,34.86,25.86,3702507.00,Work progressing as per schedule
+2084,57,159,2026-01-31,53.46,44.46,6365473.00,Material mobilised; work in progress
+2085,57,159,2026-02-28,53.46,44.46,6365473.00,Work in progress
+2086,57,159,2026-03-31,80.12,72.35,10358142.00,Work in progress
+2087,57,159,2026-04-30,81.35,72.35,10358142.00,Material mobilised; work in progress
+2088,57,159,2026-05-31,93.84,91.41,13087322.00,Work in progress
+2089,57,159,2026-06-30,97.97,91.41,13087322.00,Material mobilised; work in progress
+2090,57,159,2026-07-31,99.16,99.04,14179391.00,Slow progress due to monsoon
+2091,57,159,2026-08-31,99.84,99.04,14179391.00,Slow progress due to monsoon
+2092,57,159,2026-09-30,100.00,99.94,14308418.00,Slow progress due to monsoon
+2093,57,159,2026-10-31,100.00,100.00,14316719.00,Work completed
+2094,57,160,2025-04-30,0.12,0.00,0,Work in progress
+2095,57,160,2025-05-31,0.72,0.00,0,Work progressing as per schedule
+2096,57,160,2025-06-30,1.75,0.10,0,Material mobilised; work in progress
+2097,57,160,2025-07-31,2.37,0.10,62034.00,Slow progress due to monsoon
+2098,57,160,2025-08-31,3.08,0.33,205081.00,Slow progress due to monsoon
+2099,57,160,2025-09-30,3.85,0.33,205081.00,Slow progress due to monsoon
+2100,57,160,2025-10-31,5.90,0.54,332881.00,Material mobilised; work in progress
+2101,57,160,2025-11-30,8.24,0.54,332881.00,Work progressing as per schedule
+2102,57,160,2025-12-31,10.85,1.85,1137649.00,Material mobilised; work in progress
+2103,57,160,2026-01-31,10.85,1.85,1137649.00,Work in progress
+2104,57,160,2026-02-28,13.36,4.36,2684297.00,Work in progress
+2105,57,160,2026-03-31,13.36,4.36,3154048.98,Work in progress
+2106,57,160,2026-04-30,21.05,12.05,2684297.00,Material mobilised; work in progress
+2107,57,160,2026-05-31,21.05,12.05,7419200.00,Work in progress
+2108,57,160,2026-06-30,30.73,21.73,7419200.00,Work in progress
+2109,57,160,2026-07-31,30.73,21.73,13379322.00,Slow progress due to monsoon
+2110,57,160,2026-08-31,36.06,29.20,17980100.00,Slow progress due to monsoon
+2111,57,160,2026-09-30,37.94,29.20,17980100.00,Slow progress due to monsoon
+2112,57,160,2026-10-31,42.31,34.24,21085204.00,Work progressing as per schedule
+2113,57,160,2026-11-30,43.24,34.24,21085204.00,Material mobilised; work in progress
+2114,58,161,2024-11-30,0.11,0.00,0,Work progressing as per schedule
+2115,58,161,2024-12-31,7.41,0.00,0,Material mobilised; work in progress
+2116,58,161,2025-01-31,15.72,6.72,558152.00,Work progressing as per schedule
+2117,58,161,2025-02-28,15.72,6.72,558152.00,Work progressing as per schedule
+2118,58,161,2025-03-31,62.52,53.52,558152.00,Work progressing as per schedule
+2119,58,161,2025-04-30,62.52,53.52,4443245.00,Work progressing as per schedule
+2120,58,161,2025-05-31,96.38,100.00,8301328.00,Work progressing as per schedule
+2121,58,161,2025-06-30,100.00,100.00,8301328.00,Work completed
+2122,58,161,2025-07-31,100.00,100.00,8301328.00,Slow progress due to monsoon
+2123,58,162,2024-11-30,1.83,0.00,0,Work in progress
+2124,58,162,2024-12-31,9.23,0.23,23947.00,Work in progress
+2125,58,162,2025-01-31,12.22,3.22,333680.00,Material mobilised; work in progress
+2126,58,162,2025-02-28,21.54,12.54,1298075.00,Material mobilised; work in progress
+2127,58,162,2025-03-31,35.29,26.29,2721399.00,Work progressing as per schedule
+2128,58,162,2025-04-30,65.50,56.50,5849651.00,Work in progress
+2129,58,162,2025-05-31,90.63,83.01,8593569.00,Work progressing as per schedule
+2130,58,162,2025-06-30,98.65,94.89,8593569.00,Work in progress
+2131,58,162,2025-07-31,99.95,97.88,9823638.00,Slow progress due to monsoon
+2132,58,162,2025-08-31,100.00,100.00,10173601.00,Slow progress due to monsoon
+2133,58,162,2025-09-30,100.00,100.00,10352963.00,Slow progress due to monsoon
+2134,58,163,2024-11-30,1.05,0.00,0,Work in progress
+2135,58,163,2024-12-31,9.00,0.00,0,Material mobilised; work in progress
+2136,58,163,2025-01-31,12.14,3.14,403689.00,Work progressing as per schedule
+2137,58,163,2025-02-28,12.14,3.14,403689.00,Work in progress
+2138,58,163,2025-03-31,60.01,51.01,6559479.00,Material mobilised; work in progress
+2139,58,163,2025-04-30,60.01,51.01,6559479.00,Material mobilised; work in progress
+2140,58,163,2025-05-31,99.81,96.86,12455360.00,Work progressing as per schedule
+2141,58,163,2025-06-30,100.00,100.00,12455360.00,Work completed
+2142,58,163,2025-07-31,100.00,100.00,12859440.00,Slow progress due to monsoon
+2143,58,164,2024-11-30,0.11,0.00,0,Material mobilised; work in progress
+2144,58,164,2024-12-31,4.02,0.00,0,Work progressing as per schedule
+2145,58,164,2025-01-31,9.58,0.58,54759.00,Work progressing as per schedule
+2146,58,164,2025-02-28,9.58,0.58,54759.00,Work progressing as per schedule
+2147,58,164,2025-03-31,17.41,8.41,799829.00,Material mobilised; work in progress
+2148,58,164,2025-04-30,17.41,8.41,799829.00,Work in progress
+2149,58,164,2025-05-31,54.77,45.77,799829.00,Work progressing as per schedule
+2150,58,164,2025-06-30,54.77,45.77,4355781.00,Work in progress
+2151,58,164,2025-07-31,85.16,92.64,8815440.00,Slow progress due to monsoon
+2152,58,164,2025-08-31,89.84,92.64,8815440.00,Slow progress due to monsoon
+2153,58,164,2025-09-30,93.66,97.41,9269706.00,Slow progress due to monsoon
+2154,58,164,2025-10-31,99.21,97.41,9269706.00,Work in progress
+2155,58,164,2025-11-30,100.00,100.00,9269706.00,Work completed
+2156,58,164,2025-12-31,100.00,100.00,9516018.00,Work completed
+2157,59,165,2025-01-31,0.06,0.00,0,Material mobilised; work in progress
+2158,59,165,2025-02-28,0.70,0.00,0,Material mobilised; work in progress
+2159,59,165,2025-03-31,2.16,0.00,0,Work progressing as per schedule
+2160,59,165,2025-04-30,4.26,0.00,0,Work in progress
+2161,59,165,2025-05-31,7.08,0.00,0,Work progressing as per schedule
+2162,59,165,2025-06-30,9.00,0.00,0,Work in progress
+2163,59,165,2025-07-31,10.34,1.34,148528.00,Slow progress due to monsoon
+2164,59,165,2025-08-31,10.34,1.34,148528.00,Slow progress due to monsoon
+2165,59,165,2025-09-30,11.20,2.20,244230.00,Slow progress due to monsoon
+2166,59,165,2025-10-31,11.20,2.20,244230.00,Work in progress
+2167,59,165,2025-11-30,17.75,8.75,972533.00,Work in progress
+2168,59,165,2025-12-31,17.75,8.75,972533.00,Work progressing as per schedule
+2169,59,165,2026-01-31,25.18,16.18,1797902.00,Work in progress
+2170,59,165,2026-02-28,25.18,16.18,1797902.00,Work progressing as per schedule
+2171,59,165,2026-03-31,46.24,37.71,4190610.00,Work in progress
+2172,59,165,2026-04-30,46.71,37.71,4190610.00,Work in progress
+2173,59,165,2026-05-31,55.52,46.52,5169414.00,Work progressing as per schedule
+2174,59,165,2026-06-30,55.52,46.52,5169414.00,Material mobilised; work in progress
+2175,59,165,2026-07-31,65.41,56.87,6319378.00,Slow progress due to monsoon
+2176,59,165,2026-08-31,65.87,56.87,6319378.00,Slow progress due to monsoon
+2177,59,165,2026-09-30,70.19,61.68,6854023.00,Slow progress due to monsoon
+2178,59,165,2026-10-31,70.68,61.68,6854023.00,Material mobilised; work in progress
+2179,59,165,2026-11-30,76.36,67.36,6854023.00,Material mobilised; work in progress
+2180,59,166,2025-03-31,0.76,0.00,0,Work in progress
+2181,59,166,2025-04-30,4.23,0.00,0,Material mobilised; work in progress
+2182,59,166,2025-05-31,9.94,0.94,155817.00,Material mobilised; work in progress
+2183,59,166,2025-06-30,9.94,0.94,155817.00,Work in progress
+2184,59,166,2025-07-31,15.37,6.37,1058128.00,Slow progress due to monsoon
+2185,59,166,2025-08-31,15.37,6.37,1058128.00,Slow progress due to monsoon
+2186,59,166,2025-09-30,20.66,11.66,1936610.00,Slow progress due to monsoon
+2187,59,166,2025-10-31,20.66,11.66,1936610.00,Work in progress
+2188,59,166,2025-11-30,31.49,22.49,3735213.00,Work progressing as per schedule
+2189,59,166,2025-12-31,31.49,22.49,3735213.00,Work progressing as per schedule
+2190,59,166,2026-01-31,68.85,59.85,3735213.00,Material mobilised; work in progress
+2191,59,166,2026-02-28,68.85,59.85,9939563.00,Material mobilised; work in progress
+2192,59,166,2026-03-31,91.02,89.03,9939563.00,Work progressing as per schedule
+2193,59,166,2026-04-30,96.53,89.03,14787237.00,Work in progress
+2194,59,166,2026-05-31,99.61,98.35,16334410.00,Work in progress
+2195,59,166,2026-06-30,100.00,100.00,16334410.00,Work completed
+2196,59,166,2026-07-31,100.00,100.00,16608804.00,Slow progress due to monsoon
+2197,59,167,2025-06-30,0.32,0.00,0,Work in progress
+2198,59,167,2025-07-31,1.17,0.00,0,Slow progress due to monsoon
+2199,59,167,2025-08-31,2.51,0.13,8956.00,Slow progress due to monsoon
+2200,59,167,2025-09-30,4.25,0.13,8956.00,Slow progress due to monsoon
+2201,59,167,2025-10-31,9.48,0.48,32561.00,Work progressing as per schedule
+2202,59,167,2025-11-30,9.48,0.48,32561.00,Material mobilised; work in progress
+2203,59,167,2025-12-31,13.26,4.26,289199.00,Material mobilised; work in progress
+2204,59,167,2026-01-31,13.26,4.26,289199.00,Work in progress
+2205,59,167,2026-02-28,20.19,11.19,760453.00,Work in progress
+2206,59,167,2026-03-31,20.19,11.19,760453.00,Material mobilised; work in progress
+2207,59,167,2026-04-30,34.96,25.96,1763515.00,Material mobilised; work in progress
+2208,59,167,2026-05-31,34.96,25.96,1763515.00,Work progressing as per schedule
+2209,59,167,2026-06-30,64.79,55.79,3790330.00,Work in progress
+2210,59,167,2026-07-31,64.79,55.79,3790330.00,Slow progress due to monsoon
+2211,59,167,2026-08-31,80.65,71.65,3790330.00,Slow progress due to monsoon
+2212,59,167,2026-09-30,80.65,71.65,4867653.00,Slow progress due to monsoon
+2213,59,167,2026-10-31,89.78,80.78,5487738.00,Material mobilised; work in progress
+2214,59,167,2026-11-30,89.78,80.78,5487738.00,Work in progress
+2215,59,168,2025-08-31,0.24,0.00,0,Slow progress due to monsoon
+2216,59,168,2025-09-30,0.91,0.00,0,Slow progress due to monsoon
+2217,59,168,2025-10-31,3.93,0.14,0,Work in progress
+2218,59,168,2025-11-30,8.60,0.14,20642.00,Material mobilised; work in progress
+2219,59,168,2025-12-31,10.70,1.70,256787.00,Work progressing as per schedule
+2220,59,168,2026-01-31,10.70,1.70,256787.00,Material mobilised; work in progress
+2221,59,168,2026-02-28,17.93,8.93,256787.00,Material mobilised; work in progress
+2222,59,168,2026-03-31,17.93,8.93,1344906.00,Material mobilised; work in progress
+2223,59,168,2026-04-30,38.22,29.22,4402622.00,Work in progress
+2224,59,168,2026-05-31,38.22,29.22,4402622.00,Work progressing as per schedule
+2225,59,168,2026-06-30,66.71,57.80,4402622.00,Material mobilised; work in progress
+2226,59,168,2026-07-31,66.80,57.80,8708237.00,Slow progress due to monsoon
+2227,59,168,2026-08-31,74.56,76.55,11532943.00,Slow progress due to monsoon
+2228,59,168,2026-09-30,78.13,76.55,11532943.00,Slow progress due to monsoon
+2229,59,168,2026-10-31,85.61,85.01,12807953.00,Work in progress
+2230,59,168,2026-11-30,91.66,85.01,12807953.00,Work in progress
+2231,60,169,2025-01-31,0.04,0.00,0,Work progressing as per schedule
+2232,60,169,2025-02-28,7.45,0.00,0,Work in progress
+2233,60,169,2025-03-31,10.71,1.71,117146.00,Work in progress
+2234,60,169,2025-04-30,10.71,1.71,117146.00,Work in progress
+2235,60,169,2025-05-31,62.05,53.05,3641277.00,Work in progress
+2236,60,169,2025-06-30,62.05,53.05,3641277.00,Material mobilised; work in progress
+2237,60,169,2025-07-31,98.39,99.47,6827959.00,Slow progress due to monsoon
+2238,60,169,2025-08-31,100.00,99.47,6827959.00,Slow progress due to monsoon
+2239,60,169,2025-09-30,100.00,100.00,6864088.00,Slow progress due to monsoon
+2240,60,170,2025-02-28,1.50,0.00,0,Work progressing as per schedule
+2241,60,170,2025-03-31,9.36,0.36,100313.00,Work progressing as per schedule
+2242,60,170,2025-04-30,16.55,7.55,2076914.00,Work progressing as per schedule
+2243,60,170,2025-05-31,42.72,33.72,9270549.00,Work in progress
+2244,60,170,2025-06-30,88.53,79.53,21864881.00,Work in progress
+2245,60,170,2025-07-31,96.86,98.16,26988339.00,Slow progress due to monsoon
+2246,60,170,2025-08-31,99.86,99.79,27435579.00,Slow progress due to monsoon
+2247,60,170,2025-09-30,100.00,100.00,27492099.00,Slow progress due to monsoon
+2248,60,170,2025-10-31,100.00,100.00,27493280.00,Work completed
+2249,60,171,2024-11-30,0.03,0.00,0,Work in progress
+2250,60,171,2024-12-31,6.57,0.01,1044.00,Material mobilised; work in progress
+2251,60,171,2025-01-31,13.38,4.38,419772.00,Material mobilised; work in progress
+2252,60,171,2025-02-28,29.75,20.75,419772.00,Work in progress
+2253,60,171,2025-03-31,51.14,42.14,4042986.00,Material mobilised; work in progress
+2254,60,171,2025-04-30,77.81,68.81,6601081.00,Work progressing as per schedule
+2255,60,171,2025-05-31,95.51,90.85,8715010.00,Work progressing as per schedule
+2256,60,171,2025-06-30,100.00,98.71,9469762.00,Work completed
+2257,60,171,2025-07-31,100.00,100.00,9593110.00,Slow progress due to monsoon
+2258,53,172,2025-04-30,0.61,0.00,0,Material mobilised; work in progress
+2259,53,172,2025-05-31,4.01,0.00,0,Work in progress
+2260,53,172,2025-06-30,9.22,0.22,14108.00,Work progressing as per schedule
+2261,53,172,2025-07-31,9.22,0.22,14108.00,Slow progress due to monsoon
+2262,53,172,2025-08-31,11.94,2.94,189922.00,Slow progress due to monsoon
+2263,53,172,2025-09-30,11.94,2.94,189922.00,Slow progress due to monsoon
+2264,53,172,2025-10-31,16.93,7.93,511884.00,Work in progress
+2265,53,172,2025-11-30,16.93,7.93,511884.00,Work in progress
+2266,53,172,2025-12-31,40.03,31.03,2002664.00,Work progressing as per schedule
+2267,53,172,2026-01-31,40.03,31.03,2002664.00,Work in progress
+2268,53,172,2026-02-28,72.77,69.95,4515079.00,Work progressing as per schedule
+2269,53,172,2026-03-31,78.95,69.95,4515079.00,Work in progress
+2270,53,172,2026-04-30,89.99,93.13,6011800.00,Work in progress
+2271,53,172,2026-05-31,95.95,93.13,6011800.00,Material mobilised; work in progress
+2272,53,172,2026-06-30,99.31,99.32,6411121.00,Work progressing as per schedule
+2273,53,172,2026-07-31,99.93,99.32,6411121.00,Slow progress due to monsoon
+2274,53,172,2026-08-31,100.00,100.00,6454996.00,Slow progress due to monsoon
+2275,53,172,2026-09-30,100.00,100.00,6454996.00,Slow progress due to monsoon
+2276,53,173,2025-04-30,1.39,0.00,0,Work in progress
+2277,53,173,2025-05-31,7.14,0.00,0,Work progressing as per schedule
+2278,53,173,2025-06-30,9.85,0.85,55388.00,Work in progress
+2279,53,173,2025-07-31,9.85,0.85,55388.00,Slow progress due to monsoon
+2280,53,173,2025-08-31,19.17,10.17,661486.00,Slow progress due to monsoon
+2281,53,173,2025-09-30,19.17,10.17,661486.00,Slow progress due to monsoon
+2282,53,173,2025-10-31,31.57,22.57,1468344.00,Work in progress
+2283,53,173,2025-11-30,31.57,22.57,1468344.00,Work progressing as per schedule
+2284,53,173,2025-12-31,72.91,65.85,4284462.00,Material mobilised; work in progress
+2285,53,173,2026-01-31,74.85,65.85,4284462.00,Work in progress
+2286,53,173,2026-02-28,92.86,95.25,6197542.00,Work progressing as per schedule
+2287,53,173,2026-03-31,98.61,95.25,6197542.00,Material mobilised; work in progress
+2288,53,173,2026-04-30,100.00,99.90,6500120.00,Work completed
+2289,53,173,2026-05-31,100.00,100.00,6506575.00,Work completed
+2290,53,174,2025-04-30,0.35,0.00,0,Material mobilised; work in progress
+2291,53,174,2025-05-31,5.49,0.00,0,Material mobilised; work in progress
+2292,53,174,2025-06-30,9.43,0.43,0,Work progressing as per schedule
+2293,53,174,2025-07-31,9.43,0.43,28322.00,Slow progress due to monsoon
+2294,53,174,2025-08-31,12.08,3.08,202023.00,Slow progress due to monsoon
+2295,53,174,2025-09-30,12.08,3.08,202023.00,Slow progress due to monsoon
+2296,53,174,2025-10-31,21.01,12.01,787035.00,Work in progress
+2297,53,174,2025-11-30,21.01,12.01,787035.00,Material mobilised; work in progress
+2298,53,174,2025-12-31,79.28,70.28,787035.00,Material mobilised; work in progress
+2299,53,174,2026-01-31,79.28,70.28,4606920.00,Work progressing as per schedule
+2300,53,174,2026-02-28,97.88,97.55,4606920.00,Work progressing as per schedule
+2301,53,174,2026-03-31,100.00,100.00,6394844.00,Work completed
+2302,53,174,2026-04-30,100.00,100.00,6555338.00,Work completed
+2303,53,175,2025-04-30,1.19,0.00,0,Material mobilised; work in progress
+2304,53,175,2025-05-31,9.00,0.00,0,Material mobilised; work in progress
+2305,53,175,2025-06-30,11.64,2.64,176257.00,Work progressing as per schedule
+2306,53,175,2025-07-31,11.64,2.64,176257.00,Slow progress due to monsoon
+2307,53,175,2025-08-31,35.70,26.70,1780915.00,Slow progress due to monsoon
+2308,53,175,2025-09-30,35.70,26.70,1780915.00,Slow progress due to monsoon
+2309,53,175,2025-10-31,67.64,58.64,3910819.00,Work in progress
+2310,53,175,2025-11-30,67.64,58.64,3910819.00,Material mobilised; work in progress
+2311,53,175,2025-12-31,99.50,99.62,6644075.00,Work in progress
+2312,53,175,2026-01-31,100.00,100.00,6669480.00,Work completed
+2313,53,175,2026-02-28,100.00,100.00,6669480.00,Work completed
+2314,53,176,2025-05-31,1.13,0.00,0,Work in progress
+2315,53,176,2025-06-30,5.41,0.00,0,Material mobilised; work in progress
+2316,53,176,2025-07-31,8.33,1.95,122381.00,Slow progress due to monsoon
+2317,53,176,2025-08-31,10.95,1.95,122381.00,Slow progress due to monsoon
+2318,53,176,2025-09-30,15.12,6.12,384914.00,Slow progress due to monsoon
+2319,53,176,2025-10-31,15.12,6.12,384914.00,Work progressing as per schedule
+2320,53,176,2025-11-30,30.15,21.15,1329056.00,Material mobilised; work in progress
+2321,53,176,2025-12-31,30.15,21.15,1329056.00,Work progressing as per schedule
+2322,53,176,2026-01-31,60.51,60.86,3825306.00,Material mobilised; work in progress
+2323,53,176,2026-02-28,69.86,60.86,3825306.00,Work progressing as per schedule
+2324,53,176,2026-03-31,81.43,87.52,5500538.00,Work progressing as per schedule
+2325,53,176,2026-04-30,89.89,87.52,5500538.00,Work in progress
+2326,53,176,2026-05-31,96.28,96.36,6056542.00,Work in progress
+2327,53,176,2026-06-30,99.59,96.36,6056542.00,Work progressing as per schedule
+2328,53,176,2026-07-31,100.00,99.85,6275721.00,Slow progress due to monsoon
+2329,53,176,2026-08-31,100.00,100.00,6285107.00,Slow progress due to monsoon
+2330,53,176,2026-09-30,100.00,100.00,6285107.00,Slow progress due to monsoon
+2331,5,177,2025-09-30,0.08,0.00,0,Slow progress due to monsoon
+2332,5,177,2025-10-31,2.94,0.00,0,Work progressing as per schedule
+2333,5,177,2025-11-30,9.10,0.41,27540.00,Material mobilised; work in progress
+2334,5,177,2025-12-31,9.41,0.41,27540.00,Work in progress
+2335,5,177,2026-01-31,14.10,5.10,338712.00,Work in progress
+2336,5,177,2026-02-28,14.10,5.10,338712.00,Work in progress
+2337,5,177,2026-03-31,38.99,29.99,1992882.00,Work in progress
+2338,5,177,2026-04-30,38.99,29.99,1992882.00,Work progressing as per schedule
+2339,5,177,2026-05-31,77.47,72.73,4832879.00,Work in progress
+2340,5,177,2026-06-30,81.73,72.73,4832879.00,Work progressing as per schedule
+2341,5,177,2026-07-31,91.00,93.42,6207755.00,Slow progress due to monsoon
+2342,5,177,2026-08-31,94.22,93.42,6207755.00,Slow progress due to monsoon
+2343,5,177,2026-09-30,96.72,97.34,6468365.00,Slow progress due to monsoon
+2344,5,177,2026-10-31,99.85,97.34,6468365.00,Material mobilised; work in progress
+2345,5,177,2026-11-30,100.00,100.00,6640837.00,Work completed
+2346,5,178,2025-10-31,0.97,0.00,0,Work in progress
+2347,5,178,2025-11-30,4.88,0.00,0,Work in progress
+2348,5,178,2025-12-31,9.69,0.69,45321.00,Material mobilised; work in progress
+2349,5,178,2026-01-31,9.69,0.69,45321.00,Work in progress
+2350,5,178,2026-02-28,14.92,5.92,388090.00,Work progressing as per schedule
+2351,5,178,2026-03-31,14.92,5.92,388090.00,Material mobilised; work in progress
+2352,5,178,2026-04-30,45.07,36.07,2364225.00,Material mobilised; work in progress
+2353,5,178,2026-05-31,45.07,36.07,2364225.00,Work in progress
+2354,5,178,2026-06-30,74.32,72.16,4729825.00,Material mobilised; work in progress
+2355,5,178,2026-07-31,78.87,72.16,4729825.00,Slow progress due to monsoon
+2356,5,178,2026-08-31,83.83,92.83,6084400.00,Slow progress due to monsoon
+2357,5,178,2026-09-30,86.88,92.83,6084400.00,Slow progress due to monsoon
+2358,5,178,2026-10-31,94.01,95.63,6268060.00,Work progressing as per schedule
+2359,5,178,2026-11-30,98.47,95.63,6268060.00,Material mobilised; work in progress
+2360,5,179,2025-10-31,0.59,0.00,0,Work progressing as per schedule
+2361,5,179,2025-11-30,3.74,0.05,3370.00,Work progressing as per schedule
+2362,5,179,2025-12-31,9.44,0.91,58636.00,Work progressing as per schedule
+2363,5,179,2026-01-31,12.87,3.87,249558.00,Material mobilised; work in progress
+2364,5,179,2026-02-28,18.46,9.46,610321.00,Material mobilised; work in progress
+2365,5,179,2026-03-31,26.44,17.44,1125330.00,Material mobilised; work in progress
+2366,5,179,2026-04-30,37.27,28.27,1824295.00,Work progressing as per schedule
+2367,5,179,2026-05-31,50.30,41.30,2665237.00,Work in progress
+2368,5,179,2026-06-30,66.31,57.31,2665237.00,Work progressing as per schedule
+2369,5,179,2026-07-31,72.16,71.74,4629176.00,Slow progress due to monsoon
+2370,5,179,2026-08-31,76.56,77.10,4975135.00,Slow progress due to monsoon
+2371,5,179,2026-09-30,80.58,81.72,5273039.00,Slow progress due to monsoon
+2372,5,179,2026-10-31,88.74,85.59,5523101.00,Work progressing as per schedule
+2373,5,179,2026-11-30,94.84,92.85,5991651.00,Work progressing as per schedule
+2374,5,180,2025-10-31,1.05,0.00,0,Material mobilised; work in progress
+2375,5,180,2025-11-30,4.82,0.00,0,Work in progress
+2376,5,180,2025-12-31,10.86,1.86,121824.00,Work in progress
+2377,5,180,2026-01-31,10.86,1.86,121824.00,Work in progress
+2378,5,180,2026-02-28,19.08,10.08,659460.00,Work progressing as per schedule
+2379,5,180,2026-03-31,19.08,10.08,659460.00,Work progressing as per schedule
+2380,5,180,2026-04-30,48.60,39.60,2590458.00,Material mobilised; work in progress
+2381,5,180,2026-05-31,48.60,39.60,2590458.00,Work in progress
+2382,5,180,2026-06-30,71.04,80.00,5233494.00,Work in progress
+2383,5,180,2026-07-31,75.57,80.00,5233494.00,Slow progress due to monsoon
+2384,5,180,2026-08-31,87.85,96.85,6335504.00,Slow progress due to monsoon
+2385,5,180,2026-09-30,87.85,96.85,6335504.00,Slow progress due to monsoon
+2386,5,180,2026-10-31,91.36,99.33,6335504.00,Material mobilised; work in progress
+2387,5,180,2026-11-30,96.72,99.33,6497943.00,Work progressing as per schedule
+2388,5,181,2025-10-31,0.85,0.00,0,Work in progress
+2389,5,181,2025-11-30,6.54,0.00,0,Work progressing as per schedule
+2390,5,181,2025-12-31,9.41,0.41,27916.00,Work progressing as per schedule
+2391,5,181,2026-01-31,9.41,0.41,27916.00,Work in progress
+2392,5,181,2026-02-28,19.42,10.42,27916.00,Material mobilised; work in progress
+2393,5,181,2026-03-31,19.42,10.42,705861.00,Work progressing as per schedule
+2394,5,181,2026-04-30,58.02,49.02,3321543.00,Work in progress
+2395,5,181,2026-05-31,58.02,49.02,3321543.00,Work in progress
+2396,5,181,2026-06-30,95.69,88.69,6009729.00,Material mobilised; work in progress
+2397,5,181,2026-07-31,97.69,88.69,6009729.00,Slow progress due to monsoon
+2398,5,181,2026-08-31,99.73,99.24,6724505.00,Slow progress due to monsoon
+2399,5,181,2026-09-30,100.00,100.00,6724505.00,Slow progress due to monsoon
+2400,5,181,2026-10-31,100.00,100.00,6775792.00,Work completed
+2401,2,182,2025-04-30,0.08,0.00,0,Material mobilised; work in progress
+2402,2,182,2025-05-31,1.78,0.00,0,Material mobilised; work in progress
+2403,2,182,2025-06-30,5.33,0.60,37699.00,Work in progress
+2404,2,182,2025-07-31,7.55,0.60,37699.00,Slow progress due to monsoon
+2405,2,182,2025-08-31,10.08,3.36,210288.00,Slow progress due to monsoon
+2406,2,182,2025-09-30,12.36,3.36,210288.00,Slow progress due to monsoon
+2407,2,182,2025-10-31,15.56,6.56,410974.00,Work in progress
+2408,2,182,2025-11-30,15.56,6.56,410974.00,Work in progress
+2409,2,182,2025-12-31,32.58,23.58,410974.00,Work in progress
+2410,2,182,2026-01-31,32.58,23.58,1477128.00,Material mobilised; work in progress
+2411,2,182,2026-02-28,54.56,55.12,3453004.00,Material mobilised; work in progress
+2412,2,182,2026-03-31,63.84,55.12,3453004.00,Work in progress
+2413,2,182,2026-04-30,74.14,83.14,7073263.86,Work in progress
+2414,2,182,2026-05-31,80.52,83.14,5208589.00,Work in progress
+2415,2,182,2026-06-30,87.40,94.49,5919478.00,Work in progress
+2416,2,182,2026-07-31,90.20,94.49,5919478.00,Slow progress due to monsoon
+2417,2,182,2026-08-31,92.70,98.05,6142773.00,Slow progress due to monsoon
+2418,2,182,2026-09-30,94.81,98.05,6142773.00,Slow progress due to monsoon
+2419,2,182,2026-10-31,98.39,99.35,6224226.00,Work in progress
+2420,2,182,2026-11-30,99.94,99.35,6224226.00,Work completed
+2421,2,183,2025-05-31,0.27,0.00,0,Work in progress
+2422,2,183,2025-06-30,8.76,0.00,0,Material mobilised; work in progress
+2423,2,183,2025-07-31,13.44,4.44,289598.00,Slow progress due to monsoon
+2424,2,183,2025-08-31,13.44,4.44,289598.00,Slow progress due to monsoon
+2425,2,183,2025-09-30,26.76,17.76,1158667.00,Slow progress due to monsoon
+2426,2,183,2025-10-31,26.76,17.76,1158667.00,Material mobilised; work in progress
+2427,2,183,2025-11-30,74.35,65.35,4262763.00,Work progressing as per schedule
+2428,2,183,2025-12-31,74.35,65.35,4262763.00,Material mobilised; work in progress
+2429,2,183,2026-01-31,100.00,100.00,6523365.00,Work completed
+2430,2,183,2026-02-28,100.00,100.00,6523365.00,Work completed
+2431,2,184,2025-05-31,0.18,0.00,0,Material mobilised; work in progress
+2432,2,184,2025-06-30,3.86,0.00,0,Work in progress
+2433,2,184,2025-07-31,6.99,0.79,50438.00,Slow progress due to monsoon
+2434,2,184,2025-08-31,9.79,0.79,50438.00,Slow progress due to monsoon
+2435,2,184,2025-09-30,11.72,2.72,50438.00,Slow progress due to monsoon
+2436,2,184,2025-10-31,11.72,2.72,173090.00,Work in progress
+2437,2,184,2025-11-30,31.19,22.19,1414362.00,Work in progress
+2438,2,184,2025-12-31,31.19,22.19,1414362.00,Work progressing as per schedule
+2439,2,184,2026-01-31,69.02,71.69,4568539.00,Material mobilised; work in progress
+2440,2,184,2026-02-28,80.49,71.69,4568539.00,Work progressing as per schedule
+2441,2,184,2026-03-31,96.89,105.89,6747828.00,Work in progress
+2442,2,184,2026-04-30,97.55,105.89,6747828.00,Work in progress
+2443,2,184,2026-05-31,100.00,120.10,7653611.00,Work completed
+2444,2,184,2026-06-30,100.00,122.00,7774535.00,Work completed
+2445,20,185,2025-01-31,0.01,0.00,0,Work in progress
+2446,20,185,2025-02-28,1.42,0.00,0,Material mobilised; work in progress
+2447,20,185,2025-03-31,5.39,0.07,4617.00,Work in progress
+2448,20,185,2025-04-30,9.07,0.07,4617.00,Work in progress
+2449,20,185,2025-05-31,10.44,1.44,92057.00,Work in progress
+2450,20,185,2025-06-30,10.44,1.44,92057.00,Work progressing as per schedule
+2451,20,185,2025-07-31,30.72,21.72,1388333.00,Slow progress due to monsoon
+2452,20,185,2025-08-31,30.72,21.72,1388333.00,Slow progress due to monsoon
+2453,20,185,2025-09-30,41.25,36.65,2342553.00,Slow progress due to monsoon
+2454,20,185,2025-10-31,45.65,36.65,2342553.00,Work progressing as per schedule
+2455,20,185,2025-11-30,61.89,64.11,4097947.00,Material mobilised; work in progress
+2456,20,185,2025-12-31,71.87,64.11,4097947.00,Work in progress
+2457,20,185,2026-01-31,81.01,90.01,5753186.00,Material mobilised; work in progress
+2458,20,185,2026-02-28,88.05,90.01,5753186.00,Material mobilised; work in progress
+2459,20,185,2026-03-31,94.28,97.72,6246352.00,Work in progress
+2460,20,185,2026-04-30,98.30,97.72,6246352.00,Work progressing as per schedule
+2461,20,185,2026-05-31,99.99,99.88,6384377.00,Work completed
+2462,20,185,2026-06-30,100.00,100.00,6391902.00,Work completed
+2463,20,185,2026-07-31,100.00,100.00,6391902.00,Slow progress due to monsoon
+2464,20,186,2025-01-31,2.54,0.00,0,Material mobilised; work in progress
+2465,20,186,2025-02-28,9.00,0.00,0,Work in progress
+2466,20,186,2025-03-31,10.86,1.86,117290.00,Material mobilised; work in progress
+2467,20,186,2025-04-30,10.86,1.86,117290.00,Work in progress
+2468,20,186,2025-05-31,76.02,67.02,4224980.00,Work in progress
+2469,20,186,2025-06-30,76.02,67.02,4224980.00,Work in progress
+2470,20,186,2025-07-31,100.00,100.00,6295425.00,Slow progress due to monsoon
+2471,20,186,2025-08-31,100.00,100.00,6304171.00,Slow progress due to monsoon
+2472,20,187,2025-01-31,3.37,0.00,0,Work progressing as per schedule
+2473,20,187,2025-02-28,9.00,0.00,0,Work progressing as per schedule
+2474,20,187,2025-03-31,10.09,1.09,72630.00,Work in progress
+2475,20,187,2025-04-30,10.09,1.09,72630.00,Material mobilised; work in progress
+2476,20,187,2025-05-31,19.02,10.02,665468.00,Work progressing as per schedule
+2477,20,187,2025-06-30,19.02,10.02,665468.00,Work progressing as per schedule
+2478,20,187,2025-07-31,76.48,67.48,4481885.00,Slow progress due to monsoon
+2479,20,187,2025-08-31,76.48,67.48,4481885.00,Slow progress due to monsoon
+2480,20,187,2025-09-30,90.80,87.43,5807096.00,Slow progress due to monsoon
+2481,20,187,2025-10-31,96.43,87.43,5807096.00,Work progressing as per schedule
+2482,20,187,2025-11-30,100.00,100.00,6596410.00,Work completed
+2483,20,187,2025-12-31,62.79,100.00,6642284.00,Work in progress
+2484,20,188,2025-01-31,0.84,0.00,0,Work progressing as per schedule
+2485,20,188,2025-02-28,3.79,0.00,0,Material mobilised; work in progress
+2486,20,188,2025-03-31,9.16,0.36,22374.00,Material mobilised; work in progress
+2487,20,188,2025-04-30,9.36,0.36,22374.00,Material mobilised; work in progress
+2488,20,188,2025-05-31,11.63,2.63,163122.00,Material mobilised; work in progress
+2489,20,188,2025-06-30,11.63,2.63,163122.00,Work in progress
+2490,20,188,2025-07-31,27.79,18.79,1163911.00,Slow progress due to monsoon
+2491,20,188,2025-08-31,27.79,18.79,1163911.00,Slow progress due to monsoon
+2492,20,188,2025-09-30,40.82,31.82,1971118.00,Slow progress due to monsoon
+2493,20,188,2025-10-31,40.82,31.82,1971118.00,Work progressing as per schedule
+2494,20,188,2025-11-30,65.20,56.20,3481485.00,Work progressing as per schedule
+2495,20,188,2025-12-31,65.20,56.20,3481485.00,Work progressing as per schedule
+2496,20,188,2026-01-31,85.65,84.78,5251805.00,Work in progress
+2497,20,188,2026-02-28,91.84,84.78,5251805.00,Work progressing as per schedule
+2498,20,188,2026-03-31,96.88,95.43,5910975.00,Material mobilised; work in progress
+2499,20,188,2026-04-30,99.57,95.43,5910975.00,Work in progress
+2500,20,188,2026-05-31,64.03,100.00,6179500.00,Work in progress
+2501,20,188,2026-06-30,63.09,100.00,6194354.00,Work in progress
+2502,20,189,2025-01-31,2.58,0.00,0,Material mobilised; work in progress
+2503,20,189,2025-02-28,9.00,0.00,0,Material mobilised; work in progress
+2504,20,189,2025-03-31,12.72,3.72,236267.00,Material mobilised; work in progress
+2505,20,189,2025-04-30,12.72,3.72,236267.00,Work in progress
+2506,20,189,2025-05-31,61.21,52.21,3320301.00,Work progressing as per schedule
+2507,20,189,2025-06-30,61.21,52.21,3320301.00,Work in progress
+2508,20,189,2025-07-31,98.31,97.71,6213885.00,Slow progress due to monsoon
+2509,20,189,2025-08-31,99.99,97.71,6213885.00,Slow progress due to monsoon
+2510,20,189,2025-09-30,100.00,100.00,6359612.00,Slow progress due to monsoon
+2511,20,189,2025-10-31,100.00,100.00,6359612.00,Work completed
+2512,39,190,2025-01-31,0.81,0.00,0,Work in progress
+2513,39,190,2025-02-28,3.66,0.00,0,Material mobilised; work in progress
+2514,39,190,2025-03-31,8.86,0.24,0,Material mobilised; work in progress
+2515,39,190,2025-04-30,9.24,0.24,15211.00,Material mobilised; work in progress
+2516,39,190,2025-05-31,13.57,4.57,287050.00,Work in progress
+2517,39,190,2025-06-30,13.57,4.57,287050.00,Work progressing as per schedule
+2518,39,190,2025-07-31,31.08,22.08,1386382.00,Slow progress due to monsoon
+2519,39,190,2025-08-31,31.08,22.08,1386382.00,Slow progress due to monsoon
+2520,39,190,2025-09-30,41.19,32.19,2020531.00,Slow progress due to monsoon
+2521,39,190,2025-10-31,41.19,32.19,2020531.00,Material mobilised; work in progress
+2522,39,190,2025-11-30,55.08,46.08,2892793.00,Material mobilised; work in progress
+2523,39,190,2025-12-31,55.08,46.08,2892793.00,Work in progress
+2524,39,190,2026-01-31,84.15,75.81,4759108.00,Material mobilised; work in progress
+2525,39,190,2026-02-28,84.81,75.81,4759108.00,Work in progress
+2526,39,190,2026-03-31,95.93,92.19,4759108.00,Material mobilised; work in progress
+2527,39,190,2026-04-30,99.12,92.19,5787428.00,Work progressing as per schedule
+2528,39,190,2026-05-31,100.00,100.00,4661363.21,Work completed
+2529,39,190,2026-06-30,100.00,100.00,6277493.00,Work completed
+2530,39,191,2025-01-31,3.62,0.00,0,Work in progress
+2531,39,191,2025-02-28,9.00,0.00,0,Material mobilised; work in progress
+2532,39,191,2025-03-31,10.59,1.59,99664.00,Work in progress
+2533,39,191,2025-04-30,10.59,1.59,99664.00,Work progressing as per schedule
+2534,39,191,2025-05-31,47.64,38.64,2419031.00,Work progressing as per schedule
+2535,39,191,2025-06-30,47.64,38.64,2419031.00,Work in progress
+2536,39,191,2025-07-31,83.14,92.01,2419031.00,Slow progress due to monsoon
+2537,39,191,2025-08-31,88.85,92.01,5760070.00,Slow progress due to monsoon
+2538,39,191,2025-09-30,93.44,96.71,5760070.00,Slow progress due to monsoon
+2539,39,191,2025-10-31,99.58,96.71,6054079.00,Material mobilised; work in progress
+2540,39,191,2025-11-30,100.00,100.00,6252240.00,Work completed
+2541,39,191,2025-12-31,100.00,100.00,6260087.00,Work completed
+2542,39,192,2024-12-31,0.09,0.00,0,Material mobilised; work in progress
+2543,39,192,2025-01-31,1.75,0.00,0,Material mobilised; work in progress
+2544,39,192,2025-02-28,4.85,0.36,22800.00,Work progressing as per schedule
+2545,39,192,2025-03-31,9.36,0.36,22800.00,Work in progress
+2546,39,192,2025-04-30,13.99,4.99,22800.00,Work progressing as per schedule
+2547,39,192,2025-05-31,13.99,4.99,320108.00,Work progressing as per schedule
+2548,39,192,2025-06-30,23.59,14.59,935249.00,Work in progress
+2549,39,192,2025-07-31,23.59,14.59,935249.00,Slow progress due to monsoon
+2550,39,192,2025-08-31,35.03,26.03,1668503.00,Slow progress due to monsoon
+2551,39,192,2025-09-30,35.03,26.03,1668503.00,Slow progress due to monsoon
+2552,39,192,2025-10-31,41.80,32.80,2102062.00,Material mobilised; work in progress
+2553,39,192,2025-11-30,41.80,32.80,2102062.00,Work in progress
+2554,39,192,2025-12-31,65.47,56.47,3619489.00,Work in progress
+2555,39,192,2026-01-31,65.47,56.47,3619489.00,Work in progress
+2556,39,192,2026-02-28,84.31,80.94,5187678.00,Material mobilised; work in progress
+2557,39,192,2026-03-31,89.94,80.94,5187678.00,Work in progress
+2558,39,192,2026-04-30,95.30,95.17,5187678.00,Material mobilised; work in progress
+2559,39,192,2026-05-31,98.59,95.17,6100148.00,Work progressing as per schedule
+2560,39,192,2026-06-30,99.96,99.39,6100148.00,Work completed
+2561,39,192,2026-07-31,100.00,100.00,6370533.00,Slow progress due to monsoon
+2562,39,192,2026-08-31,100.00,100.00,6409556.00,Slow progress due to monsoon
+2563,39,193,2025-01-31,1.70,0.00,0,Work progressing as per schedule
+2564,39,193,2025-02-28,7.48,0.00,0,Work progressing as per schedule
+2565,39,193,2025-03-31,9.64,0.64,42323.00,Material mobilised; work in progress
+2566,39,193,2025-04-30,9.64,0.64,42323.00,Material mobilised; work in progress
+2567,39,193,2025-05-31,24.44,15.44,1015029.00,Work progressing as per schedule
+2568,39,193,2025-06-30,24.44,15.44,1015029.00,Work progressing as per schedule
+2569,39,193,2025-07-31,62.65,53.65,3527753.00,Slow progress due to monsoon
+2570,39,193,2025-08-31,62.65,53.65,3527753.00,Slow progress due to monsoon
+2571,39,193,2025-09-30,77.63,72.50,4766642.00,Slow progress due to monsoon
+2572,39,193,2025-10-31,81.50,72.50,4766642.00,Material mobilised; work in progress
+2573,39,193,2025-11-30,96.66,91.16,5993617.00,Work progressing as per schedule
+2574,39,193,2025-12-31,99.97,91.16,5993617.00,Work completed
+2575,39,193,2026-01-31,100.00,100.00,6575053.00,Work completed
+2576,39,193,2026-02-28,100.00,100.00,6575053.00,Work completed

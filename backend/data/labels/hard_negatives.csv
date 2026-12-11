@@ -1,0 +1,272 @@
+entity_type,entity_id,lookalike_of,why_legitimate
+tenders,1,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,14,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,23,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,29,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,51,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,100,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,156,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+tenders,165,PROC_NOMINATION_NO_JUSTIFICATION,Nomination to a PSU with a recorded emergency justification and Government approval
+variations,5,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,11,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,18,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,26,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,30,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,33,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,37,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,47,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,49,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,54,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,56,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,60,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,65,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,71,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,75,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,76,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,77,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,79,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,82,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,83,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,87,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,88,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,96,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,97,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,99,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,101,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,104,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,105,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,117,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,118,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,121,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,122,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,125,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,132,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,137,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,138,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,146,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,148,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,150,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,151,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,152,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,154,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,157,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,169,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,171,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,173,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,178,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,179,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,180,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,184,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,189,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,190,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,193,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,199,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,203,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,214,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,216,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,217,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,219,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+variations,222,VAR_REPEATED_SMALL,Single variation approved within the delegated limit of the approving officer
+variations,223,VAR_ABOVE_DELEGATION,Variation above 10% of contract approved at Government level as per delegation
+extensions_of_time,8,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,9,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,10,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,16,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,17,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,20,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,21,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,24,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,25,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,27,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,31,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,35,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,36,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,41,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,42,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,45,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,53,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,60,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,62,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,63,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,64,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,67,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,68,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,71,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,74,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,75,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,79,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,80,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,82,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,84,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,85,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,86,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,88,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,101,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+extensions_of_time,104,EOT_REPEATED_NO_PENALTY,"Extension for rain delay during monsoon months, recorded in progress reports; no penalty is due"
+invoices,5298,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5309,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5299,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5310,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5300,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5311,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5301,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5312,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5302,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5313,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5303,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5314,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5304,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5315,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5305,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5316,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5306,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5317,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5307,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5318,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5308,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5319,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5309,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5320,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5310,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5321,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5311,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5322,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5312,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+invoices,5313,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5323,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5314,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5324,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5315,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+invoices,5316,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+invoices,5317,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5325,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5318,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5326,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5319,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5327,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5320,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5328,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5321,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5329,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5322,RULE_ROUND_AMOUNT,Fixed lump-sum consultancy fee stated in the signed consultancy agreement
+payments,5330,RULE_ROUND_AMOUNT,Payment of a fixed lump-sum fee as per agreement
+invoices,5323,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (labour) and same value as invoice 3916, outside the 15-day window"
+invoices,5324,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (labour) and same value as invoice 3162, outside the 15-day window"
+invoices,5325,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (materials) and same value as invoice 2676, outside the 15-day window"
+invoices,5326,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (materials) and same value as invoice 2673, outside the 15-day window"
+invoices,5327,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (labour) and same value as invoice 1748, outside the 15-day window"
+invoices,5328,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (labour) and same value as invoice 3956, outside the 15-day window"
+invoices,5329,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (equipment) and same value as invoice 2414, outside the 15-day window"
+invoices,5330,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (labour) and same value as invoice 3443, outside the 15-day window"
+invoices,5331,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (equipment) and same value as invoice 3759, outside the 15-day window"
+invoices,5332,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (services) and same value as invoice 2484, outside the 15-day window"
+invoices,5333,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (materials) and same value as invoice 4737, outside the 15-day window"
+invoices,5334,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (labour) and same value as invoice 3900, outside the 15-day window"
+invoices,5335,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (consultancy) and same value as invoice 1842, outside the 15-day window"
+invoices,5336,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (materials) and same value as invoice 4022, outside the 15-day window"
+invoices,5337,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (materials) and same value as invoice 3963, outside the 15-day window"
+invoices,5338,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (services) and same value as invoice 4792, outside the 15-day window"
+invoices,5339,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (consultancy) and same value as invoice 4396, outside the 15-day window"
+invoices,5340,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (services) and same value as invoice 1989, outside the 15-day window"
+invoices,5341,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (services) and same value as invoice 2730, outside the 15-day window"
+invoices,5342,DUP_AMOUNT_VENDOR_WINDOW,"Repeat order with different items (materials) and same value as invoice 2168, outside the 15-day window"
+payments,44,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,52,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,53,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,63,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,96,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,111,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,112,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,183,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,255,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,288,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,295,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,301,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,330,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,356,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,425,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,474,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,539,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,540,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,598,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,610,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,619,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,653,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,719,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,746,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,791,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,836,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,870,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,931,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,960,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,988,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1018,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1021,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1046,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1047,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1048,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1124,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1144,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1156,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1186,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+payments,1189,RULE_CASH_LARGE,"Small cash payment below Rs 20,000, within the cash limit"
+invoices,5204,DUP_EXACT_INVOICE,Same invoice number as invoice 2725 but issued by a different contractor
+invoices,3722,DUP_EXACT_INVOICE,Same invoice number as invoice 2926 but issued by a different contractor
+invoices,3724,DUP_EXACT_INVOICE,Same invoice number as invoice 2978 but issued by a different contractor
+invoices,3914,DUP_EXACT_INVOICE,Same invoice number as invoice 3742 but issued by a different contractor
+invoices,5040,DUP_EXACT_INVOICE,Same invoice number as invoice 4682 but issued by a different contractor
+invoices,3891,DUP_EXACT_INVOICE,Same invoice number as invoice 2253 but issued by a different contractor
+invoices,2655,DUP_EXACT_INVOICE,Same invoice number as invoice 1926 but issued by a different contractor
+invoices,2758,DUP_EXACT_INVOICE,Same invoice number as invoice 2670 but issued by a different contractor
+invoices,3262,DUP_EXACT_INVOICE,Same invoice number as invoice 2676 but issued by a different contractor
+invoices,4433,DUP_EXACT_INVOICE,Same invoice number as invoice 3807 but issued by a different contractor
+invoices,3811,DUP_EXACT_INVOICE,Same invoice number as invoice 3769 but issued by a different contractor
+invoices,3789,DUP_EXACT_INVOICE,Same invoice number as invoice 2713 but issued by a different contractor
+invoices,5196,DUP_EXACT_INVOICE,Same invoice number as invoice 2723 but issued by a different contractor
+invoices,5224,DUP_EXACT_INVOICE,Same invoice number as invoice 4459 but issued by a different contractor
+invoices,5233,DUP_EXACT_INVOICE,Same invoice number as invoice 4463 but issued by a different contractor
+invoices,5235,DUP_EXACT_INVOICE,Same invoice number as invoice 2099 but issued by a different contractor
+invoices,4491,DUP_EXACT_INVOICE,Same invoice number as invoice 4193 but issued by a different contractor
+invoices,3899,DUP_EXACT_INVOICE,Same invoice number as invoice 2107 but issued by a different contractor
+invoices,3906,DUP_EXACT_INVOICE,Same invoice number as invoice 2757 but issued by a different contractor
+invoices,2760,DUP_EXACT_INVOICE,Same invoice number as invoice 2125 but issued by a different contractor
+invoices,2174,DUP_EXACT_INVOICE,Same invoice number as invoice 1935 but issued by a different contractor
+invoices,2828,DUP_EXACT_INVOICE,Same invoice number as invoice 2198 but issued by a different contractor
+invoices,2831,DUP_EXACT_INVOICE,Same invoice number as invoice 1945 but issued by a different contractor
+invoices,2207,DUP_EXACT_INVOICE,Same invoice number as invoice 1948 but issued by a different contractor
+invoices,2228,DUP_EXACT_INVOICE,Same invoice number as invoice 1959 but issued by a different contractor
+invoices,4817,DUP_EXACT_INVOICE,Same invoice number as invoice 2860 but issued by a different contractor
+invoices,4891,DUP_EXACT_INVOICE,Same invoice number as invoice 3931 but issued by a different contractor
+invoices,4943,DUP_EXACT_INVOICE,Same invoice number as invoice 3076 but issued by a different contractor
+invoices,4959,DUP_EXACT_INVOICE,Same invoice number as invoice 2551 but issued by a different contractor
+invoices,4974,DUP_EXACT_INVOICE,Same invoice number as invoice 3229 but issued by a different contractor
+invoices,4666,DUP_EXACT_INVOICE,Same invoice number as invoice 3750 but issued by a different contractor
+invoices,4449,DUP_EXACT_INVOICE,Same invoice number as invoice 3717 but issued by a different contractor
+invoices,4723,DUP_EXACT_INVOICE,Same invoice number as invoice 3725 but issued by a different contractor
+invoices,2753,DUP_EXACT_INVOICE,Same invoice number as invoice 2156 but issued by a different contractor
+invoices,3477,DUP_EXACT_INVOICE,Same invoice number as invoice 1967 but issued by a different contractor
+invoices,3977,DUP_EXACT_INVOICE,Same invoice number as invoice 3633 but issued by a different contractor
+invoices,3858,DUP_EXACT_INVOICE,Same invoice number as invoice 2842 but issued by a different contractor
+invoices,3999,DUP_EXACT_INVOICE,Same invoice number as invoice 2095 but issued by a different contractor
+invoices,3729,DUP_EXACT_INVOICE,Same invoice number as invoice 2981 but issued by a different contractor
+invoices,5006,DUP_EXACT_INVOICE,Same invoice number as invoice 4360 but issued by a different contractor
+invoices,5046,DUP_EXACT_INVOICE,Same invoice number as invoice 4700 but issued by a different contractor
+invoices,5065,DUP_EXACT_INVOICE,Same invoice number as invoice 5049 but issued by a different contractor
+invoices,2167,DUP_EXACT_INVOICE,Same invoice number as invoice 1766 but issued by a different contractor
+invoices,3185,DUP_EXACT_INVOICE,Same invoice number as invoice 1656 but issued by a different contractor
+invoices,4057,DUP_EXACT_INVOICE,Same invoice number as invoice 2615 but issued by a different contractor
+invoices,5120,DUP_EXACT_INVOICE,Same invoice number as invoice 2618 but issued by a different contractor
+invoices,2295,DUP_EXACT_INVOICE,Same invoice number as invoice 1842 but issued by a different contractor
+invoices,2650,DUP_EXACT_INVOICE,Same invoice number as invoice 2425 but issued by a different contractor
+invoices,2578,DUP_EXACT_INVOICE,Same invoice number as invoice 1748 but issued by a different contractor
+invoices,3429,DUP_EXACT_INVOICE,Same invoice number as invoice 1808 but issued by a different contractor
+invoices,3766,DUP_EXACT_INVOICE,Same invoice number as invoice 2680 but issued by a different contractor
+invoices,3836,DUP_EXACT_INVOICE,Same invoice number as invoice 3542 but issued by a different contractor
+invoices,4011,DUP_EXACT_INVOICE,Same invoice number as invoice 3923 but issued by a different contractor
+invoices,4029,DUP_EXACT_INVOICE,Same invoice number as invoice 3958 but issued by a different contractor
+invoices,5117,DUP_EXACT_INVOICE,Same invoice number as invoice 2103 but issued by a different contractor
+invoices,2782,DUP_EXACT_INVOICE,Same invoice number as invoice 2138 but issued by a different contractor
+invoices,2093,DUP_EXACT_INVOICE,Same invoice number as invoice 1731 but issued by a different contractor
+invoices,2807,DUP_EXACT_INVOICE,Same invoice number as invoice 1936 but issued by a different contractor
+invoices,3947,DUP_EXACT_INVOICE,Same invoice number as invoice 2205 but issued by a different contractor
+invoices,3973,DUP_EXACT_INVOICE,Same invoice number as invoice 2212 but issued by a different contractor
