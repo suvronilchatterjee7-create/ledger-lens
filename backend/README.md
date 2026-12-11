@@ -4,27 +4,47 @@ The detection engine from the master prompt §4, built on the synthetic *Kalinga
 
 **Result on the dataset's answer key:** 474 of 515 labelled irregularities found (recall 92.0%), every one of 513 flags on a labelled record (precision 100%), 0 of 271 legitimate look-alikes flagged, 99.1% of bands as expected. Full table: [../docs/METRICS.md](../docs/METRICS.md). Choices and trade-offs: [../docs/DECISIONS.md](../docs/DECISIONS.md).
 
-## Setup (Windows)
+## Quick start
 
-Use a short venv path: scikit-learn's DLLs fail to load from very long folders.
-
-```powershell
-py -3.11 -m venv C:\Users\User\ledger-lens-venv
-C:\Users\User\ledger-lens-venv\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-## Run
+Needs Python 3.11 or newer. The scripts create a virtual environment, install `requirements.txt`, run the engine and start the API on http://127.0.0.1:8000 (interactive docs at `/docs`).
 
 ```powershell
-# engine once, store flags in data\ledger_lens.db, write docs\METRICS.md
-C:\Users\User\ledger-lens-venv\Scripts\python.exe -m app.services.engine.pipeline --evaluate
-
-# API on http://127.0.0.1:8000  (interactive docs at /docs)
-C:\Users\User\ledger-lens-venv\Scripts\python.exe -m uvicorn app.main:app --port 8000
-
-# tests (unit fixtures, full-dataset quality, API workflow)
-C:\Users\User\ledger-lens-venv\Scripts\python.exe -m pytest -q -p no:warnings
+cd backend
+.\run.ps1            # Windows: set up, run the engine, start the API
+.\run.ps1 engine     # run the engine once and refresh docs\METRICS.md
+.\run.ps1 test       # run the tests
 ```
+
+```bash
+cd backend
+./run.sh             # macOS / Linux (same options: engine, test)
+```
+
+On Windows the environment goes in `%USERPROFILE%\ledger-lens-venv` (override with `LL_VENV`): scikit-learn's DLLs fail to load from very long folder paths.
+
+### Manual commands
+
+```
+python -m app.services.engine.pipeline --evaluate    # engine once; flags in data/ledger_lens.db; writes docs/METRICS.md
+python -m uvicorn app.main:app --port 8000           # API
+python -m pytest -q -p no:warnings                   # tests
+```
+
+### Settings (environment variables)
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `LL_DATA_DIR` | `data/raw` | Folder of dataset CSVs to screen |
+| `LL_LABELS_DIR` | `data/labels` | Answer key used only by evaluation |
+| `LL_DB_URL` | `sqlite:///data/ledger_lens.db` | Database (any SQLAlchemy URL, e.g. Postgres) |
+| `LL_RULES_PATH` | `config/rules.yaml` | Thresholds and weights |
+| `LL_CORS_ORIGINS` | localhost:8090 and the published site | Allowed browser origins |
+| `EXPLAIN_MODE` | `template` | `llm` to rewrite explanations with a local model |
+| `OLLAMA_URL`, `OLLAMA_MODEL` | unset, `qwen2.5:7b` | Local model for `EXPLAIN_MODE=llm` |
+
+### Dataset
+
+`data/raw/` (37 tables), `data/labels/` (answer key, never read by detectors) and `data/upload_samples/` (clean and deliberately dirty upload files) come from the synthetic dataset described in [data/DATASET_README.md](data/DATASET_README.md). `data/generate_dataset.py` regenerates it byte-for-byte (seed 42).
 
 ## How it works
 

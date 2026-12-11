@@ -1,74 +1,68 @@
 # Ledger Lens
 
-**AI-powered public fund misuse and financial irregularity detection: website and interactive prototype.**
+**Explainable screening of public-fund records for possible irregularities: detection engine, API and website.**
 Built for **Techkathon 2026 · Anti-Corruption Innovation Challenge · Problem Statement 01** (Society of Computer Science and Engineering with NSS, C.V. Raman Global University).
 
-Ledger Lens reads budgets, invoices and payments, finds possible duplicates and unusual spending, and explains every flag so an authorised official can review it. **A flag is a reason to check, never proof.** All data in this repository is synthetic.
+Ledger Lens reads budgets, tenders, sanctions, bills, invoices and payments, finds possible duplicates, rule breaches, budget gaps and unusual spending, scores each record with the reasons behind it, and explains every flag so an authorised official can review it. **A flag is a reason to check, never proof.** All data in this repository is synthetic.
 
 ![Ledger Lens home page](docs/screenshots/ledger-lens-colour-full.jpg)
+
+## Quick start
+
+| I want to… | Do this |
+|---|---|
+| Run the detection engine and its API | `cd backend` then `.\run.ps1` (Windows) or `./run.sh` (macOS/Linux). Needs Python 3.11+. API at http://127.0.0.1:8000, docs at `/docs`. |
+| Run the tests | `cd backend` then `.\run.ps1 test` or `./run.sh test` |
+| See the engine's accuracy | [docs/METRICS.md](docs/METRICS.md) (refresh with `.\run.ps1 engine`) |
+| Open the website offline | `python -X utf8 tools/serve_local.py 8090`, then http://localhost:8090 (no packages needed) |
+| See the live website | https://tame-diversity-123377.framer.app |
+
+## Results on the synthetic dataset
+
+| Measure | Result |
+|---|---|
+| Records screened | 64,634 across 37 tables, about 5 seconds |
+| Irregularity types covered | 51 (payment, budget, procurement, billing) |
+| Planted irregularities found | 474 of 515 (recall 92.0%) |
+| Flags that are planted irregularities | 513 of 513 (precision 100%) |
+| Legitimate look-alikes flagged | 0 of 271 |
+| Risk band matches the answer key | 99.1% |
+
+The 41 misses are mostly large amounts that this dataset's normal orders cannot be told apart from; see [docs/DECISIONS.md](docs/DECISIONS.md) #13.
 
 ## What is in this repository
 
 | Path | What it is |
 |---|---|
-| `site-local/` | A complete local copy of the published website (HTML, scripts, fonts, 4K hero video), ready to serve offline. |
+| `backend/` | **Detection engine** (Python, pandas, scikit-learn), SQLite storage, FastAPI, tests, the synthetic dataset and its answer key. See [backend/README.md](backend/README.md). |
+| `site-local/` | A complete local copy of the published website (HTML, scripts, fonts, 4K hero video). |
 | `tools/` | `mirror_site.py` downloads the published Framer site into `site-local/`; `serve_local.py` serves it on localhost. |
-| `framer-components/` | Source of the two React code components used on the page: the **Try it** demo engine and the interactive **review card**. |
-| `media/` | The 1080p hero video (the 4K version is in `site-local/_ext/framerusercontent.com/assets/`). |
-| `docs/` | Problem analysis, design system, demo engine, video prompts, AI-tools disclosure, the master build prompt, and screenshots. |
+| `framer-components/` | Source of the website's two React code components: the **Try it** demo and the interactive **review card**. |
+| `media/` | The 1080p hero video. |
+| `docs/` | Architecture, decisions, metrics, problem analysis, design system, demo, video prompts, AI-tools disclosure, the master build prompt, screenshots. |
+| `PROGRESS.md` | What has been built, how it was verified, known gaps. |
 
-## Run it locally
+## How the 7 required components map to the project
 
-Requires Python 3.10+ (no packages needed).
-
-```powershell
-python -X utf8 tools\serve_local.py 8090
-```
-
-Open http://localhost:8090. To refresh the copy after re-publishing in Framer:
-
-```powershell
-python -X utf8 tools\mirror_site.py
-```
-
-## What the website does
-
-- **Full-screen 4K hero video** of a frosted-glass "engine tower", pinned while three text cards scroll in one at a time, then a white content panel slides over it (scroll story inspired by large corporate sites).
-- **Flowing green ribbons** down both sides of the page that drift in opposite directions as you scroll.
-- **How it works**: the five engine steps (ingest and validate → duplicates → anomalies → score with reasons → review and report).
-- **Dashboard**: sanctioned / released / spent KPIs, cumulative spend line chart, flags per month, spend against physical progress by department, and flag types.
-- **Explainable review card** (working): score ring and reasons, field-by-field duplicate comparison, **assign to a named official** (fictional officers with their posts), add notes, escalate, close as valid concern or false positive with a mandatory note, and an activity log of every action.
-- **Try it demo** (working, runs in the browser): load synthetic invoices or a messy file, upload a CSV, add a test invoice, run the checks, see scored flags with reasons and plain-English explanations, export flags to CSV. See [docs/DEMO_ENGINE.md](docs/DEMO_ENGINE.md).
-- Working navigation (smooth scroll to sections), hover lifts, staggered entrances and scroll-linked drift.
-
-| | |
+| Required component | Where it is |
 |---|---|
-| ![Video only](docs/screenshots/story-1-video-only.jpg) | ![First card](docs/screenshots/story-2-first-card.jpg) |
-| ![Demo](docs/screenshots/demo-run-checks.jpg) | ![Review card](docs/screenshots/review-card-closed.jpg) |
+| 1. Data ingestion and validation | Engine loads and types 37 tables; website *Try it* validates uploads row by row (sample clean and dirty files in `backend/data/upload_samples/`) |
+| 2. Duplicate-record screening | `backend/app/services/engine/duplicates.py`: exact, near-identical, same-amount, cross-project invoices; reused payment references; over-paid invoices |
+| 3. Anomaly detection | `rules.py`, `procurement.py`, `billing.py` (40+ rule checks) and `anomaly.py` (robust z-score, contractor spikes, Benford's law, Isolation Forest with named top features) |
+| 4. Budget and expenditure analysis | `rules.py` budget checks (releases, spending, sanction, idle funds, progress gap, reported vs actual, year-end surge); website dashboard section |
+| 5. Risk scoring with explanations | `scoring.py` (saturating score, bands, % per reason) and `explain.py` (plain English, ends with the disclaimer) |
+| 6. Alerts and review workflow | API: assign, comment, status changes with valid transitions and a mandatory closing note, append-only audit log; website review card |
+| 7. Dashboard and reports | Website dashboard; API `/api/stats` and `/api/flags` (filter, paginate); CSV export in the demo |
 
-## How the 7 required components map to the prototype
+## Architecture
 
-| Required component | Where it is shown |
-|---|---|
-| 1. Data ingestion and validation | Try it → *Load a messy file* / *Upload CSV*: required fields, dates, amounts, in-file duplicates, per-row errors |
-| 2. Duplicate-record screening | Engine rules `DUP_EXACT_INVOICE`, `DUP_FUZZY_INVOICE`, `DUP_AMOUNT_VENDOR_WINDOW`; review card comparison |
-| 3. Anomaly detection | Robust z-score per category, vendor spike (browser demo); Isolation Forest planned in the backend engine |
-| 4. Budget and expenditure analysis | Dashboard section: sanctioned / released / spent, spend vs physical progress by department |
-| 5. Risk scoring with explanations | Score = 100 × (1 − e^(−Σ weight × strength ÷ 60)), bands, % contribution per reason, explanation text |
-| 6. Alerts and review workflow | Review card: assign, annotate, escalate, close (valid / false positive), activity log |
-| 7. Dashboard and reports | Dashboard section; *Export CSV* of flags |
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## Live and source links
+## Status and limitations
 
-- Published site: https://tame-diversity-123377.framer.app
-- Design source: Framer project *Ledger Lens* (owner's workspace)
-
-## Status and honest limitations
-
-- This is the **website and front-end prototype**. The full FastAPI + scikit-learn engine described in [docs/MASTER_PROMPT.md](docs/MASTER_PROMPT.md) is not built yet; the browser demo implements a subset of its rules so the experience works today.
-- The page has a **desktop layout only** (1200 px and wider).
-- The hero video was generated with Google Flow at 640×360 and **upscaled** to 1080p and 4K (denoise, Lanczos scaling, sharpening). It is sharper, but it cannot contain detail the original never had. See the comparison images in `docs/screenshots/`.
-- All vendors, invoices, officials and figures are **synthetic / fictional**.
-- `site-local/` contains Framer's runtime scripts as served by the published site.
-
-See [docs/](docs) for everything else.
+- Built: the detection engine (master prompt Phase 4), its storage and a minimal API, the website and offline copy.
+- Not built yet: uploads into the database, login and roles, a React review app, PDF/Excel reports, the public transparency portal, the natural-language assistant, notebooks (master prompt phases 1–3 and 5–10). The website's *Try it* demo runs a smaller rule set in the browser and does not call the API yet.
+- The website has a desktop layout only (1200 px and wider).
+- The hero video was generated with Google Flow at 640×360 and upscaled to 1080p and 4K; it is sharper but has no detail the original lacked.
+- Thresholds are illustrative and need calibration on real departmental data. Every flag is an indicator for human review.
+- All vendors, invoices, officials and figures are synthetic or fictional. `site-local/` contains Framer's runtime scripts as served by the published site.

@@ -4,3 +4,4 @@ __pycache__/
 Thumbs.db
 backend/data/*.db
 .pytest_cache/
+backend/.venv/
