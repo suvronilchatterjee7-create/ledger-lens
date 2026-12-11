@@ -1,0 +1,41 @@
+id,code,description,department_id
+1,4700-03-800-3164-30,Capital outlay on water resources works - object head 1,1
+2,4701-03-101-6500-14,Capital outlay on water resources works - object head 2,1
+3,4711-03-190-1155-52,Capital outlay on water resources works - object head 3,1
+4,4700-02-190-3545-52,Capital outlay on water resources works - object head 4,1
+5,4701-03-789-8209-83,Capital outlay on water resources works - object head 5,1
+6,4711-03-101-7728-80,Capital outlay on water resources works - object head 6,1
+7,4700-04-800-5104-67,Capital outlay on water resources works - object head 7,1
+8,5054-01-190-7934-66,Capital outlay on works works - object head 1,2
+9,4059-02-796-4914-69,Capital outlay on works works - object head 2,2
+10,5054-04-101-9369-96,Capital outlay on works works - object head 3,2
+11,4059-03-796-6391-48,Capital outlay on works works - object head 4,2
+12,5054-03-190-4323-55,Capital outlay on works works - object head 5,2
+13,4059-01-101-5408-51,Capital outlay on works works - object head 6,2
+14,5054-03-796-6381-77,Capital outlay on works works - object head 7,2
+15,4515-02-789-4481-27,Capital outlay on rural development works - object head 1,3
+16,5054-02-101-2020-77,Capital outlay on rural development works - object head 2,3
+17,4515-01-190-7591-34,Capital outlay on rural development works - object head 3,3
+18,5054-03-789-1897-96,Capital outlay on rural development works - object head 4,3
+19,4515-04-789-3544-27,Capital outlay on rural development works - object head 5,3
+20,5054-02-796-3952-57,Capital outlay on rural development works - object head 6,3
+21,4515-01-190-7548-78,Capital outlay on rural development works - object head 7,3
+22,4210-01-101-8526-25,Capital outlay on health & family welfare works - object head 1,4
+23,4211-04-796-8088-53,Capital outlay on health & family welfare works - object head 2,4
+24,4210-04-789-4501-34,Capital outlay on health & family welfare works - object head 3,4
+25,4211-01-796-4441-21,Capital outlay on health & family welfare works - object head 4,4
+26,4210-03-800-8463-73,Capital outlay on health & family welfare works - object head 5,4
+27,4211-01-789-4805-53,Capital outlay on health & family welfare works - object head 6,4
+28,4210-01-101-6234-77,Capital outlay on health & family welfare works - object head 7,4
+29,4202-01-190-2854-50,Capital outlay on school & mass education works - object head 1,5
+30,4203-02-190-3491-31,Capital outlay on school & mass education works - object head 2,5
+31,4202-02-796-2635-25,Capital outlay on school & mass education works - object head 3,5
+32,4203-01-800-4090-45,Capital outlay on school & mass education works - object head 4,5
+33,4202-03-796-9189-77,Capital outlay on school & mass education works - object head 5,5
+34,4203-01-796-2651-34,Capital outlay on school & mass education works - object head 6,5
+35,4217-02-789-1129-49,Capital outlay on housing & urban development works - object head 1,6
+36,4215-03-796-8744-43,Capital outlay on housing & urban development works - object head 2,6
+37,4217-04-796-5854-78,Capital outlay on housing & urban development works - object head 3,6
+38,4215-01-190-4284-54,Capital outlay on housing & urban development works - object head 4,6
+39,4217-03-101-1213-88,Capital outlay on housing & urban development works - object head 5,6
+40,4215-03-190-5243-65,Capital outlay on housing & urban development works - object head 6,6

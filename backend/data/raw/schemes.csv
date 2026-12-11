@@ -1,0 +1,21 @@
+id,code,name,department_id,funding_type,central_share_pct
+1,KP-WR-SCH-01,Kalinga Pradesh Irrigation Modernisation Mission (synthetic),1,Externally Aided,0.00
+2,KP-WR-SCH-02,Kalinga Pradesh Flood Protection Programme (synthetic),1,State Plan,0.00
+3,KP-WR-SCH-03,Kalinga Pradesh Lift Irrigation Expansion Scheme (synthetic),1,Centrally Sponsored,75.00
+4,KP-WR-SCH-04,Kalinga Pradesh Canal Lining Initiative (synthetic),1,Centrally Sponsored,60.00
+5,KP-WD-SCH-01,Kalinga Pradesh State Highways Improvement Programme (synthetic),2,Centrally Sponsored,75.00
+6,KP-WD-SCH-02,Kalinga Pradesh Public Buildings Scheme (synthetic),2,Centrally Sponsored,75.00
+7,KP-WD-SCH-03,Kalinga Pradesh Bridges Development Fund (synthetic),2,State Plan,0.00
+8,KP-RD-SCH-01,Kalinga Pradesh Rural Connectivity Programme (synthetic),3,Centrally Sponsored,75.00
+9,KP-RD-SCH-02,Kalinga Pradesh Rural Bridges Scheme (synthetic),3,Externally Aided,0.00
+10,KP-RD-SCH-03,Kalinga Pradesh Village Infrastructure Fund (synthetic),3,Centrally Sponsored,60.00
+11,KP-HFW-SCH-01,Kalinga Pradesh Hospital Infrastructure Mission (synthetic),4,Centrally Sponsored,60.00
+12,KP-HFW-SCH-02,Kalinga Pradesh Primary Health Buildings Scheme (synthetic),4,Externally Aided,0.00
+13,KP-HFW-SCH-03,Kalinga Pradesh Medical Education Infrastructure Fund (synthetic),4,State Plan,0.00
+14,KP-SME-SCH-01,Kalinga Pradesh Model Schools Programme (synthetic),5,Centrally Sponsored,60.00
+15,KP-SME-SCH-02,Kalinga Pradesh School Buildings Upgradation Scheme (synthetic),5,Centrally Sponsored,75.00
+16,KP-SME-SCH-03,Kalinga Pradesh Hostel Infrastructure Scheme (synthetic),5,Centrally Sponsored,60.00
+17,KP-HUD-SCH-01,Kalinga Pradesh Urban Water Supply Mission (synthetic),6,Externally Aided,0.00
+18,KP-HUD-SCH-02,Kalinga Pradesh Urban Drainage Programme (synthetic),6,Centrally Sponsored,60.00
+19,KP-HUD-SCH-03,Kalinga Pradesh Affordable Housing Scheme (synthetic),6,Externally Aided,0.00
+20,KP-HUD-SCH-04,Kalinga Pradesh Smart Streets Initiative (synthetic),6,State Plan,0.00

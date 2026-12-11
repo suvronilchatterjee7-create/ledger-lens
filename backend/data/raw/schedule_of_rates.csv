@@ -1,0 +1,1843 @@
+id,item_code,description,unit,category,fiscal_year,district_id,rate
+1,STL-01,Supply of structural steel - ISMB sections,MT,mechanical,2024-25,,88052.50
+2,STL-01,Supply of structural steel - ISMB sections,MT,mechanical,2025-26,,92651.66
+3,STL-01,Supply of structural steel - ISMB sections,MT,mechanical,2026-27,,98651.47
+4,STL-01H,Supply of structural steel - ISMB sections (hilly/remote area),MT,mechanical,2024-25,,98618.80
+5,STL-01H,Supply of structural steel - ISMB sections (hilly/remote area),MT,mechanical,2025-26,,105561.44
+6,STL-01H,Supply of structural steel - ISMB sections (hilly/remote area),MT,mechanical,2026-27,,110325.61
+7,STL-02,Supply of structural steel - ISMC sections,MT,mechanical,2024-25,,88692.68
+8,STL-02,Supply of structural steel - ISMC sections,MT,mechanical,2025-26,,95010.57
+9,STL-02,Supply of structural steel - ISMC sections,MT,mechanical,2026-27,,102377.74
+10,STL-02H,Supply of structural steel - ISMC sections (hilly/remote area),MT,mechanical,2024-25,,99335.80
+11,STL-02H,Supply of structural steel - ISMC sections (hilly/remote area),MT,mechanical,2025-26,,106203.38
+12,STL-02H,Supply of structural steel - ISMC sections (hilly/remote area),MT,mechanical,2026-27,,112325.89
+13,STL-03,Supply of structural steel - ISA angles,MT,mechanical,2024-25,,84709.35
+14,STL-03,Supply of structural steel - ISA angles,MT,mechanical,2025-26,,91068.24
+15,STL-03,Supply of structural steel - ISA angles,MT,mechanical,2026-27,,96632.35
+16,STL-03H,Supply of structural steel - ISA angles (hilly/remote area),MT,mechanical,2024-25,,94874.47
+17,STL-03H,Supply of structural steel - ISA angles (hilly/remote area),MT,mechanical,2025-26,,101495.84
+18,STL-03H,Supply of structural steel - ISA angles (hilly/remote area),MT,mechanical,2026-27,,108886.79
+19,STL-04,Supply of structural steel - plates 10-20 mm,MT,mechanical,2024-25,,73471.67
+20,STL-04,Supply of structural steel - plates 10-20 mm,MT,mechanical,2025-26,,78612.78
+21,STL-04,Supply of structural steel - plates 10-20 mm,MT,mechanical,2026-27,,82662.46
+22,STL-04H,Supply of structural steel - plates 10-20 mm (hilly/remote area),MT,mechanical,2024-25,,82288.27
+23,STL-04H,Supply of structural steel - plates 10-20 mm (hilly/remote area),MT,mechanical,2025-26,,85967.68
+24,STL-04H,Supply of structural steel - plates 10-20 mm (hilly/remote area),MT,mechanical,2026-27,,90225.97
+25,STL-05,Supply of structural steel - plates 25-40 mm,MT,mechanical,2024-25,,60559.24
+26,STL-05,Supply of structural steel - plates 25-40 mm,MT,mechanical,2025-26,,64199.75
+27,STL-05,Supply of structural steel - plates 25-40 mm,MT,mechanical,2026-27,,68065.29
+28,STL-05H,Supply of structural steel - plates 25-40 mm (hilly/remote area),MT,mechanical,2024-25,,67826.34
+29,STL-05H,Supply of structural steel - plates 25-40 mm (hilly/remote area),MT,mechanical,2025-26,,72120.14
+30,STL-05H,Supply of structural steel - plates 25-40 mm (hilly/remote area),MT,mechanical,2026-27,,76144.74
+31,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,,58337.39
+32,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,,62507.09
+33,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,,67290.52
+34,STL-06H,Supply of structural steel - hollow sections (hilly/remote area),MT,mechanical,2024-25,,65337.88
+35,STL-06H,Supply of structural steel - hollow sections (hilly/remote area),MT,mechanical,2025-26,,68596.21
+36,STL-06H,Supply of structural steel - hollow sections (hilly/remote area),MT,mechanical,2026-27,,73360.97
+37,STL-07,Supply of structural steel - chequered plates,MT,mechanical,2024-25,,74024.82
+38,STL-07,Supply of structural steel - chequered plates,MT,mechanical,2025-26,,78993.28
+39,STL-07,Supply of structural steel - chequered plates,MT,mechanical,2026-27,,83805.84
+40,STL-07H,Supply of structural steel - chequered plates (hilly/remote area),MT,mechanical,2024-25,,82907.80
+41,STL-07H,Supply of structural steel - chequered plates (hilly/remote area),MT,mechanical,2025-26,,86849.34
+42,STL-07H,Supply of structural steel - chequered plates (hilly/remote area),MT,mechanical,2026-27,,93085.93
+43,STL-08,Supply of structural steel - HT steel,MT,mechanical,2024-25,,74606.69
+44,STL-08,Supply of structural steel - HT steel,MT,mechanical,2025-26,,80457.73
+45,STL-08,Supply of structural steel - HT steel,MT,mechanical,2026-27,,85999.13
+46,STL-08H,Supply of structural steel - HT steel (hilly/remote area),MT,mechanical,2024-25,,83559.50
+47,STL-08H,Supply of structural steel - HT steel (hilly/remote area),MT,mechanical,2025-26,,89969.71
+48,STL-08H,Supply of structural steel - HT steel (hilly/remote area),MT,mechanical,2026-27,,97110.38
+49,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,,20546.78
+50,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,,21657.99
+51,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,,23077.22
+52,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,,23012.40
+53,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,,24369.15
+54,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,,26305.64
+55,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,,22114.63
+56,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,,23082.20
+57,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,,24386.23
+58,FAB-02H,Fabrication & machining of steel structures - medium structures (hilly/remote area),MT,mechanical,2024-25,,24768.39
+59,FAB-02H,Fabrication & machining of steel structures - medium structures (hilly/remote area),MT,mechanical,2025-26,,26626.55
+60,FAB-02H,Fabrication & machining of steel structures - medium structures (hilly/remote area),MT,mechanical,2026-27,,27994.14
+61,FAB-03,Fabrication & machining of steel structures - heavy structures,MT,mechanical,2024-25,,21958.59
+62,FAB-03,Fabrication & machining of steel structures - heavy structures,MT,mechanical,2025-26,,23528.88
+63,FAB-03,Fabrication & machining of steel structures - heavy structures,MT,mechanical,2026-27,,24830.30
+64,FAB-03H,Fabrication & machining of steel structures - heavy structures (hilly/remote area),MT,mechanical,2024-25,,24593.62
+65,FAB-03H,Fabrication & machining of steel structures - heavy structures (hilly/remote area),MT,mechanical,2025-26,,26541.41
+66,FAB-03H,Fabrication & machining of steel structures - heavy structures (hilly/remote area),MT,mechanical,2026-27,,28541.07
+67,FAB-04,Fabrication & machining of steel structures - vertical lift gates,MT,mechanical,2024-25,,24731.98
+68,FAB-04,Fabrication & machining of steel structures - vertical lift gates,MT,mechanical,2025-26,,26019.35
+69,FAB-04,Fabrication & machining of steel structures - vertical lift gates,MT,mechanical,2026-27,,27861.72
+70,FAB-04H,Fabrication & machining of steel structures - vertical lift gates (hilly/remote area),MT,mechanical,2024-25,,27699.81
+71,FAB-04H,Fabrication & machining of steel structures - vertical lift gates (hilly/remote area),MT,mechanical,2025-26,,29181.04
+72,FAB-04H,Fabrication & machining of steel structures - vertical lift gates (hilly/remote area),MT,mechanical,2026-27,,31056.06
+73,FAB-05,Fabrication & machining of steel structures - trash racks,MT,mechanical,2024-25,,17634.41
+74,FAB-05,Fabrication & machining of steel structures - trash racks,MT,mechanical,2025-26,,18804.26
+75,FAB-05,Fabrication & machining of steel structures - trash racks,MT,mechanical,2026-27,,20180.43
+76,FAB-05H,Fabrication & machining of steel structures - trash racks (hilly/remote area),MT,mechanical,2024-25,,19750.54
+77,FAB-05H,Fabrication & machining of steel structures - trash racks (hilly/remote area),MT,mechanical,2025-26,,20559.87
+78,FAB-05H,Fabrication & machining of steel structures - trash racks (hilly/remote area),MT,mechanical,2026-27,,21563.33
+79,FAB-06,Fabrication & machining of steel structures - hoist bridges,MT,mechanical,2024-25,,18770.48
+80,FAB-06,Fabrication & machining of steel structures - hoist bridges,MT,mechanical,2025-26,,20055.82
+81,FAB-06,Fabrication & machining of steel structures - hoist bridges,MT,mechanical,2026-27,,21310.13
+82,FAB-06H,Fabrication & machining of steel structures - hoist bridges (hilly/remote area),MT,mechanical,2024-25,,21022.94
+83,FAB-06H,Fabrication & machining of steel structures - hoist bridges (hilly/remote area),MT,mechanical,2025-26,,22280.62
+84,FAB-06H,Fabrication & machining of steel structures - hoist bridges (hilly/remote area),MT,mechanical,2026-27,,23221.05
+85,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,,24306.80
+86,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,,25617.69
+87,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,,27528.87
+88,FAB-07H,Fabrication & machining of steel structures - penstock liners (hilly/remote area),MT,mechanical,2024-25,,27223.61
+89,FAB-07H,Fabrication & machining of steel structures - penstock liners (hilly/remote area),MT,mechanical,2025-26,,28346.20
+90,FAB-07H,Fabrication & machining of steel structures - penstock liners (hilly/remote area),MT,mechanical,2026-27,,29929.55
+91,FAB-08,Fabrication & machining of steel structures - miscellaneous,MT,mechanical,2024-25,,24841.41
+92,FAB-08,Fabrication & machining of steel structures - miscellaneous,MT,mechanical,2025-26,,26774.22
+93,FAB-08,Fabrication & machining of steel structures - miscellaneous,MT,mechanical,2026-27,,27899.68
+94,FAB-08H,Fabrication & machining of steel structures - miscellaneous (hilly/remote area),MT,mechanical,2024-25,,27822.38
+95,FAB-08H,Fabrication & machining of steel structures - miscellaneous (hilly/remote area),MT,mechanical,2025-26,,29769.62
+96,FAB-08H,Fabrication & machining of steel structures - miscellaneous (hilly/remote area),MT,mechanical,2026-27,,31267.16
+97,ERE-01,Erection of fabricated steel - up to 10 m height,MT,mechanical,2024-25,,13204.64
+98,ERE-01,Erection of fabricated steel - up to 10 m height,MT,mechanical,2025-26,,14190.55
+99,ERE-01,Erection of fabricated steel - up to 10 m height,MT,mechanical,2026-27,,15181.66
+100,ERE-01H,Erection of fabricated steel - up to 10 m height (hilly/remote area),MT,mechanical,2024-25,,14789.20
+101,ERE-01H,Erection of fabricated steel - up to 10 m height (hilly/remote area),MT,mechanical,2025-26,,15904.72
+102,ERE-01H,Erection of fabricated steel - up to 10 m height (hilly/remote area),MT,mechanical,2026-27,,16678.28
+103,ERE-02,Erection of fabricated steel - 10-20 m height,MT,mechanical,2024-25,,12607.27
+104,ERE-02,Erection of fabricated steel - 10-20 m height,MT,mechanical,2025-26,,13379.49
+105,ERE-02,Erection of fabricated steel - 10-20 m height,MT,mechanical,2026-27,,14331.71
+106,ERE-02H,Erection of fabricated steel - 10-20 m height (hilly/remote area),MT,mechanical,2024-25,,14120.14
+107,ERE-02H,Erection of fabricated steel - 10-20 m height (hilly/remote area),MT,mechanical,2025-26,,14823.72
+108,ERE-02H,Erection of fabricated steel - 10-20 m height (hilly/remote area),MT,mechanical,2026-27,,15553.49
+109,ERE-03,Erection of fabricated steel - above 20 m height,MT,mechanical,2024-25,,12690.51
+110,ERE-03,Erection of fabricated steel - above 20 m height,MT,mechanical,2025-26,,13211.92
+111,ERE-03,Erection of fabricated steel - above 20 m height,MT,mechanical,2026-27,,14246.95
+112,ERE-03H,Erection of fabricated steel - above 20 m height (hilly/remote area),MT,mechanical,2024-25,,14213.37
+113,ERE-03H,Erection of fabricated steel - above 20 m height (hilly/remote area),MT,mechanical,2025-26,,15185.57
+114,ERE-03H,Erection of fabricated steel - above 20 m height (hilly/remote area),MT,mechanical,2026-27,,16179.05
+115,ERE-04,Erection of fabricated steel - under water,MT,mechanical,2024-25,,9870.30
+116,ERE-04,Erection of fabricated steel - under water,MT,mechanical,2025-26,,10558.86
+117,ERE-04,Erection of fabricated steel - under water,MT,mechanical,2026-27,,11205.74
+118,ERE-04H,Erection of fabricated steel - under water (hilly/remote area),MT,mechanical,2024-25,,11054.74
+119,ERE-04H,Erection of fabricated steel - under water (hilly/remote area),MT,mechanical,2025-26,,11707.47
+120,ERE-04H,Erection of fabricated steel - under water (hilly/remote area),MT,mechanical,2026-27,,12386.29
+121,ERE-05,Erection of fabricated steel - gates in grooves,MT,mechanical,2024-25,,10298.14
+122,ERE-05,Erection of fabricated steel - gates in grooves,MT,mechanical,2025-26,,10973.88
+123,ERE-05,Erection of fabricated steel - gates in grooves,MT,mechanical,2026-27,,11501.30
+124,ERE-05H,Erection of fabricated steel - gates in grooves (hilly/remote area),MT,mechanical,2024-25,,11533.92
+125,ERE-05H,Erection of fabricated steel - gates in grooves (hilly/remote area),MT,mechanical,2025-26,,12404.99
+126,ERE-05H,Erection of fabricated steel - gates in grooves (hilly/remote area),MT,mechanical,2026-27,,13303.98
+127,ERE-06,Erection of fabricated steel - hoist machinery,MT,mechanical,2024-25,,9643.62
+128,ERE-06,Erection of fabricated steel - hoist machinery,MT,mechanical,2025-26,,10164.20
+129,ERE-06,Erection of fabricated steel - hoist machinery,MT,mechanical,2026-27,,10806.02
+130,ERE-06H,Erection of fabricated steel - hoist machinery (hilly/remote area),MT,mechanical,2024-25,,10800.85
+131,ERE-06H,Erection of fabricated steel - hoist machinery (hilly/remote area),MT,mechanical,2025-26,,11293.81
+132,ERE-06H,Erection of fabricated steel - hoist machinery (hilly/remote area),MT,mechanical,2026-27,,12184.83
+133,TRN-01,Transportation of materials - up to 25 km,MT,mechanical,2024-25,,1015.00
+134,TRN-01,Transportation of materials - up to 25 km,MT,mechanical,2025-26,,1092.26
+135,TRN-01,Transportation of materials - up to 25 km,MT,mechanical,2026-27,,1176.23
+136,TRN-01H,Transportation of materials - up to 25 km (hilly/remote area),MT,mechanical,2024-25,,1136.80
+137,TRN-01H,Transportation of materials - up to 25 km (hilly/remote area),MT,mechanical,2025-26,,1197.38
+138,TRN-01H,Transportation of materials - up to 25 km (hilly/remote area),MT,mechanical,2026-27,,1253.37
+139,TRN-02,Transportation of materials - 25-50 km,MT,mechanical,2024-25,,1377.50
+140,TRN-02,Transportation of materials - 25-50 km,MT,mechanical,2025-26,,1444.27
+141,TRN-02,Transportation of materials - 25-50 km,MT,mechanical,2026-27,,1507.24
+142,TRN-02H,Transportation of materials - 25-50 km (hilly/remote area),MT,mechanical,2024-25,,1542.80
+143,TRN-02H,Transportation of materials - 25-50 km (hilly/remote area),MT,mechanical,2025-26,,1611.92
+144,TRN-02H,Transportation of materials - 25-50 km (hilly/remote area),MT,mechanical,2026-27,,1681.00
+145,TRN-03,Transportation of materials - 50-100 km,MT,mechanical,2024-25,,1740.00
+146,TRN-03,Transportation of materials - 50-100 km,MT,mechanical,2025-26,,1878.49
+147,TRN-03,Transportation of materials - 50-100 km,MT,mechanical,2026-27,,1959.20
+148,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,,1948.80
+149,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,,2037.08
+150,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,,2185.97
+151,TRN-04,Transportation of materials - 100-200 km,MT,mechanical,2024-25,,2102.50
+152,TRN-04,Transportation of materials - 100-200 km,MT,mechanical,2025-26,,2235.40
+153,TRN-04,Transportation of materials - 100-200 km,MT,mechanical,2026-27,,2394.06
+154,TRN-04H,Transportation of materials - 100-200 km (hilly/remote area),MT,mechanical,2024-25,,2354.80
+155,TRN-04H,Transportation of materials - 100-200 km (hilly/remote area),MT,mechanical,2025-26,,2508.42
+156,TRN-04H,Transportation of materials - 100-200 km (hilly/remote area),MT,mechanical,2026-27,,2697.27
+157,TRN-05,Transportation of materials - beyond 200 km,MT,mechanical,2024-25,,2465.00
+158,TRN-05,Transportation of materials - beyond 200 km,MT,mechanical,2025-26,,2626.55
+159,TRN-05,Transportation of materials - beyond 200 km,MT,mechanical,2026-27,,2786.47
+160,TRN-05H,Transportation of materials - beyond 200 km (hilly/remote area),MT,mechanical,2024-25,,2760.80
+161,TRN-05H,Transportation of materials - beyond 200 km (hilly/remote area),MT,mechanical,2025-26,,2949.94
+162,TRN-05H,Transportation of materials - beyond 200 km (hilly/remote area),MT,mechanical,2026-27,,3120.73
+163,PNT-01,Surface preparation & painting - sand blasting + 2 coat epoxy,m²,mechanical,2024-25,,415.13
+164,PNT-01,Surface preparation & painting - sand blasting + 2 coat epoxy,m²,mechanical,2025-26,,437.49
+165,PNT-01,Surface preparation & painting - sand blasting + 2 coat epoxy,m²,mechanical,2026-27,,463.17
+166,PNT-01H,Surface preparation & painting - sand blasting + 2 coat epoxy (hilly/remote area),m²,mechanical,2024-25,,464.95
+167,PNT-01H,Surface preparation & painting - sand blasting + 2 coat epoxy (hilly/remote area),m²,mechanical,2025-26,,486.70
+168,PNT-01H,Surface preparation & painting - sand blasting + 2 coat epoxy (hilly/remote area),m²,mechanical,2026-27,,521.68
+169,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,,474.98
+170,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,,498.94
+171,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,,521.96
+172,PNT-02H,Surface preparation & painting - 3 coat epoxy (hilly/remote area),m²,mechanical,2024-25,,531.98
+173,PNT-02H,Surface preparation & painting - 3 coat epoxy (hilly/remote area),m²,mechanical,2025-26,,558.50
+174,PNT-02H,Surface preparation & painting - 3 coat epoxy (hilly/remote area),m²,mechanical,2026-27,,599.66
+175,PNT-03,Surface preparation & painting - zinc rich primer,m²,mechanical,2024-25,,368.04
+176,PNT-03,Surface preparation & painting - zinc rich primer,m²,mechanical,2025-26,,387.62
+177,PNT-03,Surface preparation & painting - zinc rich primer,m²,mechanical,2026-27,,413.76
+178,PNT-03H,Surface preparation & painting - zinc rich primer (hilly/remote area),m²,mechanical,2024-25,,412.20
+179,PNT-03H,Surface preparation & painting - zinc rich primer (hilly/remote area),m²,mechanical,2025-26,,442.81
+180,PNT-03H,Surface preparation & painting - zinc rich primer (hilly/remote area),m²,mechanical,2026-27,,461.90
+181,PNT-04,Surface preparation & painting - coal tar epoxy,m²,mechanical,2024-25,,406.26
+182,PNT-04,Surface preparation & painting - coal tar epoxy,m²,mechanical,2025-26,,434.94
+183,PNT-04,Surface preparation & painting - coal tar epoxy,m²,mechanical,2026-27,,457.69
+184,PNT-04H,Surface preparation & painting - coal tar epoxy (hilly/remote area),m²,mechanical,2024-25,,455.01
+185,PNT-04H,Surface preparation & painting - coal tar epoxy (hilly/remote area),m²,mechanical,2025-26,,477.15
+186,PNT-04H,Surface preparation & painting - coal tar epoxy (hilly/remote area),m²,mechanical,2026-27,,509.39
+187,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,,359.33
+188,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,,386.78
+189,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,,406.82
+190,PNT-05H,Surface preparation & painting - aluminium paint (hilly/remote area),m²,mechanical,2024-25,,402.45
+191,PNT-05H,Surface preparation & painting - aluminium paint (hilly/remote area),m²,mechanical,2025-26,,427.71
+192,PNT-05H,Surface preparation & painting - aluminium paint (hilly/remote area),m²,mechanical,2026-27,,449.78
+193,PNT-06,Surface preparation & painting - PU finish,m²,mechanical,2024-25,,336.56
+194,PNT-06,Surface preparation & painting - PU finish,m²,mechanical,2025-26,,357.49
+195,PNT-06,Surface preparation & painting - PU finish,m²,mechanical,2026-27,,380.68
+196,PNT-06H,Surface preparation & painting - PU finish (hilly/remote area),m²,mechanical,2024-25,,376.95
+197,PNT-06H,Surface preparation & painting - PU finish (hilly/remote area),m²,mechanical,2025-26,,401.23
+198,PNT-06H,Surface preparation & painting - PU finish (hilly/remote area),m²,mechanical,2026-27,,427.29
+199,DSM-01,Dismantling & removal of old steel structures - gates,MT,mechanical,2024-25,,4453.69
+200,DSM-01,Dismantling & removal of old steel structures - gates,MT,mechanical,2025-26,,4655.90
+201,DSM-01,Dismantling & removal of old steel structures - gates,MT,mechanical,2026-27,,4971.30
+202,DSM-01H,Dismantling & removal of old steel structures - gates (hilly/remote area),MT,mechanical,2024-25,,4988.13
+203,DSM-01H,Dismantling & removal of old steel structures - gates (hilly/remote area),MT,mechanical,2025-26,,5322.28
+204,DSM-01H,Dismantling & removal of old steel structures - gates (hilly/remote area),MT,mechanical,2026-27,,5680.49
+205,DSM-02,Dismantling & removal of old steel structures - hoists,MT,mechanical,2024-25,,4131.17
+206,DSM-02,Dismantling & removal of old steel structures - hoists,MT,mechanical,2025-26,,4308.66
+207,DSM-02,Dismantling & removal of old steel structures - hoists,MT,mechanical,2026-27,,4558.02
+208,DSM-02H,Dismantling & removal of old steel structures - hoists (hilly/remote area),MT,mechanical,2024-25,,4626.91
+209,DSM-02H,Dismantling & removal of old steel structures - hoists (hilly/remote area),MT,mechanical,2025-26,,4887.69
+210,DSM-02H,Dismantling & removal of old steel structures - hoists (hilly/remote area),MT,mechanical,2026-27,,5100.15
+211,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,,6225.84
+212,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,,6530.25
+213,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,,6906.64
+214,DSM-03H,Dismantling & removal of old steel structures - bridges (hilly/remote area),MT,mechanical,2024-25,,6972.94
+215,DSM-03H,Dismantling & removal of old steel structures - bridges (hilly/remote area),MT,mechanical,2025-26,,7459.07
+216,DSM-03H,Dismantling & removal of old steel structures - bridges (hilly/remote area),MT,mechanical,2026-27,,7828.16
+217,DSM-04,Dismantling & removal of old steel structures - pipes,MT,mechanical,2024-25,,4941.77
+218,DSM-04,Dismantling & removal of old steel structures - pipes,MT,mechanical,2025-26,,5303.45
+219,DSM-04,Dismantling & removal of old steel structures - pipes,MT,mechanical,2026-27,,5631.38
+220,DSM-04H,Dismantling & removal of old steel structures - pipes (hilly/remote area),MT,mechanical,2024-25,,5534.78
+221,DSM-04H,Dismantling & removal of old steel structures - pipes (hilly/remote area),MT,mechanical,2025-26,,5924.52
+222,DSM-04H,Dismantling & removal of old steel structures - pipes (hilly/remote area),MT,mechanical,2026-27,,6273.49
+223,DSM-05,Dismantling & removal of old steel structures - miscellaneous,MT,mechanical,2024-25,,5955.18
+224,DSM-05,Dismantling & removal of old steel structures - miscellaneous,MT,mechanical,2025-26,,6312.30
+225,DSM-05,Dismantling & removal of old steel structures - miscellaneous,MT,mechanical,2026-27,,6721.27
+226,DSM-05H,Dismantling & removal of old steel structures - miscellaneous (hilly/remote area),MT,mechanical,2024-25,,6669.81
+227,DSM-05H,Dismantling & removal of old steel structures - miscellaneous (hilly/remote area),MT,mechanical,2025-26,,7184.17
+228,DSM-05H,Dismantling & removal of old steel structures - miscellaneous (hilly/remote area),MT,mechanical,2026-27,,7612.87
+229,CDM-01,Cost of dismantled material (credit) - MS scrap,MT,mechanical,2024-25,,34529.28
+230,CDM-01,Cost of dismantled material (credit) - MS scrap,MT,mechanical,2025-26,,36640.61
+231,CDM-01,Cost of dismantled material (credit) - MS scrap,MT,mechanical,2026-27,,38988.54
+232,CDM-01H,Cost of dismantled material (credit) - MS scrap (hilly/remote area),MT,mechanical,2024-25,,38672.79
+233,CDM-01H,Cost of dismantled material (credit) - MS scrap (hilly/remote area),MT,mechanical,2025-26,,41360.57
+234,CDM-01H,Cost of dismantled material (credit) - MS scrap (hilly/remote area),MT,mechanical,2026-27,,43133.87
+235,CDM-02,Cost of dismantled material (credit) - cast iron scrap,MT,mechanical,2024-25,,27432.86
+236,CDM-02,Cost of dismantled material (credit) - cast iron scrap,MT,mechanical,2025-26,,29096.04
+237,CDM-02,Cost of dismantled material (credit) - cast iron scrap,MT,mechanical,2026-27,,30820.38
+238,CDM-02H,Cost of dismantled material (credit) - cast iron scrap (hilly/remote area),MT,mechanical,2024-25,,30724.80
+239,CDM-02H,Cost of dismantled material (credit) - cast iron scrap (hilly/remote area),MT,mechanical,2025-26,,33086.54
+240,CDM-02H,Cost of dismantled material (credit) - cast iron scrap (hilly/remote area),MT,mechanical,2026-27,,35063.13
+241,CDM-03,Cost of dismantled material (credit) - mixed scrap,MT,mechanical,2024-25,,27194.20
+242,CDM-03,Cost of dismantled material (credit) - mixed scrap,MT,mechanical,2025-26,,28791.39
+243,CDM-03,Cost of dismantled material (credit) - mixed scrap,MT,mechanical,2026-27,,31051.17
+244,CDM-03H,Cost of dismantled material (credit) - mixed scrap (hilly/remote area),MT,mechanical,2024-25,,30457.51
+245,CDM-03H,Cost of dismantled material (credit) - mixed scrap (hilly/remote area),MT,mechanical,2025-26,,32224.74
+246,CDM-03H,Cost of dismantled material (credit) - mixed scrap (hilly/remote area),MT,mechanical,2026-27,,33746.89
+247,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,,175000.00
+248,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,,183518.41
+249,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,,191557.90
+250,MOB-01H,Mobilisation and demobilisation of T&P - small works (hilly/remote area),LS,mechanical,2024-25,,196000.00
+251,MOB-01H,Mobilisation and demobilisation of T&P - small works (hilly/remote area),LS,mechanical,2025-26,,203844.45
+252,MOB-01H,Mobilisation and demobilisation of T&P - small works (hilly/remote area),LS,mechanical,2026-27,,215520.22
+253,MOB-02,Mobilisation and demobilisation of T&P - medium works,LS,mechanical,2024-25,,237500.00
+254,MOB-02,Mobilisation and demobilisation of T&P - medium works,LS,mechanical,2025-26,,254307.80
+255,MOB-02,Mobilisation and demobilisation of T&P - medium works,LS,mechanical,2026-27,,271941.17
+256,MOB-02H,Mobilisation and demobilisation of T&P - medium works (hilly/remote area),LS,mechanical,2024-25,,266000.00
+257,MOB-02H,Mobilisation and demobilisation of T&P - medium works (hilly/remote area),LS,mechanical,2025-26,,276982.07
+258,MOB-02H,Mobilisation and demobilisation of T&P - medium works (hilly/remote area),LS,mechanical,2026-27,,294376.35
+259,MOB-03,Mobilisation and demobilisation of T&P - large works,LS,mechanical,2024-25,,300000.00
+260,MOB-03,Mobilisation and demobilisation of T&P - large works,LS,mechanical,2025-26,,313851.40
+261,MOB-03,Mobilisation and demobilisation of T&P - large works,LS,mechanical,2026-27,,338219.78
+262,MOB-03H,Mobilisation and demobilisation of T&P - large works (hilly/remote area),LS,mechanical,2024-25,,336000.00
+263,MOB-03H,Mobilisation and demobilisation of T&P - large works (hilly/remote area),LS,mechanical,2025-26,,351689.39
+264,MOB-03H,Mobilisation and demobilisation of T&P - large works (hilly/remote area),LS,mechanical,2026-27,,374572.26
+265,EXC-01,Earthwork in excavation - ordinary soil,m³,civil,2024-25,,364.24
+266,EXC-01,Earthwork in excavation - ordinary soil,m³,civil,2025-26,,383.56
+267,EXC-01,Earthwork in excavation - ordinary soil,m³,civil,2026-27,,408.75
+268,EXC-01H,Earthwork in excavation - ordinary soil (hilly/remote area),m³,civil,2024-25,,407.95
+269,EXC-01H,Earthwork in excavation - ordinary soil (hilly/remote area),m³,civil,2025-26,,430.99
+270,EXC-01H,Earthwork in excavation - ordinary soil (hilly/remote area),m³,civil,2026-27,,461.33
+271,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,,284.88
+272,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,,298.91
+273,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,,321.69
+274,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,,319.07
+275,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,,338.22
+276,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,,361.97
+277,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,,378.93
+278,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,,406.96
+279,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,,439.50
+280,EXC-03H,Earthwork in excavation - soft rock (hilly/remote area),m³,civil,2024-25,,424.40
+281,EXC-03H,Earthwork in excavation - soft rock (hilly/remote area),m³,civil,2025-26,,445.18
+282,EXC-03H,Earthwork in excavation - soft rock (hilly/remote area),m³,civil,2026-27,,468.09
+283,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,,266.81
+284,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,,280.15
+285,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,,294.30
+286,EXC-04H,Earthwork in excavation - hard rock by blasting (hilly/remote area),m³,civil,2024-25,,298.82
+287,EXC-04H,Earthwork in excavation - hard rock by blasting (hilly/remote area),m³,civil,2025-26,,317.74
+288,EXC-04H,Earthwork in excavation - hard rock by blasting (hilly/remote area),m³,civil,2026-27,,343.08
+289,EXC-05,Earthwork in excavation - in foundation,m³,civil,2024-25,,344.77
+290,EXC-05,Earthwork in excavation - in foundation,m³,civil,2025-26,,372.22
+291,EXC-05,Earthwork in excavation - in foundation,m³,civil,2026-27,,394.95
+292,EXC-05H,Earthwork in excavation - in foundation (hilly/remote area),m³,civil,2024-25,,386.14
+293,EXC-05H,Earthwork in excavation - in foundation (hilly/remote area),m³,civil,2025-26,,411.46
+294,EXC-05H,Earthwork in excavation - in foundation (hilly/remote area),m³,civil,2026-27,,442.07
+295,EXC-06,Earthwork in excavation - in trenches,m³,civil,2024-25,,364.60
+296,EXC-06,Earthwork in excavation - in trenches,m³,civil,2025-26,,392.79
+297,EXC-06,Earthwork in excavation - in trenches,m³,civil,2026-27,,411.70
+298,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,,408.35
+299,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,,433.32
+300,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,,465.09
+301,EXC-07,Earthwork in excavation - by mechanical means,m³,civil,2024-25,,280.61
+302,EXC-07,Earthwork in excavation - by mechanical means,m³,civil,2025-26,,295.24
+303,EXC-07,Earthwork in excavation - by mechanical means,m³,civil,2026-27,,312.24
+304,EXC-07H,Earthwork in excavation - by mechanical means (hilly/remote area),m³,civil,2024-25,,314.29
+305,EXC-07H,Earthwork in excavation - by mechanical means (hilly/remote area),m³,civil,2025-26,,339.25
+306,EXC-07H,Earthwork in excavation - by mechanical means (hilly/remote area),m³,civil,2026-27,,366.18
+307,EXC-08,Earthwork in excavation - with disposal up to 1 km,m³,civil,2024-25,,286.55
+308,EXC-08,Earthwork in excavation - with disposal up to 1 km,m³,civil,2025-26,,308.40
+309,EXC-08,Earthwork in excavation - with disposal up to 1 km,m³,civil,2026-27,,330.58
+310,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,,320.94
+311,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,,337.23
+312,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,,355.05
+313,PCC-01,Plain cement concrete - M10,m³,civil,2024-25,,7860.33
+314,PCC-01,Plain cement concrete - M10,m³,civil,2025-26,,8346.82
+315,PCC-01,Plain cement concrete - M10,m³,civil,2026-27,,8867.92
+316,PCC-01H,Plain cement concrete - M10 (hilly/remote area),m³,civil,2024-25,,8803.57
+317,PCC-01H,Plain cement concrete - M10 (hilly/remote area),m³,civil,2025-26,,9333.72
+318,PCC-01H,Plain cement concrete - M10 (hilly/remote area),m³,civil,2026-27,,9944.77
+319,PCC-02,Plain cement concrete - M15,m³,civil,2024-25,,5795.56
+320,PCC-02,Plain cement concrete - M15,m³,civil,2025-26,,6122.04
+321,PCC-02,Plain cement concrete - M15,m³,civil,2026-27,,6550.38
+322,PCC-02H,Plain cement concrete - M15 (hilly/remote area),m³,civil,2024-25,,6491.03
+323,PCC-02H,Plain cement concrete - M15 (hilly/remote area),m³,civil,2025-26,,6837.28
+324,PCC-02H,Plain cement concrete - M15 (hilly/remote area),m³,civil,2026-27,,7201.20
+325,PCC-03,Plain cement concrete - M20 lean,m³,civil,2024-25,,6283.37
+326,PCC-03,Plain cement concrete - M20 lean,m³,civil,2025-26,,6566.68
+327,PCC-03,Plain cement concrete - M20 lean,m³,civil,2026-27,,6878.92
+328,PCC-03H,Plain cement concrete - M20 lean (hilly/remote area),m³,civil,2024-25,,7037.38
+329,PCC-03H,Plain cement concrete - M20 lean (hilly/remote area),m³,civil,2025-26,,7558.29
+330,PCC-03H,Plain cement concrete - M20 lean (hilly/remote area),m³,civil,2026-27,,7995.55
+331,PCC-04,Plain cement concrete - 1:4:8,m³,civil,2024-25,,6290.92
+332,PCC-04,Plain cement concrete - 1:4:8,m³,civil,2025-26,,6599.90
+333,PCC-04,Plain cement concrete - 1:4:8,m³,civil,2026-27,,7064.36
+334,PCC-04H,Plain cement concrete - 1:4:8 (hilly/remote area),m³,civil,2024-25,,7045.83
+335,PCC-04H,Plain cement concrete - 1:4:8 (hilly/remote area),m³,civil,2025-26,,7483.80
+336,PCC-04H,Plain cement concrete - 1:4:8 (hilly/remote area),m³,civil,2026-27,,7789.48
+337,PCC-05,Plain cement concrete - 1:3:6,m³,civil,2024-25,,5761.45
+338,PCC-05,Plain cement concrete - 1:3:6,m³,civil,2025-26,,6064.82
+339,PCC-05,Plain cement concrete - 1:3:6,m³,civil,2026-27,,6350.35
+340,PCC-05H,Plain cement concrete - 1:3:6 (hilly/remote area),m³,civil,2024-25,,6452.83
+341,PCC-05H,Plain cement concrete - 1:3:6 (hilly/remote area),m³,civil,2025-26,,6880.23
+342,PCC-05H,Plain cement concrete - 1:3:6 (hilly/remote area),m³,civil,2026-27,,7231.13
+343,RCC-01,Reinforced cement concrete - M20,m³,civil,2024-25,,10398.32
+344,RCC-01,Reinforced cement concrete - M20,m³,civil,2025-26,,10841.27
+345,RCC-01,Reinforced cement concrete - M20,m³,civil,2026-27,,11298.74
+346,RCC-01H,Reinforced cement concrete - M20 (hilly/remote area),m³,civil,2024-25,,11646.12
+347,RCC-01H,Reinforced cement concrete - M20 (hilly/remote area),m³,civil,2025-26,,12382.96
+348,RCC-01H,Reinforced cement concrete - M20 (hilly/remote area),m³,civil,2026-27,,12889.04
+349,RCC-02,Reinforced cement concrete - M25,m³,civil,2024-25,,10381.77
+350,RCC-02,Reinforced cement concrete - M25,m³,civil,2025-26,,11149.52
+351,RCC-02,Reinforced cement concrete - M25,m³,civil,2026-27,,11664.80
+352,RCC-02H,Reinforced cement concrete - M25 (hilly/remote area),m³,civil,2024-25,,11627.58
+353,RCC-02H,Reinforced cement concrete - M25 (hilly/remote area),m³,civil,2025-26,,12374.80
+354,RCC-02H,Reinforced cement concrete - M25 (hilly/remote area),m³,civil,2026-27,,13089.91
+355,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,,8728.94
+356,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,,9232.72
+357,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,,9628.54
+358,RCC-03H,Reinforced cement concrete - M30 (hilly/remote area),m³,civil,2024-25,,9776.41
+359,RCC-03H,Reinforced cement concrete - M30 (hilly/remote area),m³,civil,2025-26,,10481.39
+360,RCC-03H,Reinforced cement concrete - M30 (hilly/remote area),m³,civil,2026-27,,11275.06
+361,RCC-04,Reinforced cement concrete - M35,m³,civil,2024-25,,10647.53
+362,RCC-04,Reinforced cement concrete - M35,m³,civil,2025-26,,11078.12
+363,RCC-04,Reinforced cement concrete - M35,m³,civil,2026-27,,11600.39
+364,RCC-04H,Reinforced cement concrete - M35 (hilly/remote area),m³,civil,2024-25,,11925.23
+365,RCC-04H,Reinforced cement concrete - M35 (hilly/remote area),m³,civil,2025-26,,12833.41
+366,RCC-04H,Reinforced cement concrete - M35 (hilly/remote area),m³,civil,2026-27,,13628.82
+367,RCC-05,Reinforced cement concrete - M25 in superstructure,m³,civil,2024-25,,8034.91
+368,RCC-05,Reinforced cement concrete - M25 in superstructure,m³,civil,2025-26,,8404.53
+369,RCC-05,Reinforced cement concrete - M25 in superstructure,m³,civil,2026-27,,8808.89
+370,RCC-05H,Reinforced cement concrete - M25 in superstructure (hilly/remote area),m³,civil,2024-25,,8999.10
+371,RCC-05H,Reinforced cement concrete - M25 in superstructure (hilly/remote area),m³,civil,2025-26,,9596.64
+372,RCC-05H,Reinforced cement concrete - M25 in superstructure (hilly/remote area),m³,civil,2026-27,,10258.74
+373,RCC-06,Reinforced cement concrete - M25 in piers,m³,civil,2024-25,,7158.08
+374,RCC-06,Reinforced cement concrete - M25 in piers,m³,civil,2025-26,,7616.04
+375,RCC-06,Reinforced cement concrete - M25 in piers,m³,civil,2026-27,,8211.05
+376,RCC-06H,Reinforced cement concrete - M25 in piers (hilly/remote area),m³,civil,2024-25,,8017.05
+377,RCC-06H,Reinforced cement concrete - M25 in piers (hilly/remote area),m³,civil,2025-26,,8496.17
+378,RCC-06H,Reinforced cement concrete - M25 in piers (hilly/remote area),m³,civil,2026-27,,8938.07
+379,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,,9538.90
+380,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,,10102.55
+381,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,,10651.99
+382,RCC-07H,Reinforced cement concrete - M30 in deck slab (hilly/remote area),m³,civil,2024-25,,10683.57
+383,RCC-07H,Reinforced cement concrete - M30 in deck slab (hilly/remote area),m³,civil,2025-26,,11206.82
+384,RCC-07H,Reinforced cement concrete - M30 in deck slab (hilly/remote area),m³,civil,2026-27,,11675.69
+385,RST-01,Reinforcement steel (TMT) - Fe 500D 8-12 mm,MT,civil,2024-25,,99680.88
+386,RST-01,Reinforcement steel (TMT) - Fe 500D 8-12 mm,MT,civil,2025-26,,105072.47
+387,RST-01,Reinforcement steel (TMT) - Fe 500D 8-12 mm,MT,civil,2026-27,,112265.35
+388,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,,111642.58
+389,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,,116190.62
+390,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,,122879.39
+391,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,,64329.84
+392,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,,68560.19
+393,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,,72976.58
+394,RST-02H,Reinforcement steel (TMT) - Fe 500D 16-20 mm (hilly/remote area),MT,civil,2024-25,,72049.42
+395,RST-02H,Reinforcement steel (TMT) - Fe 500D 16-20 mm (hilly/remote area),MT,civil,2025-26,,77169.68
+396,RST-02H,Reinforcement steel (TMT) - Fe 500D 16-20 mm (hilly/remote area),MT,civil,2026-27,,82758.37
+397,RST-03,Reinforcement steel (TMT) - Fe 500D 25-32 mm,MT,civil,2024-25,,70595.93
+398,RST-03,Reinforcement steel (TMT) - Fe 500D 25-32 mm,MT,civil,2025-26,,75429.51
+399,RST-03,Reinforcement steel (TMT) - Fe 500D 25-32 mm,MT,civil,2026-27,,78756.85
+400,RST-03H,Reinforcement steel (TMT) - Fe 500D 25-32 mm (hilly/remote area),MT,civil,2024-25,,79067.44
+401,RST-03H,Reinforcement steel (TMT) - Fe 500D 25-32 mm (hilly/remote area),MT,civil,2025-26,,83732.49
+402,RST-03H,Reinforcement steel (TMT) - Fe 500D 25-32 mm (hilly/remote area),MT,civil,2026-27,,89102.78
+403,RST-04,Reinforcement steel (TMT) - Fe 550D,MT,civil,2024-25,,82099.84
+404,RST-04,Reinforcement steel (TMT) - Fe 550D,MT,civil,2025-26,,86190.27
+405,RST-04,Reinforcement steel (TMT) - Fe 550D,MT,civil,2026-27,,89784.59
+406,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,,91951.82
+407,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,,96452.28
+408,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,,102065.39
+409,SHT-01,Shuttering / formwork - foundations,m²,civil,2024-25,,828.28
+410,SHT-01,Shuttering / formwork - foundations,m²,civil,2025-26,,875.13
+411,SHT-01,Shuttering / formwork - foundations,m²,civil,2026-27,,916.31
+412,SHT-01H,Shuttering / formwork - foundations (hilly/remote area),m²,civil,2024-25,,927.67
+413,SHT-01H,Shuttering / formwork - foundations (hilly/remote area),m²,civil,2025-26,,995.37
+414,SHT-01H,Shuttering / formwork - foundations (hilly/remote area),m²,civil,2026-27,,1072.04
+415,SHT-02,Shuttering / formwork - columns,m²,civil,2024-25,,590.38
+416,SHT-02,Shuttering / formwork - columns,m²,civil,2025-26,,618.75
+417,SHT-02,Shuttering / formwork - columns,m²,civil,2026-27,,666.51
+418,SHT-02H,Shuttering / formwork - columns (hilly/remote area),m²,civil,2024-25,,661.23
+419,SHT-02H,Shuttering / formwork - columns (hilly/remote area),m²,civil,2025-26,,688.15
+420,SHT-02H,Shuttering / formwork - columns (hilly/remote area),m²,civil,2026-27,,741.14
+421,SHT-03,Shuttering / formwork - slabs,m²,civil,2024-25,,691.43
+422,SHT-03,Shuttering / formwork - slabs,m²,civil,2025-26,,745.41
+423,SHT-03,Shuttering / formwork - slabs,m²,civil,2026-27,,775.59
+424,SHT-03H,Shuttering / formwork - slabs (hilly/remote area),m²,civil,2024-25,,774.40
+425,SHT-03H,Shuttering / formwork - slabs (hilly/remote area),m²,civil,2025-26,,829.01
+426,SHT-03H,Shuttering / formwork - slabs (hilly/remote area),m²,civil,2026-27,,894.34
+427,SHT-04,Shuttering / formwork - curved surfaces,m²,civil,2024-25,,807.54
+428,SHT-04,Shuttering / formwork - curved surfaces,m²,civil,2025-26,,869.10
+429,SHT-04,Shuttering / formwork - curved surfaces,m²,civil,2026-27,,937.61
+430,SHT-04H,Shuttering / formwork - curved surfaces (hilly/remote area),m²,civil,2024-25,,904.44
+431,SHT-04H,Shuttering / formwork - curved surfaces (hilly/remote area),m²,civil,2025-26,,960.53
+432,SHT-04H,Shuttering / formwork - curved surfaces (hilly/remote area),m²,civil,2026-27,,1001.95
+433,SHT-05,Shuttering / formwork - staging up to 4 m,m²,civil,2024-25,,683.61
+434,SHT-05,Shuttering / formwork - staging up to 4 m,m²,civil,2025-26,,734.19
+435,SHT-05,Shuttering / formwork - staging up to 4 m,m²,civil,2026-27,,781.58
+436,SHT-05H,Shuttering / formwork - staging up to 4 m (hilly/remote area),m²,civil,2024-25,,765.64
+437,SHT-05H,Shuttering / formwork - staging up to 4 m (hilly/remote area),m²,civil,2025-26,,815.09
+438,SHT-05H,Shuttering / formwork - staging up to 4 m (hilly/remote area),m²,civil,2026-27,,861.30
+439,SHT-06,Shuttering / formwork - staging above 4 m,m²,civil,2024-25,,623.32
+440,SHT-06,Shuttering / formwork - staging above 4 m,m²,civil,2025-26,,662.51
+441,SHT-06,Shuttering / formwork - staging above 4 m,m²,civil,2026-27,,693.08
+442,SHT-06H,Shuttering / formwork - staging above 4 m (hilly/remote area),m²,civil,2024-25,,698.11
+443,SHT-06H,Shuttering / formwork - staging above 4 m (hilly/remote area),m²,civil,2025-26,,746.70
+444,SHT-06H,Shuttering / formwork - staging above 4 m (hilly/remote area),m²,civil,2026-27,,778.80
+445,BRK-01,Brick masonry - CM 1:6,m³,civil,2024-25,,5970.81
+446,BRK-01,Brick masonry - CM 1:6,m³,civil,2025-26,,6383.94
+447,BRK-01,Brick masonry - CM 1:6,m³,civil,2026-27,,6856.09
+448,BRK-01H,Brick masonry - CM 1:6 (hilly/remote area),m³,civil,2024-25,,6687.31
+449,BRK-01H,Brick masonry - CM 1:6 (hilly/remote area),m³,civil,2025-26,,7081.18
+450,BRK-01H,Brick masonry - CM 1:6 (hilly/remote area),m³,civil,2026-27,,7508.84
+451,BRK-02,Brick masonry - CM 1:4,m³,civil,2024-25,,6646.65
+452,BRK-02,Brick masonry - CM 1:4,m³,civil,2025-26,,6995.53
+453,BRK-02,Brick masonry - CM 1:4,m³,civil,2026-27,,7546.62
+454,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,,7444.25
+455,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,,7960.32
+456,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,,8396.23
+457,BRK-03,Brick masonry - fly ash bricks,m³,civil,2024-25,,6865.16
+458,BRK-03,Brick masonry - fly ash bricks,m³,civil,2025-26,,7187.77
+459,BRK-03,Brick masonry - fly ash bricks,m³,civil,2026-27,,7538.42
+460,BRK-03H,Brick masonry - fly ash bricks (hilly/remote area),m³,civil,2024-25,,7688.98
+461,BRK-03H,Brick masonry - fly ash bricks (hilly/remote area),m³,civil,2025-26,,8139.23
+462,BRK-03H,Brick masonry - fly ash bricks (hilly/remote area),m³,civil,2026-27,,8771.67
+463,BRK-04,Brick masonry - in foundation,m³,civil,2024-25,,8069.72
+464,BRK-04,Brick masonry - in foundation,m³,civil,2025-26,,8629.48
+465,BRK-04,Brick masonry - in foundation,m³,civil,2026-27,,9048.95
+466,BRK-04H,Brick masonry - in foundation (hilly/remote area),m³,civil,2024-25,,9038.08
+467,BRK-04H,Brick masonry - in foundation (hilly/remote area),m³,civil,2025-26,,9710.36
+468,BRK-04H,Brick masonry - in foundation (hilly/remote area),m³,civil,2026-27,,10245.67
+469,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,,7378.10
+470,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,,7924.58
+471,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,,8318.18
+472,BRK-05H,Brick masonry - in superstructure (hilly/remote area),m³,civil,2024-25,,8263.47
+473,BRK-05H,Brick masonry - in superstructure (hilly/remote area),m³,civil,2025-26,,8798.50
+474,BRK-05H,Brick masonry - in superstructure (hilly/remote area),m³,civil,2026-27,,9476.57
+475,PLS-01,Plastering - 12 mm CM 1:4,m²,civil,2024-25,,394.42
+476,PLS-01,Plastering - 12 mm CM 1:4,m²,civil,2025-26,,414.26
+477,PLS-01,Plastering - 12 mm CM 1:4,m²,civil,2026-27,,442.31
+478,PLS-01H,Plastering - 12 mm CM 1:4 (hilly/remote area),m²,civil,2024-25,,441.75
+479,PLS-01H,Plastering - 12 mm CM 1:4 (hilly/remote area),m²,civil,2025-26,,476.86
+480,PLS-01H,Plastering - 12 mm CM 1:4 (hilly/remote area),m²,civil,2026-27,,498.81
+481,PLS-02,Plastering - 15 mm CM 1:6,m²,civil,2024-25,,442.69
+482,PLS-02,Plastering - 15 mm CM 1:6,m²,civil,2025-26,,461.97
+483,PLS-02,Plastering - 15 mm CM 1:6,m²,civil,2026-27,,492.90
+484,PLS-02H,Plastering - 15 mm CM 1:6 (hilly/remote area),m²,civil,2024-25,,495.82
+485,PLS-02H,Plastering - 15 mm CM 1:6 (hilly/remote area),m²,civil,2025-26,,522.39
+486,PLS-02H,Plastering - 15 mm CM 1:6 (hilly/remote area),m²,civil,2026-27,,544.77
+487,PLS-03,Plastering - 20 mm CM 1:4,m²,civil,2024-25,,348.45
+488,PLS-03,Plastering - 20 mm CM 1:4,m²,civil,2025-26,,369.02
+489,PLS-03,Plastering - 20 mm CM 1:4,m²,civil,2026-27,,394.90
+490,PLS-03H,Plastering - 20 mm CM 1:4 (hilly/remote area),m²,civil,2024-25,,390.27
+491,PLS-03H,Plastering - 20 mm CM 1:4 (hilly/remote area),m²,civil,2025-26,,410.33
+492,PLS-03H,Plastering - 20 mm CM 1:4 (hilly/remote area),m²,civil,2026-27,,432.24
+493,PLS-04,Plastering - ceiling 6 mm,m²,civil,2024-25,,347.05
+494,PLS-04,Plastering - ceiling 6 mm,m²,civil,2025-26,,372.68
+495,PLS-04,Plastering - ceiling 6 mm,m²,civil,2026-27,,395.34
+496,PLS-04H,Plastering - ceiling 6 mm (hilly/remote area),m²,civil,2024-25,,388.70
+497,PLS-04H,Plastering - ceiling 6 mm (hilly/remote area),m²,civil,2025-26,,417.35
+498,PLS-04H,Plastering - ceiling 6 mm (hilly/remote area),m²,civil,2026-27,,441.50
+499,PLS-05,Plastering - waterproof,m²,civil,2024-25,,432.85
+500,PLS-05,Plastering - waterproof,m²,civil,2025-26,,466.67
+501,PLS-05,Plastering - waterproof,m²,civil,2026-27,,497.48
+502,PLS-05H,Plastering - waterproof (hilly/remote area),m²,civil,2024-25,,484.79
+503,PLS-05H,Plastering - waterproof (hilly/remote area),m²,civil,2025-26,,506.43
+504,PLS-05H,Plastering - waterproof (hilly/remote area),m²,civil,2026-27,,544.62
+505,BIT-01,Bituminous road work - BM 50 mm,m²,civil,2024-25,,846.46
+506,BIT-01,Bituminous road work - BM 50 mm,m²,civil,2025-26,,896.88
+507,BIT-01,Bituminous road work - BM 50 mm,m²,civil,2026-27,,937.84
+508,BIT-01H,Bituminous road work - BM 50 mm (hilly/remote area),m²,civil,2024-25,,948.03
+509,BIT-01H,Bituminous road work - BM 50 mm (hilly/remote area),m²,civil,2025-26,,991.74
+510,BIT-01H,Bituminous road work - BM 50 mm (hilly/remote area),m²,civil,2026-27,,1058.69
+511,BIT-02,Bituminous road work - DBM 50 mm,m²,civil,2024-25,,1056.97
+512,BIT-02,Bituminous road work - DBM 50 mm,m²,civil,2025-26,,1101.25
+513,BIT-02,Bituminous road work - DBM 50 mm,m²,civil,2026-27,,1157.93
+514,BIT-02H,Bituminous road work - DBM 50 mm (hilly/remote area),m²,civil,2024-25,,1183.81
+515,BIT-02H,Bituminous road work - DBM 50 mm (hilly/remote area),m²,civil,2025-26,,1237.78
+516,BIT-02H,Bituminous road work - DBM 50 mm (hilly/remote area),m²,civil,2026-27,,1309.13
+517,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,,1067.74
+518,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,,1128.15
+519,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,,1196.82
+520,BIT-03H,Bituminous road work - SDBC 25 mm (hilly/remote area),m²,civil,2024-25,,1195.87
+521,BIT-03H,Bituminous road work - SDBC 25 mm (hilly/remote area),m²,civil,2025-26,,1257.08
+522,BIT-03H,Bituminous road work - SDBC 25 mm (hilly/remote area),m²,civil,2026-27,,1308.97
+523,BIT-04,Bituminous road work - BC 40 mm,m²,civil,2024-25,,782.04
+524,BIT-04,Bituminous road work - BC 40 mm,m²,civil,2025-26,,832.54
+525,BIT-04,Bituminous road work - BC 40 mm,m²,civil,2026-27,,878.29
+526,BIT-04H,Bituminous road work - BC 40 mm (hilly/remote area),m²,civil,2024-25,,875.88
+527,BIT-04H,Bituminous road work - BC 40 mm (hilly/remote area),m²,civil,2025-26,,933.74
+528,BIT-04H,Bituminous road work - BC 40 mm (hilly/remote area),m²,civil,2026-27,,975.15
+529,BIT-05,Bituminous road work - tack coat,m²,civil,2024-25,,943.18
+530,BIT-05,Bituminous road work - tack coat,m²,civil,2025-26,,981.43
+531,BIT-05,Bituminous road work - tack coat,m²,civil,2026-27,,1030.43
+532,BIT-05H,Bituminous road work - tack coat (hilly/remote area),m²,civil,2024-25,,1056.36
+533,BIT-05H,Bituminous road work - tack coat (hilly/remote area),m²,civil,2025-26,,1117.91
+534,BIT-05H,Bituminous road work - tack coat (hilly/remote area),m²,civil,2026-27,,1180.25
+535,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,,826.74
+536,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,,886.61
+537,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,,935.48
+538,BIT-06H,Bituminous road work - prime coat (hilly/remote area),m²,civil,2024-25,,925.95
+539,BIT-06H,Bituminous road work - prime coat (hilly/remote area),m²,civil,2025-26,,982.64
+540,BIT-06H,Bituminous road work - prime coat (hilly/remote area),m²,civil,2026-27,,1045.27
+541,BIT-07,Bituminous road work - WMM base,m²,civil,2024-25,,820.14
+542,BIT-07,Bituminous road work - WMM base,m²,civil,2025-26,,853.66
+543,BIT-07,Bituminous road work - WMM base,m²,civil,2026-27,,905.40
+544,BIT-07H,Bituminous road work - WMM base (hilly/remote area),m²,civil,2024-25,,918.55
+545,BIT-07H,Bituminous road work - WMM base (hilly/remote area),m²,civil,2025-26,,967.97
+546,BIT-07H,Bituminous road work - WMM base (hilly/remote area),m²,civil,2026-27,,1023.00
+547,PIP-01,Pipe laying and jointing - DI 100 mm,RMT,civil,2024-25,,2001.54
+548,PIP-01,Pipe laying and jointing - DI 100 mm,RMT,civil,2025-26,,2089.63
+549,PIP-01,Pipe laying and jointing - DI 100 mm,RMT,civil,2026-27,,2238.65
+550,PIP-01H,Pipe laying and jointing - DI 100 mm (hilly/remote area),RMT,civil,2024-25,,2241.73
+551,PIP-01H,Pipe laying and jointing - DI 100 mm (hilly/remote area),RMT,civil,2025-26,,2415.90
+552,PIP-01H,Pipe laying and jointing - DI 100 mm (hilly/remote area),RMT,civil,2026-27,,2514.69
+553,PIP-02,Pipe laying and jointing - DI 150 mm,RMT,civil,2024-25,,1840.22
+554,PIP-02,Pipe laying and jointing - DI 150 mm,RMT,civil,2025-26,,1958.10
+555,PIP-02,Pipe laying and jointing - DI 150 mm,RMT,civil,2026-27,,2096.25
+556,PIP-02H,Pipe laying and jointing - DI 150 mm (hilly/remote area),RMT,civil,2024-25,,2061.05
+557,PIP-02H,Pipe laying and jointing - DI 150 mm (hilly/remote area),RMT,civil,2025-26,,2166.97
+558,PIP-02H,Pipe laying and jointing - DI 150 mm (hilly/remote area),RMT,civil,2026-27,,2321.91
+559,PIP-03,Pipe laying and jointing - DI 200 mm,RMT,civil,2024-25,,2308.86
+560,PIP-03,Pipe laying and jointing - DI 200 mm,RMT,civil,2025-26,,2459.61
+561,PIP-03,Pipe laying and jointing - DI 200 mm,RMT,civil,2026-27,,2649.41
+562,PIP-03H,Pipe laying and jointing - DI 200 mm (hilly/remote area),RMT,civil,2024-25,,2585.92
+563,PIP-03H,Pipe laying and jointing - DI 200 mm (hilly/remote area),RMT,civil,2025-26,,2790.83
+564,PIP-03H,Pipe laying and jointing - DI 200 mm (hilly/remote area),RMT,civil,2026-27,,2907.19
+565,PIP-04,Pipe laying and jointing - DI 300 mm,RMT,civil,2024-25,,2412.03
+566,PIP-04,Pipe laying and jointing - DI 300 mm,RMT,civil,2025-26,,2551.44
+567,PIP-04,Pipe laying and jointing - DI 300 mm,RMT,civil,2026-27,,2709.33
+568,PIP-04H,Pipe laying and jointing - DI 300 mm (hilly/remote area),RMT,civil,2024-25,,2701.48
+569,PIP-04H,Pipe laying and jointing - DI 300 mm (hilly/remote area),RMT,civil,2025-26,,2825.39
+570,PIP-04H,Pipe laying and jointing - DI 300 mm (hilly/remote area),RMT,civil,2026-27,,2976.42
+571,PIP-05,Pipe laying and jointing - DI 400 mm,RMT,civil,2024-25,,2315.02
+572,PIP-05,Pipe laying and jointing - DI 400 mm,RMT,civil,2025-26,,2499.07
+573,PIP-05,Pipe laying and jointing - DI 400 mm,RMT,civil,2026-27,,2600.66
+574,PIP-05H,Pipe laying and jointing - DI 400 mm (hilly/remote area),RMT,civil,2024-25,,2592.82
+575,PIP-05H,Pipe laying and jointing - DI 400 mm (hilly/remote area),RMT,civil,2025-26,,2743.46
+576,PIP-05H,Pipe laying and jointing - DI 400 mm (hilly/remote area),RMT,civil,2026-27,,2945.67
+577,PIP-06,Pipe laying and jointing - HDPE 110 mm,RMT,civil,2024-25,,1818.58
+578,PIP-06,Pipe laying and jointing - HDPE 110 mm,RMT,civil,2025-26,,1914.88
+579,PIP-06,Pipe laying and jointing - HDPE 110 mm,RMT,civil,2026-27,,2028.23
+580,PIP-06H,Pipe laying and jointing - HDPE 110 mm (hilly/remote area),RMT,civil,2024-25,,2036.81
+581,PIP-06H,Pipe laying and jointing - HDPE 110 mm (hilly/remote area),RMT,civil,2025-26,,2197.96
+582,PIP-06H,Pipe laying and jointing - HDPE 110 mm (hilly/remote area),RMT,civil,2026-27,,2327.63
+583,PIP-07,Pipe laying and jointing - HDPE 160 mm,RMT,civil,2024-25,,1826.07
+584,PIP-07,Pipe laying and jointing - HDPE 160 mm,RMT,civil,2025-26,,1908.68
+585,PIP-07,Pipe laying and jointing - HDPE 160 mm,RMT,civil,2026-27,,1988.98
+586,PIP-07H,Pipe laying and jointing - HDPE 160 mm (hilly/remote area),RMT,civil,2024-25,,2045.20
+587,PIP-07H,Pipe laying and jointing - HDPE 160 mm (hilly/remote area),RMT,civil,2025-26,,2204.35
+588,PIP-07H,Pipe laying and jointing - HDPE 160 mm (hilly/remote area),RMT,civil,2026-27,,2315.97
+589,PIP-08,Pipe laying and jointing - RCC NP3 600 mm,RMT,civil,2024-25,,1808.12
+590,PIP-08,Pipe laying and jointing - RCC NP3 600 mm,RMT,civil,2025-26,,1916.91
+591,PIP-08,Pipe laying and jointing - RCC NP3 600 mm,RMT,civil,2026-27,,2000.54
+592,PIP-08H,Pipe laying and jointing - RCC NP3 600 mm (hilly/remote area),RMT,civil,2024-25,,2025.10
+593,PIP-08H,Pipe laying and jointing - RCC NP3 600 mm (hilly/remote area),RMT,civil,2025-26,,2140.42
+594,PIP-08H,Pipe laying and jointing - RCC NP3 600 mm (hilly/remote area),RMT,civil,2026-27,,2305.67
+595,PIP-09,Pipe laying and jointing - RCC NP3 900 mm,RMT,civil,2024-25,,1697.41
+596,PIP-09,Pipe laying and jointing - RCC NP3 900 mm,RMT,civil,2025-26,,1799.42
+597,PIP-09,Pipe laying and jointing - RCC NP3 900 mm,RMT,civil,2026-27,,1941.29
+598,PIP-09H,Pipe laying and jointing - RCC NP3 900 mm (hilly/remote area),RMT,civil,2024-25,,1901.10
+599,PIP-09H,Pipe laying and jointing - RCC NP3 900 mm (hilly/remote area),RMT,civil,2025-26,,1996.83
+600,PIP-09H,Pipe laying and jointing - RCC NP3 900 mm (hilly/remote area),RMT,civil,2026-27,,2117.00
+601,PIP-10,Pipe laying and jointing - MS 500 mm,RMT,civil,2024-25,,2445.51
+602,PIP-10,Pipe laying and jointing - MS 500 mm,RMT,civil,2025-26,,2627.41
+603,PIP-10,Pipe laying and jointing - MS 500 mm,RMT,civil,2026-27,,2779.62
+604,PIP-10H,Pipe laying and jointing - MS 500 mm (hilly/remote area),RMT,civil,2024-25,,2738.98
+605,PIP-10H,Pipe laying and jointing - MS 500 mm (hilly/remote area),RMT,civil,2025-26,,2879.15
+606,PIP-10H,Pipe laying and jointing - MS 500 mm (hilly/remote area),RMT,civil,2026-27,,3092.84
+607,CLR-01,Site clearance and dressing - small site,LS,civil,2024-25,,157653.58
+608,CLR-01,Site clearance and dressing - small site,LS,civil,2025-26,,166418.43
+609,CLR-01,Site clearance and dressing - small site,LS,civil,2026-27,,176608.05
+610,CLR-01H,Site clearance and dressing - small site (hilly/remote area),LS,civil,2024-25,,176572.02
+611,CLR-01H,Site clearance and dressing - small site (hilly/remote area),LS,civil,2025-26,,190531.99
+612,CLR-01H,Site clearance and dressing - small site (hilly/remote area),LS,civil,2026-27,,199574.51
+613,CLR-02,Site clearance and dressing - large site,LS,civil,2024-25,,144351.71
+614,CLR-02,Site clearance and dressing - large site,LS,civil,2025-26,,151866.09
+615,CLR-02,Site clearance and dressing - large site,LS,civil,2026-27,,158129.47
+616,CLR-02H,Site clearance and dressing - large site (hilly/remote area),LS,civil,2024-25,,161673.92
+617,CLR-02H,Site clearance and dressing - large site (hilly/remote area),LS,civil,2025-26,,170674.87
+618,CLR-02H,Site clearance and dressing - large site (hilly/remote area),LS,civil,2026-27,,178868.52
+619,CBL-01,Supply & laying of XLPE cable - 3.5C x 25 sqmm,RMT,electrical,2024-25,,1247.87
+620,CBL-01,Supply & laying of XLPE cable - 3.5C x 25 sqmm,RMT,electrical,2025-26,,1331.73
+621,CBL-01,Supply & laying of XLPE cable - 3.5C x 25 sqmm,RMT,electrical,2026-27,,1394.66
+622,CBL-01H,Supply & laying of XLPE cable - 3.5C x 25 sqmm (hilly/remote area),RMT,electrical,2024-25,,1397.61
+623,CBL-01H,Supply & laying of XLPE cable - 3.5C x 25 sqmm (hilly/remote area),RMT,electrical,2025-26,,1491.24
+624,CBL-01H,Supply & laying of XLPE cable - 3.5C x 25 sqmm (hilly/remote area),RMT,electrical,2026-27,,1566.61
+625,CBL-02,Supply & laying of XLPE cable - 3.5C x 50 sqmm,RMT,electrical,2024-25,,1028.61
+626,CBL-02,Supply & laying of XLPE cable - 3.5C x 50 sqmm,RMT,electrical,2025-26,,1084.37
+627,CBL-02,Supply & laying of XLPE cable - 3.5C x 50 sqmm,RMT,electrical,2026-27,,1142.87
+628,CBL-02H,Supply & laying of XLPE cable - 3.5C x 50 sqmm (hilly/remote area),RMT,electrical,2024-25,,1152.04
+629,CBL-02H,Supply & laying of XLPE cable - 3.5C x 50 sqmm (hilly/remote area),RMT,electrical,2025-26,,1231.15
+630,CBL-02H,Supply & laying of XLPE cable - 3.5C x 50 sqmm (hilly/remote area),RMT,electrical,2026-27,,1303.37
+631,CBL-03,Supply & laying of XLPE cable - 3.5C x 95 sqmm,RMT,electrical,2024-25,,850.21
+632,CBL-03,Supply & laying of XLPE cable - 3.5C x 95 sqmm,RMT,electrical,2025-26,,896.50
+633,CBL-03,Supply & laying of XLPE cable - 3.5C x 95 sqmm,RMT,electrical,2026-27,,962.94
+634,CBL-03H,Supply & laying of XLPE cable - 3.5C x 95 sqmm (hilly/remote area),RMT,electrical,2024-25,,952.23
+635,CBL-03H,Supply & laying of XLPE cable - 3.5C x 95 sqmm (hilly/remote area),RMT,electrical,2025-26,,1012.11
+636,CBL-03H,Supply & laying of XLPE cable - 3.5C x 95 sqmm (hilly/remote area),RMT,electrical,2026-27,,1061.25
+637,CBL-04,Supply & laying of XLPE cable - 3.5C x 185 sqmm,RMT,electrical,2024-25,,912.35
+638,CBL-04,Supply & laying of XLPE cable - 3.5C x 185 sqmm,RMT,electrical,2025-26,,981.69
+639,CBL-04,Supply & laying of XLPE cable - 3.5C x 185 sqmm,RMT,electrical,2026-27,,1034.42
+640,CBL-04H,Supply & laying of XLPE cable - 3.5C x 185 sqmm (hilly/remote area),RMT,electrical,2024-25,,1021.83
+641,CBL-04H,Supply & laying of XLPE cable - 3.5C x 185 sqmm (hilly/remote area),RMT,electrical,2025-26,,1064.30
+642,CBL-04H,Supply & laying of XLPE cable - 3.5C x 185 sqmm (hilly/remote area),RMT,electrical,2026-27,,1127.93
+643,CBL-05,Supply & laying of XLPE cable - 3.5C x 300 sqmm,RMT,electrical,2024-25,,1146.23
+644,CBL-05,Supply & laying of XLPE cable - 3.5C x 300 sqmm,RMT,electrical,2025-26,,1197.76
+645,CBL-05,Supply & laying of XLPE cable - 3.5C x 300 sqmm,RMT,electrical,2026-27,,1257.10
+646,CBL-05H,Supply & laying of XLPE cable - 3.5C x 300 sqmm (hilly/remote area),RMT,electrical,2024-25,,1283.78
+647,CBL-05H,Supply & laying of XLPE cable - 3.5C x 300 sqmm (hilly/remote area),RMT,electrical,2025-26,,1373.50
+648,CBL-05H,Supply & laying of XLPE cable - 3.5C x 300 sqmm (hilly/remote area),RMT,electrical,2026-27,,1435.62
+649,CBL-06,Supply & laying of XLPE cable - 11 kV 3C x 120 sqmm,RMT,electrical,2024-25,,1216.62
+650,CBL-06,Supply & laying of XLPE cable - 11 kV 3C x 120 sqmm,RMT,electrical,2025-26,,1304.56
+651,CBL-06,Supply & laying of XLPE cable - 11 kV 3C x 120 sqmm,RMT,electrical,2026-27,,1405.63
+652,CBL-06H,Supply & laying of XLPE cable - 11 kV 3C x 120 sqmm (hilly/remote area),RMT,electrical,2024-25,,1362.62
+653,CBL-06H,Supply & laying of XLPE cable - 11 kV 3C x 120 sqmm (hilly/remote area),RMT,electrical,2025-26,,1450.18
+654,CBL-06H,Supply & laying of XLPE cable - 11 kV 3C x 120 sqmm (hilly/remote area),RMT,electrical,2026-27,,1549.40
+655,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,,936.36
+656,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,,1000.54
+657,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,,1080.29
+658,CBL-07H,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm (hilly/remote area),RMT,electrical,2024-25,,1048.72
+659,CBL-07H,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm (hilly/remote area),RMT,electrical,2025-26,,1105.00
+660,CBL-07H,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm (hilly/remote area),RMT,electrical,2026-27,,1156.39
+661,CBL-08,Supply & laying of XLPE cable - control cable 12C,RMT,electrical,2024-25,,1282.52
+662,CBL-08,Supply & laying of XLPE cable - control cable 12C,RMT,electrical,2025-26,,1360.46
+663,CBL-08,Supply & laying of XLPE cable - control cable 12C,RMT,electrical,2026-27,,1443.90
+664,CBL-08H,Supply & laying of XLPE cable - control cable 12C (hilly/remote area),RMT,electrical,2024-25,,1436.43
+665,CBL-08H,Supply & laying of XLPE cable - control cable 12C (hilly/remote area),RMT,electrical,2025-26,,1504.11
+666,CBL-08H,Supply & laying of XLPE cable - control cable 12C (hilly/remote area),RMT,electrical,2026-27,,1601.16
+667,PMP-01,Supply & installation of pump set - 5 HP submersible,nos,electrical,2024-25,,133000.00
+668,PMP-01,Supply & installation of pump set - 5 HP submersible,nos,electrical,2025-26,,138395.14
+669,PMP-01,Supply & installation of pump set - 5 HP submersible,nos,electrical,2026-27,,149066.34
+670,PMP-01H,Supply & installation of pump set - 5 HP submersible (hilly/remote area),nos,electrical,2024-25,,148960.00
+671,PMP-01H,Supply & installation of pump set - 5 HP submersible (hilly/remote area),nos,electrical,2025-26,,156494.84
+672,PMP-01H,Supply & installation of pump set - 5 HP submersible (hilly/remote area),nos,electrical,2026-27,,163002.27
+673,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,,180500.00
+674,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,,188501.56
+675,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,,197853.12
+676,PMP-02H,Supply & installation of pump set - 10 HP submersible (hilly/remote area),nos,electrical,2024-25,,202160.00
+677,PMP-02H,Supply & installation of pump set - 10 HP submersible (hilly/remote area),nos,electrical,2025-26,,212461.31
+678,PMP-02H,Supply & installation of pump set - 10 HP submersible (hilly/remote area),nos,electrical,2026-27,,221238.60
+679,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,,228000.00
+680,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,,239667.72
+681,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,,251104.10
+682,PMP-03H,Supply & installation of pump set - 20 HP submersible (hilly/remote area),nos,electrical,2024-25,,255360.00
+683,PMP-03H,Supply & installation of pump set - 20 HP submersible (hilly/remote area),nos,electrical,2025-26,,269441.79
+684,PMP-03H,Supply & installation of pump set - 20 HP submersible (hilly/remote area),nos,electrical,2026-27,,284370.67
+685,PMP-04,Supply & installation of pump set - 50 HP centrifugal,nos,electrical,2024-25,,275500.00
+686,PMP-04,Supply & installation of pump set - 50 HP centrifugal,nos,electrical,2025-26,,290255.87
+687,PMP-04,Supply & installation of pump set - 50 HP centrifugal,nos,electrical,2026-27,,305673.37
+688,PMP-04H,Supply & installation of pump set - 50 HP centrifugal (hilly/remote area),nos,electrical,2024-25,,308560.00
+689,PMP-04H,Supply & installation of pump set - 50 HP centrifugal (hilly/remote area),nos,electrical,2025-26,,322009.90
+690,PMP-04H,Supply & installation of pump set - 50 HP centrifugal (hilly/remote area),nos,electrical,2026-27,,335214.94
+691,PMP-05,Supply & installation of pump set - 100 HP VT,nos,electrical,2024-25,,323000.00
+692,PMP-05,Supply & installation of pump set - 100 HP VT,nos,electrical,2025-26,,338531.32
+693,PMP-05,Supply & installation of pump set - 100 HP VT,nos,electrical,2026-27,,362318.55
+694,PMP-05H,Supply & installation of pump set - 100 HP VT (hilly/remote area),nos,electrical,2024-25,,361760.00
+695,PMP-05H,Supply & installation of pump set - 100 HP VT (hilly/remote area),nos,electrical,2025-26,,390567.81
+696,PMP-05H,Supply & installation of pump set - 100 HP VT (hilly/remote area),nos,electrical,2026-27,,420696.62
+697,PMP-06,Supply & installation of pump set - 150 HP VT,nos,electrical,2024-25,,370500.00
+698,PMP-06,Supply & installation of pump set - 150 HP VT,nos,electrical,2025-26,,392792.53
+699,PMP-06,Supply & installation of pump set - 150 HP VT,nos,electrical,2026-27,,416860.09
+700,PMP-06H,Supply & installation of pump set - 150 HP VT (hilly/remote area),nos,electrical,2024-25,,414960.00
+701,PMP-06H,Supply & installation of pump set - 150 HP VT (hilly/remote area),nos,electrical,2025-26,,436779.95
+702,PMP-06H,Supply & installation of pump set - 150 HP VT (hilly/remote area),nos,electrical,2026-27,,467772.80
+703,TRF-01,Supply & installation of transformer - 100 kVA,nos,electrical,2024-25,,875000.00
+704,TRF-01,Supply & installation of transformer - 100 kVA,nos,electrical,2025-26,,936766.48
+705,TRF-01,Supply & installation of transformer - 100 kVA,nos,electrical,2026-27,,1005872.59
+706,TRF-01H,Supply & installation of transformer - 100 kVA (hilly/remote area),nos,electrical,2024-25,,980000.00
+707,TRF-01H,Supply & installation of transformer - 100 kVA (hilly/remote area),nos,electrical,2025-26,,1054303.78
+708,TRF-01H,Supply & installation of transformer - 100 kVA (hilly/remote area),nos,electrical,2026-27,,1114793.37
+709,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,,1187500.00
+710,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,,1271426.59
+711,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,,1363294.72
+712,TRF-02H,Supply & installation of transformer - 250 kVA (hilly/remote area),nos,electrical,2024-25,,1330000.00
+713,TRF-02H,Supply & installation of transformer - 250 kVA (hilly/remote area),nos,electrical,2025-26,,1399610.05
+714,TRF-02H,Supply & installation of transformer - 250 kVA (hilly/remote area),nos,electrical,2026-27,,1507617.53
+715,TRF-03,Supply & installation of transformer - 500 kVA,nos,electrical,2024-25,,1500000.00
+716,TRF-03,Supply & installation of transformer - 500 kVA,nos,electrical,2025-26,,1565660.49
+717,TRF-03,Supply & installation of transformer - 500 kVA,nos,electrical,2026-27,,1690554.43
+718,TRF-03H,Supply & installation of transformer - 500 kVA (hilly/remote area),nos,electrical,2024-25,,1680000.00
+719,TRF-03H,Supply & installation of transformer - 500 kVA (hilly/remote area),nos,electrical,2025-26,,1798950.10
+720,TRF-03H,Supply & installation of transformer - 500 kVA (hilly/remote area),nos,electrical,2026-27,,1877619.69
+721,TRF-04,Supply & installation of transformer - 1000 kVA,nos,electrical,2024-25,,1812500.00
+722,TRF-04,Supply & installation of transformer - 1000 kVA,nos,electrical,2025-26,,1932576.65
+723,TRF-04,Supply & installation of transformer - 1000 kVA,nos,electrical,2026-27,,2012521.89
+724,TRF-04H,Supply & installation of transformer - 1000 kVA (hilly/remote area),nos,electrical,2024-25,,2030000.00
+725,TRF-04H,Supply & installation of transformer - 1000 kVA (hilly/remote area),nos,electrical,2025-26,,2173739.18
+726,TRF-04H,Supply & installation of transformer - 1000 kVA (hilly/remote area),nos,electrical,2026-27,,2330180.83
+727,TRF-05,Supply & installation of transformer - 1600 kVA,nos,electrical,2024-25,,2125000.00
+728,TRF-05,Supply & installation of transformer - 1600 kVA,nos,electrical,2025-26,,2261204.87
+729,TRF-05,Supply & installation of transformer - 1600 kVA,nos,electrical,2026-27,,2429154.54
+730,TRF-05H,Supply & installation of transformer - 1600 kVA (hilly/remote area),nos,electrical,2024-25,,2380000.00
+731,TRF-05H,Supply & installation of transformer - 1600 kVA (hilly/remote area),nos,electrical,2025-26,,2484518.49
+732,TRF-05H,Supply & installation of transformer - 1600 kVA (hilly/remote area),nos,electrical,2026-27,,2611320.74
+733,PNL-01,Supply & installation of panel - LT MCC,nos,electrical,2024-25,,420914.52
+734,PNL-01,Supply & installation of panel - LT MCC,nos,electrical,2025-26,,444724.44
+735,PNL-01,Supply & installation of panel - LT MCC,nos,electrical,2026-27,,463268.70
+736,PNL-01H,Supply & installation of panel - LT MCC (hilly/remote area),nos,electrical,2024-25,,471424.27
+737,PNL-01H,Supply & installation of panel - LT MCC (hilly/remote area),nos,electrical,2025-26,,498733.24
+738,PNL-01H,Supply & installation of panel - LT MCC (hilly/remote area),nos,electrical,2026-27,,523973.40
+739,PNL-02,Supply & installation of panel - PCC,nos,electrical,2024-25,,420482.82
+740,PNL-02,Supply & installation of panel - PCC,nos,electrical,2025-26,,443907.67
+741,PNL-02,Supply & installation of panel - PCC,nos,electrical,2026-27,,469212.23
+742,PNL-02H,Supply & installation of panel - PCC (hilly/remote area),nos,electrical,2024-25,,470940.76
+743,PNL-02H,Supply & installation of panel - PCC (hilly/remote area),nos,electrical,2025-26,,506344.43
+744,PNL-02H,Supply & installation of panel - PCC (hilly/remote area),nos,electrical,2026-27,,532073.63
+745,PNL-03,Supply & installation of panel - APFC,nos,electrical,2024-25,,318064.09
+746,PNL-03,Supply & installation of panel - APFC,nos,electrical,2025-26,,342157.36
+747,PNL-03,Supply & installation of panel - APFC,nos,electrical,2026-27,,361673.61
+748,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,,356231.78
+749,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,,375152.07
+750,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,,397698.89
+751,PNL-04,Supply & installation of panel - VFD panel,nos,electrical,2024-25,,288838.44
+752,PNL-04,Supply & installation of panel - VFD panel,nos,electrical,2025-26,,305218.39
+753,PNL-04,Supply & installation of panel - VFD panel,nos,electrical,2026-27,,320569.31
+754,PNL-04H,Supply & installation of panel - VFD panel (hilly/remote area),nos,electrical,2024-25,,323499.05
+755,PNL-04H,Supply & installation of panel - VFD panel (hilly/remote area),nos,electrical,2025-26,,342943.66
+756,PNL-04H,Supply & installation of panel - VFD panel (hilly/remote area),nos,electrical,2026-27,,358743.79
+757,PNL-05,Supply & installation of panel - DG sync panel,nos,electrical,2024-25,,423624.88
+758,PNL-05,Supply & installation of panel - DG sync panel,nos,electrical,2025-26,,446533.33
+759,PNL-05,Supply & installation of panel - DG sync panel,nos,electrical,2026-27,,474500.43
+760,PNL-05H,Supply & installation of panel - DG sync panel (hilly/remote area),nos,electrical,2024-25,,474459.87
+761,PNL-05H,Supply & installation of panel - DG sync panel (hilly/remote area),nos,electrical,2025-26,,501284.09
+762,PNL-05H,Supply & installation of panel - DG sync panel (hilly/remote area),nos,electrical,2026-27,,537856.02
+763,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,1,111653.74
+764,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,1,116202.24
+765,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,1,122891.68
+766,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,2,117101.90
+767,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,2,121872.34
+768,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,2,128888.19
+769,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,3,107735.09
+770,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,3,112123.95
+771,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,3,118578.61
+772,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,4,115337.95
+773,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,4,120036.53
+774,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,4,126946.70
+775,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,5,106640.99
+776,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,5,110985.28
+777,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,5,117374.39
+778,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,6,111396.97
+779,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,6,115935.00
+780,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,6,122609.06
+781,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,7,115951.98
+782,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,7,120675.58
+783,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,7,127622.53
+784,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,8,113484.68
+785,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,8,118107.77
+786,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,8,124906.90
+787,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,9,113707.97
+788,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,9,118340.15
+789,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,9,125152.66
+790,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,10,108996.65
+791,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,10,113436.90
+792,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,10,119967.15
+793,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,11,110738.28
+794,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,11,115249.48
+795,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,11,121884.07
+796,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2024-25,12,110157.73
+797,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2025-26,12,114645.28
+798,RST-01H,Reinforcement steel (TMT) - Fe 500D 8-12 mm (hilly/remote area),MT,civil,2026-27,12,121245.09
+799,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,1,175367.50
+800,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,1,183903.80
+801,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,1,191960.17
+802,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,2,174335.00
+803,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,2,182821.04
+804,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,2,190829.98
+805,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,3,171972.50
+806,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,3,180343.54
+807,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,3,188243.95
+808,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,4,171587.50
+809,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,4,179939.80
+810,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,4,187822.52
+811,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,5,170642.50
+812,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,5,178948.80
+813,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,5,186788.11
+814,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,6,172637.50
+815,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,6,181040.91
+816,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,6,188971.87
+817,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,7,168875.00
+818,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,7,177095.27
+819,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,7,184853.37
+820,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,8,181510.00
+821,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,8,190345.29
+822,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,8,198683.85
+823,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,9,176785.00
+824,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,9,185390.30
+825,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,9,193511.79
+826,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,10,168595.00
+827,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,10,176801.64
+828,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,10,184546.88
+829,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,11,178395.00
+830,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,11,187078.67
+831,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,11,195274.12
+832,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2024-25,12,181090.00
+833,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2025-26,12,189904.85
+834,MOB-01,Mobilisation and demobilisation of T&P - small works,LS,mechanical,2026-27,12,198224.11
+835,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,1,9288.98
+836,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,1,9837.86
+837,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,1,10372.91
+838,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,2,9205.99
+839,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,2,9749.97
+840,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,2,10280.24
+841,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,3,9070.54
+842,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,3,9606.51
+843,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,3,10128.98
+844,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,4,9106.79
+845,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,4,9644.90
+846,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,4,10169.45
+847,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,5,9788.82
+848,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,5,10367.24
+849,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,5,10931.07
+850,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,6,10003.44
+851,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,6,10594.54
+852,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,6,11170.74
+853,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,7,9104.88
+854,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,7,9642.88
+855,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,7,10167.32
+856,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,8,9775.46
+857,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,8,10353.09
+858,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,8,10916.16
+859,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,9,9130.64
+860,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,9,9670.16
+861,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,9,10196.08
+862,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,10,9626.66
+863,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,10,10195.49
+864,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,10,10749.99
+865,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,11,9783.10
+866,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,11,10361.18
+867,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,11,10924.68
+868,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2024-25,12,9404.40
+869,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2025-26,12,9960.10
+870,RCC-07,Reinforced cement concrete - M30 in deck slab,m³,civil,2026-27,12,10501.80
+871,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,1,1015.53
+872,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,1,1072.98
+873,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,1,1138.30
+874,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,2,1077.88
+875,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,2,1138.87
+876,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,2,1208.19
+877,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,3,1120.17
+878,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,3,1183.54
+879,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,3,1255.58
+880,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,4,1041.90
+881,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,4,1100.85
+882,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,4,1167.86
+883,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,5,1034.53
+884,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,5,1093.06
+885,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,5,1159.60
+886,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,6,1027.59
+887,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,6,1085.73
+888,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,6,1151.82
+889,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,7,1073.61
+890,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,7,1134.35
+891,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,7,1203.40
+892,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,8,1077.99
+893,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,8,1138.98
+894,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,8,1208.31
+895,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,9,1098.92
+896,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,9,1161.09
+897,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,9,1231.77
+898,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,10,1094.75
+899,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,10,1156.69
+900,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,10,1227.10
+901,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,11,1109.70
+902,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,11,1172.49
+903,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,11,1243.86
+904,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2024-25,12,1100.41
+905,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2025-26,12,1162.67
+906,BIT-03,Bituminous road work - SDBC 25 mm,m²,civil,2026-27,12,1233.44
+907,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,1,462.96
+908,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,1,486.32
+909,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,1,508.75
+910,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,2,477.64
+911,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,2,501.73
+912,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,2,524.88
+913,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,3,465.34
+914,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,3,488.81
+915,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,3,511.36
+916,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,4,466.91
+917,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,4,490.46
+918,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,4,513.09
+919,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,5,495.50
+920,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,5,520.49
+921,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,5,544.51
+922,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,6,483.62
+923,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,6,508.02
+924,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,6,531.46
+925,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,7,497.54
+926,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,7,522.64
+927,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,7,546.75
+928,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,8,471.04
+929,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,8,494.80
+930,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,8,517.63
+931,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,9,476.74
+932,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,9,500.79
+933,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,9,523.89
+934,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,10,474.36
+935,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,10,498.29
+936,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,10,521.28
+937,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,11,456.31
+938,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,11,479.33
+939,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,11,501.45
+940,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2024-25,12,462.49
+941,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2025-26,12,485.82
+942,PNT-02,Surface preparation & painting - 3 coat epoxy,m²,mechanical,2026-27,12,508.23
+943,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,1,7465.09
+944,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,1,7982.61
+945,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,1,8419.74
+946,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,2,7121.91
+947,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,2,7615.64
+948,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,2,8032.67
+949,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,3,7765.10
+950,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,3,8303.41
+951,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,3,8758.11
+952,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,4,7164.35
+953,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,4,7661.01
+954,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,4,8080.53
+955,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,5,7219.43
+956,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,5,7719.92
+957,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,5,8142.66
+958,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,6,7641.52
+959,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,6,8171.27
+960,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,6,8618.73
+961,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,7,7144.25
+962,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,7,7639.52
+963,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,7,8057.86
+964,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,8,7742.02
+965,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,8,8278.73
+966,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,8,8732.08
+967,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,9,7612.49
+968,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,9,8140.22
+969,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,9,8585.98
+970,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,10,7123.40
+971,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,10,7617.23
+972,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,10,8034.35
+973,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,11,7587.18
+974,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,11,8113.16
+975,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,11,8557.44
+976,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2024-25,12,7542.51
+977,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2025-26,12,8065.40
+978,BRK-02H,Brick masonry - CM 1:4 (hilly/remote area),m³,civil,2026-27,12,8507.06
+979,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,1,1218018.75
+980,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,1,1304102.25
+981,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,1,1398331.39
+982,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,2,1226450.00
+983,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,2,1313129.38
+984,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,2,1408010.79
+985,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,3,1213387.50
+986,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,3,1299143.69
+987,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,3,1393014.54
+988,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,4,1197712.50
+989,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,4,1282360.86
+990,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,4,1375019.05
+991,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,5,1166362.50
+992,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,5,1248795.20
+993,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,5,1339028.07
+994,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,6,1210893.75
+995,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,6,1296473.69
+996,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,6,1390151.63
+997,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,7,1241768.75
+998,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,7,1329530.79
+999,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,7,1425597.29
+1000,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,8,1197950.00
+1001,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,8,1282615.14
+1002,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,8,1375291.71
+1003,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,9,1206975.00
+1004,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,9,1292277.99
+1005,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,9,1385652.75
+1006,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,10,1180018.75
+1007,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,10,1263416.60
+1008,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,10,1354705.96
+1009,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,11,1217900.00
+1010,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,11,1303975.11
+1011,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,11,1398195.06
+1012,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2024-25,12,1246637.50
+1013,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2025-26,12,1334743.63
+1014,TRF-02,Supply & installation of transformer - 250 kVA,nos,electrical,2026-27,12,1431186.80
+1015,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,1,310.03
+1016,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,1,325.76
+1017,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,1,342.98
+1018,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,2,311.38
+1019,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,2,327.18
+1020,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,2,344.47
+1021,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,3,322.19
+1022,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,3,338.55
+1023,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,3,356.43
+1024,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,4,320.33
+1025,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,4,336.59
+1026,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,4,354.38
+1027,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,5,323.25
+1028,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,5,339.66
+1029,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,5,357.61
+1030,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,6,306.47
+1031,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,6,322.02
+1032,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,6,339.04
+1033,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,7,317.86
+1034,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,7,333.99
+1035,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,7,351.64
+1036,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,8,323.60
+1037,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,8,340.03
+1038,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,8,358.00
+1039,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,9,323.67
+1040,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,9,340.10
+1041,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,9,358.07
+1042,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,10,325.98
+1043,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,10,342.52
+1044,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,10,360.62
+1045,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,11,328.00
+1046,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,11,344.65
+1047,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,11,362.86
+1048,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2024-25,12,325.50
+1049,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2025-26,12,342.02
+1050,EXC-08H,Earthwork in excavation - with disposal up to 1 km (hilly/remote area),m³,civil,2026-27,12,360.09
+1051,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,1,850.72
+1052,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,1,912.32
+1053,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,1,962.61
+1054,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,2,837.07
+1055,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,2,897.69
+1056,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,2,947.17
+1057,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,3,829.88
+1058,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,3,889.98
+1059,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,3,939.03
+1060,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,4,835.50
+1061,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,4,896.01
+1062,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,4,945.40
+1063,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,5,793.75
+1064,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,5,851.23
+1065,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,5,898.15
+1066,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,6,807.97
+1067,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,6,866.48
+1068,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,6,914.24
+1069,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,7,828.97
+1070,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,7,889.00
+1071,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,7,938.01
+1072,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,8,857.58
+1073,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,8,919.68
+1074,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,8,970.37
+1075,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,9,841.54
+1076,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,9,902.48
+1077,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,9,952.23
+1078,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,10,792.84
+1079,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,10,850.26
+1080,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,10,897.13
+1081,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,11,834.35
+1082,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,11,894.77
+1083,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,11,944.09
+1084,BIT-06,Bituminous road work - prime coat,m²,civil,2024-25,12,803.76
+1085,BIT-06,Bituminous road work - prime coat,m²,civil,2025-26,12,861.96
+1086,BIT-06,Bituminous road work - prime coat,m²,civil,2026-27,12,909.47
+1087,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,1,417.91
+1088,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,1,443.46
+1089,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,1,475.97
+1090,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,2,421.70
+1091,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,2,447.49
+1092,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,2,480.30
+1093,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,3,412.15
+1094,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,3,437.35
+1095,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,3,469.42
+1096,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,4,412.07
+1097,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,4,437.26
+1098,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,4,469.32
+1099,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,5,401.78
+1100,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,5,426.34
+1101,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,5,457.60
+1102,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,6,406.14
+1103,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,6,430.98
+1104,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,6,462.58
+1105,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,7,423.21
+1106,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,7,449.09
+1107,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,7,482.02
+1108,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,8,417.46
+1109,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,8,442.98
+1110,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,8,475.46
+1111,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,9,409.17
+1112,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,9,434.19
+1113,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,9,466.02
+1114,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,10,402.96
+1115,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,10,427.60
+1116,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,10,458.95
+1117,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,11,389.97
+1118,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,11,413.82
+1119,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,11,444.16
+1120,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2024-25,12,393.77
+1121,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2025-26,12,417.85
+1122,EXC-06H,Earthwork in excavation - in trenches (hilly/remote area),m³,civil,2026-27,12,448.49
+1123,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,1,309.27
+1124,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,1,327.84
+1125,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,1,350.86
+1126,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,2,315.02
+1127,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,2,333.92
+1128,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,2,357.37
+1129,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,3,333.24
+1130,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,3,353.24
+1131,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,3,378.04
+1132,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,4,319.23
+1133,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,4,338.39
+1134,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,4,362.15
+1135,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,5,310.61
+1136,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,5,329.26
+1137,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,5,352.38
+1138,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,6,306.50
+1139,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,6,324.89
+1140,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,6,347.71
+1141,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,7,313.90
+1142,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,7,332.74
+1143,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,7,356.11
+1144,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,8,329.15
+1145,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,8,348.91
+1146,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,8,373.41
+1147,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,9,315.34
+1148,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,9,334.26
+1149,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,9,357.73
+1150,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,10,327.78
+1151,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,10,347.45
+1152,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,10,371.85
+1153,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,11,328.74
+1154,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,11,348.47
+1155,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,11,372.94
+1156,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2024-25,12,306.66
+1157,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2025-26,12,325.06
+1158,EXC-02H,Earthwork in excavation - hard soil (hilly/remote area),m³,civil,2026-27,12,347.89
+1159,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,1,363.25
+1160,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,1,391.00
+1161,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,1,411.25
+1162,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,2,375.82
+1163,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,2,404.53
+1164,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,2,425.49
+1165,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,3,355.81
+1166,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,3,382.99
+1167,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,3,402.83
+1168,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,4,343.20
+1169,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,4,369.41
+1170,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,4,388.55
+1171,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,5,374.53
+1172,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,5,403.14
+1173,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,5,424.03
+1174,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,6,373.13
+1175,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,6,401.63
+1176,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,6,422.44
+1177,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,7,360.12
+1178,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,7,387.63
+1179,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,7,407.72
+1180,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,8,361.20
+1181,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,8,388.79
+1182,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,8,408.94
+1183,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,9,348.98
+1184,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,9,375.64
+1185,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,9,395.10
+1186,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,10,370.79
+1187,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,10,399.12
+1188,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,10,419.80
+1189,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,11,359.29
+1190,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,11,386.74
+1191,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,11,406.78
+1192,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2024-25,12,342.59
+1193,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2025-26,12,368.76
+1194,PNT-05,Surface preparation & painting - aluminium paint,m²,mechanical,2026-27,12,387.86
+1195,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,1,290.09
+1196,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,1,304.38
+1197,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,1,327.58
+1198,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,2,297.70
+1199,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,2,312.36
+1200,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,2,336.17
+1201,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,3,294.25
+1202,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,3,308.74
+1203,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,3,332.27
+1204,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,4,278.53
+1205,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,4,292.24
+1206,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,4,314.52
+1207,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,5,272.15
+1208,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,5,285.55
+1209,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,5,307.31
+1210,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,6,297.41
+1211,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,6,312.06
+1212,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,6,335.84
+1213,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,7,297.33
+1214,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,7,311.97
+1215,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,7,335.75
+1216,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,8,285.79
+1217,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,8,299.87
+1218,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,8,322.72
+1219,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,9,288.93
+1220,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,9,303.15
+1221,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,9,326.26
+1222,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,10,283.83
+1223,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,10,297.80
+1224,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,10,320.50
+1225,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,11,282.60
+1226,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,11,296.52
+1227,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,11,319.12
+1228,EXC-02,Earthwork in excavation - hard soil,m³,civil,2024-25,12,274.03
+1229,EXC-02,Earthwork in excavation - hard soil,m³,civil,2025-26,12,287.52
+1230,EXC-02,Earthwork in excavation - hard soil,m³,civil,2026-27,12,309.43
+1231,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,1,218811.60
+1232,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,1,230009.11
+1233,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,1,240984.60
+1234,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,2,221912.40
+1235,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,2,233268.59
+1236,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,2,244399.62
+1237,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,3,235683.60
+1238,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,3,247744.52
+1239,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,3,259566.31
+1240,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,4,219928.80
+1241,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,4,231183.48
+1242,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,4,242215.01
+1243,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,5,221775.60
+1244,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,5,233124.79
+1245,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,5,244248.96
+1246,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,6,229117.20
+1247,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,6,240842.09
+1248,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,6,252334.51
+1249,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,7,221502.00
+1250,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,7,232837.19
+1251,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,7,243947.63
+1252,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,8,220316.40
+1253,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,8,231590.92
+1254,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,8,242641.89
+1255,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,9,229436.40
+1256,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,9,241177.63
+1257,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,9,252686.06
+1258,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,10,224990.40
+1259,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,10,236504.11
+1260,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,10,247789.53
+1261,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,11,230872.80
+1262,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,11,242687.53
+1263,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,11,254268.01
+1264,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2024-25,12,237393.60
+1265,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2025-26,12,249542.03
+1266,PMP-03,Supply & installation of pump set - 20 HP submersible,nos,electrical,2026-27,12,261449.59
+1267,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,1,257.50
+1268,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,1,270.37
+1269,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,1,284.03
+1270,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,2,277.83
+1271,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,2,291.72
+1272,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,2,306.45
+1273,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,3,277.54
+1274,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,3,291.41
+1275,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,3,306.13
+1276,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,4,275.59
+1277,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,4,289.37
+1278,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,4,303.98
+1279,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,5,270.31
+1280,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,5,283.82
+1281,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,5,298.16
+1282,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,6,270.01
+1283,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,6,283.51
+1284,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,6,297.83
+1285,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,7,270.52
+1286,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,7,284.04
+1287,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,7,298.39
+1288,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,8,271.88
+1289,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,8,285.47
+1290,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,8,299.89
+1291,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,9,253.90
+1292,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,9,266.59
+1293,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,9,280.06
+1294,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,10,279.03
+1295,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,10,292.98
+1296,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,10,307.78
+1297,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,11,269.10
+1298,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,11,282.56
+1299,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,11,296.83
+1300,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2024-25,12,274.31
+1301,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2025-26,12,288.02
+1302,EXC-04,Earthwork in excavation - hard rock by blasting,m³,civil,2026-27,12,302.57
+1303,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,1,22729.35
+1304,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,1,24069.41
+1305,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,1,25982.08
+1306,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,2,21889.39
+1307,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,2,23179.94
+1308,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,2,25021.92
+1309,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,3,23035.41
+1310,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,3,24393.52
+1311,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,3,26331.95
+1312,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,4,23028.51
+1313,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,4,24386.21
+1314,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,4,26324.05
+1315,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,5,22867.42
+1316,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,5,24215.62
+1317,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,5,26139.91
+1318,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,6,22644.20
+1319,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,6,23979.24
+1320,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,6,25884.75
+1321,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,7,22437.09
+1322,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,7,23759.92
+1323,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,7,25648.00
+1324,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,8,23076.83
+1325,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,8,24437.38
+1326,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,8,26379.30
+1327,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,9,22724.75
+1328,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,9,24064.54
+1329,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,9,25976.82
+1330,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,10,24093.98
+1331,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,10,25514.50
+1332,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,10,27542.01
+1333,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,11,22259.89
+1334,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,11,23572.28
+1335,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,11,25445.45
+1336,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2024-25,12,22598.18
+1337,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2025-26,12,23930.51
+1338,FAB-01H,Fabrication & machining of steel structures - light structures (hilly/remote area),MT,mechanical,2026-27,12,25832.14
+1339,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,1,63004.65
+1340,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,1,67147.85
+1341,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,1,71473.26
+1342,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,2,64606.46
+1343,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,2,68855.00
+1344,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,2,73290.38
+1345,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,3,64323.41
+1346,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,3,68553.33
+1347,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,3,72969.28
+1348,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,4,65256.19
+1349,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,4,69547.46
+1350,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,4,74027.44
+1351,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,5,67224.68
+1352,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,5,71645.40
+1353,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,5,76260.53
+1354,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,6,62946.75
+1355,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,6,67086.15
+1356,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,6,71407.58
+1357,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,7,65571.41
+1358,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,7,69883.40
+1359,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,7,74385.03
+1360,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,8,61274.17
+1361,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,8,65303.58
+1362,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,8,69510.19
+1363,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,9,62798.79
+1364,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,9,66928.46
+1365,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,9,71239.74
+1366,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,10,64098.25
+1367,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,10,68313.37
+1368,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,10,72713.86
+1369,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,11,61312.77
+1370,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,11,65344.72
+1371,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,11,69553.98
+1372,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2024-25,12,65088.93
+1373,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2025-26,12,69369.20
+1374,RST-02,Reinforcement steel (TMT) - Fe 500D 16-20 mm,MT,civil,2026-27,12,73837.70
+1375,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,1,183712.90
+1376,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,1,191856.89
+1377,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,1,201374.91
+1378,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,2,184958.35
+1379,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,2,193157.55
+1380,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,2,202740.09
+1381,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,3,180806.85
+1382,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,3,188822.01
+1383,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,3,198189.47
+1384,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,4,182377.20
+1385,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,4,190461.98
+1386,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,4,199910.79
+1387,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,5,178622.80
+1388,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,5,186541.14
+1389,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,5,195795.45
+1390,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,6,172215.05
+1391,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,6,179849.34
+1392,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,6,188771.66
+1393,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,7,173280.00
+1394,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,7,180961.50
+1395,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,7,189939.00
+1396,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,8,183297.75
+1397,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,8,191423.33
+1398,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,8,200919.84
+1399,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,9,189452.80
+1400,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,9,197851.24
+1401,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,9,207666.63
+1402,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,10,171763.80
+1403,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,10,179378.08
+1404,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,10,188277.03
+1405,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,11,181546.90
+1406,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,11,189594.87
+1407,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,11,199000.67
+1408,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2024-25,12,185030.55
+1409,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2025-26,12,193232.95
+1410,PMP-02,Supply & installation of pump set - 10 HP submersible,nos,electrical,2026-27,12,202819.23
+1411,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,1,21218.66
+1412,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,1,22366.21
+1413,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,1,23831.85
+1414,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,2,20639.24
+1415,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,2,21755.45
+1416,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,2,23181.07
+1417,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,3,20793.34
+1418,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,3,21917.89
+1419,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,3,23354.15
+1420,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,4,20951.55
+1421,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,4,22084.65
+1422,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,4,23531.84
+1423,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,5,21284.41
+1424,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,5,22435.51
+1425,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,5,23905.69
+1426,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,6,19770.11
+1427,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,6,20839.32
+1428,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,6,22204.90
+1429,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,7,21422.07
+1430,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,7,22580.62
+1431,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,7,24060.31
+1432,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,8,19572.86
+1433,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,8,20631.40
+1434,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,8,21983.36
+1435,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,9,21237.15
+1436,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,9,22385.70
+1437,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,9,23852.61
+1438,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,10,19677.65
+1439,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,10,20741.86
+1440,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,10,22101.05
+1441,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,11,19920.10
+1442,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,11,20997.42
+1443,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,11,22373.36
+1444,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2024-25,12,19527.66
+1445,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2025-26,12,20583.75
+1446,FAB-01,Fabrication & machining of steel structures - light structures,MT,mechanical,2026-27,12,21932.59
+1447,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,1,931.21
+1448,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,1,995.04
+1449,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,1,1074.35
+1450,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,2,920.82
+1451,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,2,983.93
+1452,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,2,1062.36
+1453,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,3,905.09
+1454,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,3,967.12
+1455,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,3,1044.21
+1456,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,4,931.77
+1457,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,4,995.64
+1458,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,4,1075.00
+1459,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,5,927.18
+1460,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,5,990.73
+1461,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,5,1069.70
+1462,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,6,961.45
+1463,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,6,1027.35
+1464,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,6,1109.24
+1465,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,7,973.16
+1466,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,7,1039.86
+1467,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,7,1122.75
+1468,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,8,950.69
+1469,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,8,1015.85
+1470,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,8,1096.82
+1471,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,9,901.15
+1472,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,9,962.92
+1473,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,9,1039.67
+1474,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,10,917.16
+1475,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,10,980.03
+1476,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,10,1058.14
+1477,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,11,975.03
+1478,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,11,1041.86
+1479,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,11,1124.91
+1480,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2024-25,12,897.88
+1481,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2025-26,12,959.42
+1482,CBL-07,Supply & laying of XLPE cable - 11 kV 3C x 240 sqmm,RMT,electrical,2026-27,12,1035.89
+1483,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,1,21908.96
+1484,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,1,22867.54
+1485,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,1,24159.44
+1486,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,2,23094.31
+1487,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,2,24104.74
+1488,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,2,25466.54
+1489,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,3,23112.00
+1490,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,3,24123.21
+1491,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,3,25486.05
+1492,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,4,21917.81
+1493,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,4,22876.77
+1494,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,4,24169.19
+1495,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,5,22483.94
+1496,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,5,23467.67
+1497,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,5,24793.48
+1498,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,6,22019.54
+1499,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,6,22982.95
+1500,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,6,24281.37
+1501,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,7,22674.13
+1502,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,7,23666.18
+1503,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,7,25003.20
+1504,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,8,21079.67
+1505,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,8,22001.95
+1506,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,8,23244.95
+1507,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,9,21327.35
+1508,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,9,22260.47
+1509,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,9,23518.08
+1510,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,10,22366.74
+1511,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,10,23345.34
+1512,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,10,24664.23
+1513,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,11,21524.17
+1514,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,11,22465.91
+1515,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,11,23735.12
+1516,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2024-25,12,22481.73
+1517,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2025-26,12,23465.36
+1518,FAB-02,Fabrication & machining of steel structures - medium structures,MT,mechanical,2026-27,12,24791.04
+1519,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,1,373.28
+1520,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,1,400.90
+1521,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,1,432.95
+1522,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,2,393.59
+1523,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,2,422.71
+1524,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,2,456.51
+1525,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,3,391.02
+1526,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,3,419.94
+1527,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,3,453.52
+1528,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,4,378.66
+1529,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,4,406.68
+1530,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,4,439.19
+1531,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,5,389.27
+1532,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,5,418.07
+1533,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,5,451.50
+1534,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,6,370.25
+1535,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,6,397.64
+1536,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,6,429.44
+1537,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,7,378.70
+1538,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,7,406.72
+1539,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,7,439.24
+1540,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,8,367.45
+1541,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,8,394.63
+1542,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,8,426.18
+1543,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,9,392.61
+1544,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,9,421.65
+1545,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,9,455.37
+1546,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,10,391.17
+1547,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,10,420.10
+1548,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,10,453.70
+1549,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,11,394.16
+1550,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,11,423.32
+1551,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,11,457.17
+1552,EXC-03,Earthwork in excavation - soft rock,m³,civil,2024-25,12,393.22
+1553,EXC-03,Earthwork in excavation - soft rock,m³,civil,2025-26,12,422.30
+1554,EXC-03,Earthwork in excavation - soft rock,m³,civil,2026-27,12,456.07
+1555,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,1,25424.91
+1556,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,1,26796.10
+1557,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,1,28795.20
+1558,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,2,23645.66
+1559,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,2,24920.89
+1560,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,2,26780.08
+1561,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,3,25356.85
+1562,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,3,26724.37
+1563,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,3,28718.12
+1564,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,4,24479.38
+1565,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,4,25799.58
+1566,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,4,27724.32
+1567,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,5,24117.21
+1568,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,5,25417.87
+1569,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,5,27314.14
+1570,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,6,24452.64
+1571,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,6,25771.40
+1572,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,6,27694.04
+1573,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,7,23925.18
+1574,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,7,25215.49
+1575,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,7,27096.67
+1576,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,8,23793.93
+1577,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,8,25077.16
+1578,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,8,26948.01
+1579,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,9,23677.25
+1580,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,9,24954.19
+1581,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,9,26815.87
+1582,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,10,23290.78
+1583,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,10,24546.87
+1584,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,10,26378.16
+1585,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,11,24299.51
+1586,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,11,25610.00
+1587,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,11,27520.61
+1588,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2024-25,12,25249.90
+1589,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2025-26,12,26611.66
+1590,FAB-07,Fabrication & machining of steel structures - penstock liners,MT,mechanical,2026-27,12,28596.99
+1591,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,1,8842.42
+1592,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,1,9352.75
+1593,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,1,9753.71
+1594,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,2,8747.27
+1595,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,2,9252.11
+1596,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,2,9648.76
+1597,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,3,8666.96
+1598,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,3,9167.17
+1599,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,3,9560.18
+1600,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,4,8697.52
+1601,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,4,9199.48
+1602,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,4,9593.88
+1603,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,5,8474.93
+1604,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,5,8964.05
+1605,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,5,9348.35
+1606,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,6,9010.88
+1607,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,6,9530.94
+1608,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,6,9939.54
+1609,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,7,8465.33
+1610,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,7,8953.89
+1611,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,7,9337.76
+1612,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,8,8918.36
+1613,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,8,9433.07
+1614,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,8,9837.48
+1615,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,9,8955.89
+1616,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,9,9472.77
+1617,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,9,9878.88
+1618,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,10,8794.41
+1619,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,10,9301.97
+1620,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,10,9700.75
+1621,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,11,9045.80
+1622,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,11,9567.87
+1623,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,11,9978.06
+1624,RCC-03,Reinforced cement concrete - M30,m³,civil,2024-25,12,8546.51
+1625,RCC-03,Reinforced cement concrete - M30,m³,civil,2025-26,12,9039.76
+1626,RCC-03,Reinforced cement concrete - M30,m³,civil,2026-27,12,9427.30
+1627,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,1,6463.67
+1628,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,1,6779.71
+1629,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,1,7170.47
+1630,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,2,6368.41
+1631,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,2,6679.79
+1632,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,2,7064.80
+1633,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,3,6411.99
+1634,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,3,6725.50
+1635,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,3,7113.15
+1636,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,4,6328.57
+1637,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,4,6638.00
+1638,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,4,7020.60
+1639,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,5,6441.25
+1640,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,5,6756.20
+1641,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,5,7145.61
+1642,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,6,6532.77
+1643,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,6,6852.19
+1644,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,6,7247.14
+1645,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,7,6176.03
+1646,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,7,6478.01
+1647,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,7,6851.39
+1648,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,8,6421.33
+1649,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,8,6735.30
+1650,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,8,7123.51
+1651,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,9,6378.37
+1652,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,9,6690.24
+1653,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,9,7075.85
+1654,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,10,6196.58
+1655,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,10,6499.56
+1656,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,10,6874.18
+1657,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,11,6491.68
+1658,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,11,6809.09
+1659,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,11,7201.55
+1660,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2024-25,12,6159.85
+1661,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2025-26,12,6461.03
+1662,DSM-03,Dismantling & removal of old steel structures - bridges,MT,mechanical,2026-27,12,6833.43
+1663,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,1,92549.51
+1664,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,1,97079.22
+1665,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,1,102728.82
+1666,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,2,88328.92
+1667,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,2,92652.06
+1668,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,2,98044.01
+1669,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,3,89432.34
+1670,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,3,93809.49
+1671,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,3,99268.80
+1672,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,4,95087.38
+1673,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,4,99741.30
+1674,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,4,105545.82
+1675,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,5,91004.72
+1676,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,5,95458.82
+1677,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,5,101014.12
+1678,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,6,90977.13
+1679,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,6,95429.89
+1680,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,6,100983.50
+1681,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,7,89616.24
+1682,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,7,94002.39
+1683,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,7,99472.93
+1684,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,8,91878.26
+1685,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,8,96375.12
+1686,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,8,101983.74
+1687,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,9,94765.55
+1688,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,9,99403.72
+1689,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,9,105188.59
+1690,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,10,95583.92
+1691,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,10,100262.15
+1692,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,10,106096.97
+1693,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,11,87997.89
+1694,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,11,92304.83
+1695,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,11,97676.58
+1696,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2024-25,12,92641.46
+1697,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2025-26,12,97175.67
+1698,RST-04H,Reinforcement steel (TMT) - Fe 550D (hilly/remote area),MT,civil,2026-27,12,102830.88
+1699,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,1,1942.37
+1700,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,1,2030.36
+1701,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,1,2178.76
+1702,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,2,1971.02
+1703,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,2,2060.30
+1704,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,2,2210.89
+1705,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,3,1938.47
+1706,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,3,2026.28
+1707,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,3,2174.38
+1708,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,4,1929.12
+1709,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,4,2016.51
+1710,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,4,2163.89
+1711,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,5,1943.34
+1712,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,5,2031.38
+1713,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,5,2179.85
+1714,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,6,1964.78
+1715,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,6,2053.78
+1716,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,6,2203.89
+1717,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,7,1948.99
+1718,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,7,2037.28
+1719,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,7,2186.19
+1720,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,8,1943.34
+1721,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,8,2031.38
+1722,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,8,2179.85
+1723,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,9,2010.77
+1724,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,9,2101.86
+1725,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,9,2255.48
+1726,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,10,1996.74
+1727,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,10,2087.19
+1728,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,10,2239.74
+1729,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,11,1917.81
+1730,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,11,2004.69
+1731,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,11,2151.21
+1732,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2024-25,12,2007.46
+1733,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2025-26,12,2098.40
+1734,TRN-03H,Transportation of materials - 50-100 km (hilly/remote area),MT,mechanical,2026-27,12,2251.77
+1735,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,1,368842.39
+1736,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,1,388432.45
+1737,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,1,411777.43
+1738,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,2,343870.54
+1739,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,2,362134.29
+1740,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,2,383898.74
+1741,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,3,359188.50
+1742,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,3,378265.83
+1743,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,3,400999.79
+1744,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,4,348572.80
+1745,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,4,367086.30
+1746,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,4,389148.36
+1747,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,5,364745.72
+1748,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,5,384118.20
+1749,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,5,407203.89
+1750,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,6,346934.13
+1751,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,6,365360.60
+1752,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,6,387318.95
+1753,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,7,362323.34
+1754,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,7,381567.17
+1755,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,7,404499.54
+1756,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,8,347504.10
+1757,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,8,365960.84
+1758,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,8,387955.27
+1759,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,9,356623.63
+1760,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,9,375564.74
+1761,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,9,398136.36
+1762,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,10,372226.59
+1763,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,10,391996.40
+1764,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,10,415555.57
+1765,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,11,351992.62
+1766,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,11,370687.76
+1767,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,11,392966.27
+1768,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2024-25,12,369626.09
+1769,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2025-26,12,389257.79
+1770,PNL-03H,Supply & installation of panel - APFC (hilly/remote area),nos,electrical,2026-27,12,412652.37
+1771,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,1,7737.41
+1772,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,1,8310.51
+1773,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,1,8723.28
+1774,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,2,7654.78
+1775,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,2,8221.75
+1776,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,2,8630.11
+1777,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,3,7131.67
+1778,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,3,7659.90
+1779,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,3,8040.35
+1780,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,4,7614.20
+1781,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,4,8178.17
+1782,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,4,8584.36
+1783,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,5,7032.80
+1784,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,5,7553.71
+1785,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,5,7928.89
+1786,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,6,7299.15
+1787,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,6,7839.79
+1788,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,6,8229.18
+1789,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,7,7651.83
+1790,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,7,8218.58
+1791,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,7,8626.78
+1792,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,8,7517.55
+1793,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,8,8074.35
+1794,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,8,8475.39
+1795,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,9,7402.45
+1796,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,9,7950.73
+1797,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,9,8345.63
+1798,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,10,7295.47
+1799,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,10,7835.82
+1800,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,10,8225.02
+1801,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,11,7608.30
+1802,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,11,8171.83
+1803,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,11,8577.71
+1804,BRK-05,Brick masonry - in superstructure,m³,civil,2024-25,12,7533.04
+1805,BRK-05,Brick masonry - in superstructure,m³,civil,2025-26,12,8091.00
+1806,BRK-05,Brick masonry - in superstructure,m³,civil,2026-27,12,8492.86
+1807,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,1,58150.71
+1808,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,1,62307.07
+1809,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,1,67075.19
+1810,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,2,60624.22
+1811,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,2,64957.37
+1812,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,2,69928.31
+1813,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,3,56762.28
+1814,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,3,60819.40
+1815,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,3,65473.68
+1816,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,4,56412.26
+1817,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,4,60444.36
+1818,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,4,65069.93
+1819,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,5,59171.61
+1820,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,5,63400.94
+1821,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,5,68252.77
+1822,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,6,61090.91
+1823,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,6,65457.42
+1824,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,6,70466.63
+1825,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,7,56861.45
+1826,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,7,60925.66
+1827,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,7,65588.07
+1828,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,8,56878.96
+1829,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,8,60944.41
+1830,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,8,65608.26
+1831,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,9,56231.41
+1832,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,9,60250.58
+1833,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,9,64861.33
+1834,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,10,60443.37
+1835,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,10,64763.60
+1836,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,10,69719.71
+1837,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,11,56738.95
+1838,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,11,60794.40
+1839,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,11,65446.76
+1840,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2024-25,12,58354.89
+1841,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2025-26,12,62525.84
+1842,STL-06,Supply of structural steel - hollow sections,MT,mechanical,2026-27,12,67310.71

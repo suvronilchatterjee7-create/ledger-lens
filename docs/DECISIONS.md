@@ -1,0 +1,23 @@
+# Engine decisions
+
+Where the master prompt (`MASTER_PROMPT.md`) and the dataset (`backend/data/DATASET_README.md`) differ, or where something was unspecified, these are the choices made and why.
+
+| # | Decision | Why |
+|---|---|---|
+| 1 | The engine covers all **51 codes in the dataset's answer key**, not only the ~25 in the master prompt §4 (adds procurement `PROC_*`, billing `BILL_*`, `VAR_*`, `EOT_*`). | The dataset follows `DATASET_PROMPT.md`, which extends the data model with tenders, committees, sanctions, bills and variations. |
+| 2 | Raw data is read from the dataset CSVs (`backend/data/raw/`); only engine output (runs, flags, reasons, comments, audit log) is stored in SQLite. | Phase 3 (upload into the database) is not built yet. The engine reads a folder, so pointing `LL_DATA_DIR` at validated uploads later needs no engine change. |
+| 3 | `DUP_EXACT_INVOICE` ignores case, spaces, `/`, `-`, `.` and `_` but **keeps** leading zeros. Zero-padding differences (`INV-256` vs `INV-0256`) are `DUP_FUZZY_INVOICE`. | That is how the answer key separates the two codes. The prompt's "strip leading zeros" for exact matches would merge them. |
+| 4 | Fuzzy invoice numbers: equal once zero padding is ignored, or ≥ 90 similarity **with identical digits**. Zeros are stripped per number group before separators are dropped. | A plain similarity ratio matched consecutive numbers (`00102` vs `00062`), which are different invoices (7 false alarms). Stripping zeros after removing separators merged `2026-0307` into one number. |
+| 5 | A reused payment reference is flagged on the record entered later (higher id), not the later date. | Matches the answer key; dates on the reused reference can be earlier than the original. |
+| 6 | `RULE_ROUND_AMOUNT` exempts payments whose invoice is a documented fixed lump-sum fee. | 47 legitimate look-alikes in `hard_negatives.csv` are such fees. The exemption is visible in the code and config. |
+| 7 | `BILL_AFTER_COMPLETION_NO_EOT` flags only the **first** bill that runs past the completion date on an agreement. | The answer key labels that bill; later bills follow from it and would add 9 duplicate alerts. |
+| 8 | `BILL_DUPLICATE_RA` requires at least one non-whole quantity to repeat. | Whole-number counts (1 pump, 2 nos) legitimately recur (3 false alarms). Cost: 1 of 6 planted duplicates (a repeat of "3 units") is missed. |
+| 9 | `BILL_MISSING_DEDUCTION` is skipped when the expected deduction is under ₹1. | Bills of ₹11–₹41 cannot carry a rupee of deduction (4 false alarms). Rates (1% labour cess, 2% income-tax TDS, 2% GST-TDS) were measured from the data. |
+| 10 | `BILL_CUMULATIVE_EXCEEDS_SANCTION` allows 10% over approved basic + variations. | Same allowance as quantity-over-estimate. Labelled cases are 13–24% over; unlabelled ones 0.4–6%. |
+| 11 | `PROC_AWARD_ABOVE_ESTIMATE` uses the margin alone (> 10% above the latest base estimate). | Every tender carries a generic committee remark, so "no remark" cannot be tested literally. Labelled awards are 11–20% over; all others under 6%. |
+| 12 | Peer outlier, vendor spike and Isolation Forest run on **direct-supply invoices only**. | Running-account invoices follow contract values in crores, a different population already screened by the billing checks. Mixing them gave 1,312 vendor-spike alerts. |
+| 13 | `STAT_AMOUNT_OUTLIER`, `STAT_VENDOR_SPIKE` and `ML_ISOLATION_FOREST` are **supporting evidence** (weight 20) and form one correlated group: only the strongest counts. | On this dataset, 174 clean direct invoices are already ≥ 5× their peer median, so no threshold separates the 25 planted outliers (catching them would add ~200 false alarms). The three signals describe one fact ("large amount"); stacking them produced all 94 unlabelled flags. |
+| 14 | Weights are tiered (medium 45, high 80, critical 120) instead of the prompt's 10–40 ranges. | With the prompt's ranges a single signal can never pass ~49, so nothing could reach the high or critical bands the answer key expects. Tiering gives 99.1% band agreement. |
+| 15 | Scores are capped at 99. | Several strong signals round to 100, which reads as certainty; an indicator never is. |
+| 16 | No authentication on the API yet. | Phase 5 (JWT, roles) is not built; the API is for local use. CORS allows only localhost:8090 and the published site. |
+| 17 | Explanations: template by default; `EXPLAIN_MODE=llm` with `OLLAMA_URL` rewrites the same structured reasons with a local model, falling back to the template on any error. A post-filter removes banned words. | Works fully offline; only structured reasons are ever sent to a model. |

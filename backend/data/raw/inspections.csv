@@ -1,0 +1,663 @@
+id,work_id,inspected_on,inspector_official_id,quality_rating,observations,defects_found
+1,1,2026-10-08,274,4,Site safety measures adequate,1
+2,1,2025-11-28,10,4,Workmanship satisfactory,2
+3,1,2026-01-15,274,4,Honeycombing observed in RCC; rectification advised,0
+4,1,2026-07-08,274,3,Workmanship satisfactory,1
+5,1,2026-06-09,274,3,Material test reports pending,2
+6,2,2026-06-29,15,3,Curing inadequate,1
+7,2,2026-06-15,15,4,Welding defects observed in joints; to be redone,0
+8,2,2026-07-10,15,3,Painting thickness below specification at few locations,0
+9,2,2026-08-10,15,1,Welding defects observed in joints; to be redone,4
+10,2,2026-08-07,10,3,Painting thickness below specification at few locations,3
+11,3,2026-11-23,274,1,Alignment and levels verified,3
+12,3,2026-03-12,274,5,Quality of bricks below standard,0
+13,3,2026-11-26,10,3,Honeycombing observed in RCC; rectification advised,0
+14,4,2025-09-29,273,4,Honeycombing observed in RCC; rectification advised,0
+15,4,2026-04-07,275,4,Work as per approved drawings,0
+16,5,2026-03-31,273,3,Material test reports pending,3
+17,5,2026-09-02,273,4,Quality of bricks below standard,1
+18,5,2025-12-29,273,3,Honeycombing observed in RCC; rectification advised,0
+19,5,2026-04-20,275,2,Honeycombing observed in RCC; rectification advised,3
+20,5,2025-11-24,273,4,Site safety measures adequate,0
+21,6,2025-04-08,10,3,Work as per approved drawings,0
+22,6,2024-12-26,10,4,Quality of bricks below standard,0
+23,6,2025-01-21,10,5,Honeycombing observed in RCC; rectification advised,0
+24,7,2025-08-20,15,5,Painting thickness below specification at few locations,0
+25,7,2025-01-24,15,4,Workmanship satisfactory,1
+26,8,2026-02-16,10,4,Site safety measures adequate,1
+27,8,2026-02-24,10,3,Quality of bricks below standard,1
+28,8,2026-06-02,10,4,Workmanship satisfactory,0
+29,8,2025-12-02,10,4,Site safety measures adequate,0
+30,8,2026-01-05,10,3,Work as per approved drawings,2
+31,9,2026-09-18,274,4,Workmanship satisfactory,0
+32,9,2026-06-29,10,1,Material test reports pending,6
+33,9,2026-05-18,274,4,Painting thickness below specification at few locations,0
+34,9,2026-06-08,274,3,Alignment and levels verified,0
+35,9,2026-03-11,10,3,Site safety measures adequate,1
+36,10,2026-05-18,275,5,Work as per approved drawings,0
+37,10,2025-11-24,275,1,Quality of bricks below standard,3
+38,11,2026-01-27,282,1,Workmanship satisfactory,3
+39,11,2026-06-02,275,3,Material test reports pending,0
+40,11,2026-01-19,275,3,Welding defects observed in joints; to be redone,1
+41,11,2026-07-07,275,4,Curing inadequate,0
+42,11,2026-11-30,282,3,Curing inadequate,0
+43,14,2026-06-09,21,3,Quality of bricks below standard,2
+44,14,2026-01-15,276,3,Workmanship satisfactory,2
+45,14,2026-10-16,276,4,Site safety measures adequate,0
+46,15,2025-10-29,276,4,Site safety measures adequate,0
+47,15,2026-11-24,281,3,Workmanship satisfactory,0
+48,15,2026-08-12,276,5,Alignment and levels verified,0
+49,16,2026-05-04,276,4,Welding defects observed in joints; to be redone,0
+50,16,2025-09-29,281,2,Material test reports pending,0
+51,16,2025-05-15,281,4,Welding defects observed in joints; to be redone,0
+52,16,2026-07-07,276,5,Painting thickness below specification at few locations,0
+53,17,2026-06-08,281,5,Alignment and levels verified,0
+54,17,2025-10-06,276,3,Alignment and levels verified,2
+55,18,2025-07-14,21,3,Honeycombing observed in RCC; rectification advised,1
+56,18,2026-06-26,21,2,Work as per approved drawings,4
+57,19,2026-03-26,15,4,Work as per approved drawings,0
+58,19,2025-07-04,10,5,Material test reports pending,0
+59,20,2025-07-10,11,4,Quality of bricks below standard,0
+60,20,2025-05-12,11,3,Welding defects observed in joints; to be redone,2
+61,21,2026-09-14,10,4,Work as per approved drawings,0
+62,21,2026-02-18,10,3,Site safety measures adequate,0
+63,21,2026-10-05,274,4,Welding defects observed in joints; to be redone,1
+64,21,2026-06-15,274,4,Painting thickness below specification at few locations,0
+65,22,2026-04-20,15,4,Alignment and levels verified,0
+66,22,2026-07-13,10,3,Site safety measures adequate,1
+67,22,2026-04-30,15,3,Painting thickness below specification at few locations,1
+68,23,2026-11-23,275,4,Material test reports pending,0
+69,23,2026-06-01,282,4,Welding defects observed in joints; to be redone,1
+70,23,2026-01-06,282,4,Painting thickness below specification at few locations,0
+71,23,2026-06-15,275,3,Site safety measures adequate,2
+72,24,2026-06-09,282,3,Site safety measures adequate,0
+73,24,2026-07-28,282,2,Alignment and levels verified,2
+74,24,2026-08-13,275,2,Alignment and levels verified,3
+75,25,2026-07-27,275,4,Curing inadequate,0
+76,25,2026-09-07,273,5,Workmanship satisfactory,0
+77,25,2026-09-14,275,2,Alignment and levels verified,3
+78,26,2026-08-24,275,2,Workmanship satisfactory,4
+79,26,2026-06-29,282,4,Painting thickness below specification at few locations,0
+80,26,2026-06-29,282,4,Curing inadequate,1
+81,26,2026-09-21,282,5,Workmanship satisfactory,0
+82,27,2026-01-22,10,1,Alignment and levels verified,1
+83,27,2026-10-16,15,3,Material test reports pending,0
+84,27,2025-09-08,15,4,Painting thickness below specification at few locations,2
+85,28,2025-12-23,15,2,Site safety measures adequate,4
+86,28,2026-01-15,15,3,Site safety measures adequate,0
+87,28,2026-08-10,10,5,Curing inadequate,0
+88,28,2025-02-12,15,5,Quality of bricks below standard,0
+89,29,2025-05-14,10,2,Honeycombing observed in RCC; rectification advised,2
+90,29,2025-11-03,274,3,Site safety measures adequate,2
+91,30,2025-03-18,15,4,Honeycombing observed in RCC; rectification advised,1
+92,30,2025-10-06,10,4,Painting thickness below specification at few locations,0
+93,30,2025-07-08,10,4,Painting thickness below specification at few locations,0
+94,30,2025-09-03,10,4,Honeycombing observed in RCC; rectification advised,0
+95,35,2025-11-28,58,2,Site safety measures adequate,0
+96,35,2025-08-12,300,5,Alignment and levels verified,1
+97,35,2025-09-22,58,4,Painting thickness below specification at few locations,1
+98,35,2025-06-09,300,3,Site safety measures adequate,1
+99,36,2026-05-04,299,3,Site safety measures adequate,2
+100,36,2026-05-28,58,4,Curing inadequate,0
+101,36,2026-07-02,58,4,Site safety measures adequate,0
+102,37,2026-01-16,300,4,Site safety measures adequate,0
+103,37,2026-01-28,58,3,Curing inadequate,1
+104,37,2025-07-16,58,5,Painting thickness below specification at few locations,0
+105,38,2026-03-02,299,4,Site safety measures adequate,0
+106,38,2025-09-22,58,4,Painting thickness below specification at few locations,1
+107,38,2025-10-20,299,4,Painting thickness below specification at few locations,0
+108,41,2026-05-27,68,3,Material test reports pending,0
+109,41,2025-12-18,68,4,Workmanship satisfactory,1
+110,42,2026-04-03,253,4,Site safety measures adequate,1
+111,42,2026-06-01,68,2,Honeycombing observed in RCC; rectification advised,3
+112,42,2025-12-29,68,4,Painting thickness below specification at few locations,0
+113,42,2026-04-29,253,2,Welding defects observed in joints; to be redone,4
+114,43,2026-10-07,253,3,Quality of bricks below standard,1
+115,43,2026-09-08,253,3,Site safety measures adequate,3
+116,44,2025-12-12,299,3,Quality of bricks below standard,1
+117,44,2026-05-18,299,2,Work as per approved drawings,1
+118,44,2026-04-20,58,1,Material test reports pending,4
+119,44,2026-06-04,58,4,Site safety measures adequate,0
+120,44,2026-03-30,58,5,Material test reports pending,0
+121,45,2025-12-08,58,5,Welding defects observed in joints; to be redone,0
+122,45,2026-07-07,58,3,Work as per approved drawings,1
+123,45,2026-08-07,299,2,Work as per approved drawings,2
+124,45,2026-09-28,58,2,Painting thickness below specification at few locations,0
+125,46,2026-06-15,300,4,Alignment and levels verified,0
+126,46,2026-07-13,58,3,Site safety measures adequate,0
+127,46,2026-09-11,300,4,Welding defects observed in joints; to be redone,0
+128,46,2026-10-19,58,5,Material test reports pending,1
+129,49,2025-11-17,48,2,Site safety measures adequate,4
+130,49,2026-10-27,48,5,Welding defects observed in joints; to be redone,0
+131,49,2025-06-11,49,4,Curing inadequate,0
+132,49,2026-02-03,49,3,Site safety measures adequate,1
+133,49,2026-05-06,48,3,Site safety measures adequate,0
+134,50,2026-06-01,53,2,Curing inadequate,1
+135,50,2025-09-22,53,4,Quality of bricks below standard,0
+136,50,2025-12-29,48,2,Welding defects observed in joints; to be redone,1
+137,51,2026-04-02,68,3,Curing inadequate,2
+138,51,2026-07-13,68,3,Welding defects observed in joints; to be redone,0
+139,51,2026-11-16,68,4,Painting thickness below specification at few locations,0
+140,52,2026-10-26,68,1,Work as per approved drawings,4
+141,52,2026-08-31,253,4,Material test reports pending,0
+142,52,2026-11-20,68,3,Workmanship satisfactory,1
+143,53,2026-08-03,58,4,Painting thickness below specification at few locations,0
+144,53,2026-10-29,300,4,Painting thickness below specification at few locations,0
+145,54,2025-10-27,299,4,Site safety measures adequate,0
+146,54,2026-06-18,58,4,Quality of bricks below standard,0
+147,54,2025-09-08,299,1,Honeycombing observed in RCC; rectification advised,4
+148,55,2025-10-13,58,3,Honeycombing observed in RCC; rectification advised,1
+149,55,2025-11-03,299,4,Curing inadequate,0
+150,55,2026-02-04,299,4,Quality of bricks below standard,0
+151,55,2026-01-05,58,3,Site safety measures adequate,1
+152,55,2026-03-09,299,5,Workmanship satisfactory,0
+153,56,2026-04-24,68,4,Workmanship satisfactory,1
+154,56,2026-10-30,68,4,Honeycombing observed in RCC; rectification advised,0
+155,56,2026-05-15,254,2,Welding defects observed in joints; to be redone,2
+156,57,2026-08-25,68,4,Work as per approved drawings,0
+157,57,2025-06-20,68,4,Curing inadequate,0
+158,57,2026-07-20,253,3,Quality of bricks below standard,1
+159,57,2026-01-02,68,4,Material test reports pending,0
+160,58,2026-09-15,253,3,Honeycombing observed in RCC; rectification advised,2
+161,58,2026-02-24,68,2,Workmanship satisfactory,5
+162,58,2026-09-08,253,4,Honeycombing observed in RCC; rectification advised,0
+163,58,2025-06-23,69,4,Honeycombing observed in RCC; rectification advised,0
+164,59,2026-08-21,68,5,Material test reports pending,0
+165,59,2026-10-26,253,5,Honeycombing observed in RCC; rectification advised,0
+166,59,2026-04-13,253,2,Painting thickness below specification at few locations,1
+167,59,2026-06-22,68,3,Site safety measures adequate,0
+168,60,2025-02-28,69,3,Alignment and levels verified,0
+169,60,2025-12-05,68,5,Quality of bricks below standard,0
+170,60,2025-06-23,69,2,Site safety measures adequate,1
+171,60,2025-05-12,69,2,Site safety measures adequate,1
+172,60,2025-07-07,68,5,Quality of bricks below standard,0
+173,61,2026-11-26,68,3,Workmanship satisfactory,2
+174,61,2026-02-05,68,4,Work as per approved drawings,1
+175,61,2026-05-29,68,3,Alignment and levels verified,1
+176,61,2026-08-21,254,3,Site safety measures adequate,3
+177,62,2025-07-10,73,4,Honeycombing observed in RCC; rectification advised,0
+178,62,2025-09-01,68,1,Alignment and levels verified,3
+179,63,2026-01-05,68,5,Alignment and levels verified,1
+180,63,2026-08-12,68,4,Quality of bricks below standard,0
+181,63,2025-09-22,68,4,Curing inadequate,0
+182,63,2026-09-11,254,5,Painting thickness below specification at few locations,0
+183,64,2025-04-15,48,3,Honeycombing observed in RCC; rectification advised,0
+184,64,2024-12-06,49,3,Work as per approved drawings,1
+185,64,2025-03-04,49,2,Work as per approved drawings,1
+186,64,2024-10-23,49,4,Curing inadequate,0
+187,64,2024-12-13,48,5,Material test reports pending,0
+188,65,2025-01-01,53,3,Honeycombing observed in RCC; rectification advised,0
+189,65,2024-10-16,48,3,Site safety measures adequate,2
+190,66,2025-03-03,48,4,Workmanship satisfactory,0
+191,66,2024-12-30,53,5,Workmanship satisfactory,2
+192,66,2025-01-29,53,1,Welding defects observed in joints; to be redone,3
+193,67,2025-05-20,49,4,Quality of bricks below standard,0
+194,67,2025-03-18,48,3,Welding defects observed in joints; to be redone,1
+195,67,2025-03-27,48,3,Quality of bricks below standard,3
+196,67,2024-11-25,49,3,Painting thickness below specification at few locations,1
+197,67,2025-08-21,49,2,Painting thickness below specification at few locations,1
+198,68,2025-09-29,300,3,Site safety measures adequate,2
+199,68,2025-04-03,300,3,Curing inadequate,0
+200,69,2025-03-20,299,3,Quality of bricks below standard,2
+201,69,2026-11-24,299,4,Quality of bricks below standard,0
+202,69,2025-08-28,58,5,Honeycombing observed in RCC; rectification advised,0
+203,70,2026-06-08,106,4,Alignment and levels verified,0
+204,70,2026-10-09,111,3,Honeycombing observed in RCC; rectification advised,1
+205,70,2026-02-19,106,3,Quality of bricks below standard,1
+206,71,2026-08-03,106,4,Quality of bricks below standard,0
+207,71,2026-04-03,107,4,Painting thickness below specification at few locations,0
+208,71,2026-09-25,107,4,Curing inadequate,0
+209,71,2026-04-02,107,4,Painting thickness below specification at few locations,1
+210,71,2026-08-03,106,3,Alignment and levels verified,0
+211,72,2025-03-13,96,4,Work as per approved drawings,0
+212,72,2025-05-08,101,4,Workmanship satisfactory,0
+213,72,2025-08-27,96,4,Honeycombing observed in RCC; rectification advised,0
+214,73,2024-12-10,96,4,Site safety measures adequate,0
+215,73,2025-02-03,101,4,Workmanship satisfactory,0
+216,73,2025-03-24,96,3,Honeycombing observed in RCC; rectification advised,0
+217,73,2025-02-20,96,1,Quality of bricks below standard,5
+218,73,2025-03-13,96,3,Quality of bricks below standard,4
+219,74,2025-04-07,97,2,Curing inadequate,2
+220,74,2025-03-12,97,1,Alignment and levels verified,4
+221,74,2025-07-18,97,4,Site safety measures adequate,0
+222,75,2024-11-18,97,1,Honeycombing observed in RCC; rectification advised,5
+223,75,2024-12-17,96,4,Curing inadequate,0
+224,75,2025-02-17,97,1,Welding defects observed in joints; to be redone,3
+225,75,2024-11-18,97,3,Site safety measures adequate,3
+226,75,2025-04-03,97,4,Work as per approved drawings,1
+227,76,2025-02-26,96,3,Material test reports pending,0
+228,76,2025-05-13,101,2,Curing inadequate,0
+229,76,2025-04-07,96,4,Workmanship satisfactory,0
+230,77,2026-05-11,111,5,Curing inadequate,0
+231,77,2026-06-18,106,4,Painting thickness below specification at few locations,0
+232,77,2026-06-03,106,3,Alignment and levels verified,1
+233,78,2025-11-19,107,3,Material test reports pending,0
+234,78,2026-03-02,107,5,Honeycombing observed in RCC; rectification advised,0
+235,79,2026-09-29,106,4,Work as per approved drawings,0
+236,79,2026-08-10,111,2,Painting thickness below specification at few locations,3
+237,80,2026-07-14,106,2,Material test reports pending,4
+238,80,2026-03-05,111,3,Work as per approved drawings,1
+239,81,2024-11-01,96,3,Curing inadequate,0
+240,81,2025-02-21,96,4,Alignment and levels verified,0
+241,81,2025-08-14,101,5,Quality of bricks below standard,0
+242,81,2025-10-08,101,4,Alignment and levels verified,0
+243,81,2025-01-09,101,3,Welding defects observed in joints; to be redone,0
+244,82,2026-01-16,96,5,Workmanship satisfactory,2
+245,82,2025-04-02,97,3,Material test reports pending,2
+246,83,2025-05-08,101,4,Painting thickness below specification at few locations,0
+247,83,2026-08-25,101,4,Work as per approved drawings,0
+248,83,2025-12-11,101,4,Painting thickness below specification at few locations,0
+249,83,2026-10-26,96,4,Painting thickness below specification at few locations,0
+250,83,2025-03-17,101,3,Quality of bricks below standard,2
+251,84,2025-06-23,106,3,Material test reports pending,0
+252,84,2025-01-27,106,3,Material test reports pending,2
+253,84,2025-07-15,106,4,Honeycombing observed in RCC; rectification advised,0
+254,84,2025-07-14,106,4,Welding defects observed in joints; to be redone,0
+255,84,2025-04-08,107,4,Work as per approved drawings,1
+256,85,2025-06-02,106,5,Alignment and levels verified,0
+257,85,2024-12-12,106,3,Workmanship satisfactory,0
+258,85,2025-05-05,106,4,Welding defects observed in joints; to be redone,2
+259,86,2025-01-16,106,2,Welding defects observed in joints; to be redone,1
+260,86,2025-04-07,107,4,Curing inadequate,0
+261,87,2026-07-27,86,2,Alignment and levels verified,3
+262,87,2026-08-20,86,3,Site safety measures adequate,3
+263,87,2026-07-09,86,3,Honeycombing observed in RCC; rectification advised,1
+264,88,2026-07-27,257,4,Painting thickness below specification at few locations,0
+265,88,2026-06-08,257,4,Quality of bricks below standard,0
+266,88,2026-08-24,86,3,Site safety measures adequate,1
+267,89,2026-10-15,86,3,Quality of bricks below standard,2
+268,89,2026-10-15,86,5,Alignment and levels verified,0
+269,89,2026-11-09,258,3,Material test reports pending,3
+270,89,2026-11-16,258,3,Painting thickness below specification at few locations,2
+271,90,2026-03-04,106,3,Site safety measures adequate,2
+272,90,2026-10-20,111,3,Curing inadequate,2
+273,90,2026-07-15,106,3,Work as per approved drawings,1
+274,90,2026-03-23,111,4,Workmanship satisfactory,0
+275,90,2026-09-03,111,5,Curing inadequate,0
+276,91,2026-11-23,107,3,Painting thickness below specification at few locations,0
+277,91,2026-08-24,107,4,Welding defects observed in joints; to be redone,1
+278,91,2026-10-26,107,4,Workmanship satisfactory,0
+279,92,2026-04-08,107,3,Welding defects observed in joints; to be redone,1
+280,92,2026-06-08,106,5,Quality of bricks below standard,1
+281,92,2026-07-20,107,2,Alignment and levels verified,2
+282,92,2026-10-26,107,3,Painting thickness below specification at few locations,0
+283,92,2025-11-03,106,5,Workmanship satisfactory,1
+284,93,2026-10-19,106,4,Welding defects observed in joints; to be redone,0
+285,93,2026-11-02,106,4,Curing inadequate,0
+286,93,2026-04-07,106,2,Workmanship satisfactory,3
+287,93,2026-06-29,107,1,Work as per approved drawings,2
+288,93,2026-04-03,106,2,Workmanship satisfactory,0
+289,94,2026-11-30,107,3,Quality of bricks below standard,0
+290,94,2026-06-03,107,3,Alignment and levels verified,0
+291,94,2026-10-30,106,4,Alignment and levels verified,0
+292,94,2026-11-20,106,3,Work as per approved drawings,2
+293,94,2026-05-29,107,4,Quality of bricks below standard,0
+294,95,2026-10-05,111,2,Welding defects observed in joints; to be redone,1
+295,95,2025-12-02,111,3,Honeycombing observed in RCC; rectification advised,1
+296,96,2026-05-11,107,4,Work as per approved drawings,0
+297,96,2025-07-31,107,3,Painting thickness below specification at few locations,3
+298,96,2026-03-16,107,4,Site safety measures adequate,0
+299,96,2025-03-26,106,4,Quality of bricks below standard,0
+300,96,2025-03-26,106,3,Honeycombing observed in RCC; rectification advised,0
+301,97,2025-08-25,106,4,Work as per approved drawings,0
+302,97,2026-09-11,111,5,Honeycombing observed in RCC; rectification advised,0
+303,97,2026-08-31,106,3,Painting thickness below specification at few locations,1
+304,97,2025-12-01,106,3,Curing inadequate,0
+305,98,2025-08-07,111,5,Workmanship satisfactory,0
+306,98,2026-06-22,106,2,Quality of bricks below standard,4
+307,98,2026-04-21,111,1,Workmanship satisfactory,2
+308,98,2026-03-23,106,3,Workmanship satisfactory,0
+309,99,2026-10-13,144,4,Honeycombing observed in RCC; rectification advised,0
+310,99,2026-11-18,144,3,Welding defects observed in joints; to be redone,2
+311,99,2026-05-04,285,5,Quality of bricks below standard,1
+312,99,2026-06-17,144,3,Workmanship satisfactory,1
+313,99,2026-10-26,285,4,Site safety measures adequate,0
+314,100,2026-04-20,291,2,Work as per approved drawings,0
+315,100,2026-06-01,291,3,Material test reports pending,0
+316,100,2026-05-15,144,4,Welding defects observed in joints; to be redone,0
+317,100,2026-04-13,144,4,Alignment and levels verified,1
+318,100,2026-06-12,144,5,Honeycombing observed in RCC; rectification advised,0
+319,101,2025-08-20,134,4,Material test reports pending,0
+320,101,2025-07-10,286,2,Site safety measures adequate,1
+321,101,2025-09-22,134,5,Site safety measures adequate,0
+322,101,2025-09-26,134,3,Welding defects observed in joints; to be redone,1
+323,102,2026-06-01,134,5,Work as per approved drawings,0
+324,102,2026-05-04,286,1,Painting thickness below specification at few locations,3
+325,102,2026-01-09,134,2,Alignment and levels verified,5
+326,103,2026-02-03,134,4,Quality of bricks below standard,0
+327,103,2026-04-13,134,1,Curing inadequate,3
+328,103,2026-01-29,134,1,Painting thickness below specification at few locations,1
+329,103,2026-02-27,134,5,Site safety measures adequate,1
+330,103,2026-01-27,134,4,Painting thickness below specification at few locations,0
+331,104,2026-03-09,139,4,Curing inadequate,0
+332,104,2026-08-06,297,3,Curing inadequate,1
+333,104,2026-07-08,134,5,Work as per approved drawings,0
+334,104,2026-09-07,297,3,Alignment and levels verified,2
+335,105,2025-08-25,124,2,Material test reports pending,2
+336,105,2026-07-20,298,3,Curing inadequate,0
+337,105,2025-12-29,129,4,Welding defects observed in joints; to be redone,0
+338,106,2025-06-10,124,5,Painting thickness below specification at few locations,0
+339,106,2025-11-17,129,4,Painting thickness below specification at few locations,0
+340,106,2026-07-03,124,4,Welding defects observed in joints; to be redone,0
+341,107,2025-07-21,129,4,Welding defects observed in joints; to be redone,0
+342,107,2026-02-25,124,4,Workmanship satisfactory,1
+343,107,2025-08-29,124,5,Welding defects observed in joints; to be redone,1
+344,107,2025-05-02,124,3,Quality of bricks below standard,1
+345,108,2026-02-20,124,3,Quality of bricks below standard,3
+346,108,2026-11-09,124,5,Alignment and levels verified,0
+347,108,2026-10-05,292,3,Curing inadequate,0
+348,108,2026-04-02,124,4,Honeycombing observed in RCC; rectification advised,0
+349,108,2026-03-09,124,2,Curing inadequate,2
+350,109,2026-03-02,124,5,Honeycombing observed in RCC; rectification advised,0
+351,109,2026-06-08,124,4,Quality of bricks below standard,0
+352,110,2026-06-10,298,3,Honeycombing observed in RCC; rectification advised,0
+353,110,2026-09-07,298,5,Work as per approved drawings,0
+354,111,2026-02-06,134,4,Curing inadequate,0
+355,111,2026-08-05,134,3,Painting thickness below specification at few locations,0
+356,111,2026-10-09,297,3,Material test reports pending,1
+357,111,2026-06-26,134,4,Work as per approved drawings,0
+358,111,2026-09-14,297,4,Workmanship satisfactory,0
+359,112,2026-03-10,134,3,Workmanship satisfactory,0
+360,112,2026-10-26,297,3,Honeycombing observed in RCC; rectification advised,0
+361,112,2026-01-12,134,2,Curing inadequate,0
+362,112,2026-06-29,134,3,Curing inadequate,1
+363,112,2026-05-04,297,5,Quality of bricks below standard,0
+364,113,2026-05-04,297,4,Workmanship satisfactory,0
+365,113,2026-08-17,134,3,Welding defects observed in joints; to be redone,0
+366,113,2026-02-18,139,3,Site safety measures adequate,3
+367,114,2026-08-05,144,3,Painting thickness below specification at few locations,1
+368,114,2026-02-04,144,4,Material test reports pending,0
+369,114,2026-10-05,285,4,Work as per approved drawings,0
+370,115,2026-01-19,285,3,Honeycombing observed in RCC; rectification advised,2
+371,115,2025-12-15,144,4,Quality of bricks below standard,0
+372,115,2025-11-18,144,3,Workmanship satisfactory,1
+373,115,2026-06-03,144,2,Quality of bricks below standard,2
+374,116,2026-01-22,291,4,Site safety measures adequate,0
+375,116,2026-03-18,291,3,Site safety measures adequate,0
+376,116,2026-09-14,291,4,Painting thickness below specification at few locations,1
+377,116,2026-04-27,144,2,Material test reports pending,0
+378,116,2026-10-05,291,5,Curing inadequate,0
+379,117,2026-05-11,285,3,Material test reports pending,1
+380,117,2026-07-30,285,3,Site safety measures adequate,0
+381,117,2026-04-06,285,4,Alignment and levels verified,0
+382,118,2025-01-06,134,4,Curing inadequate,1
+383,118,2025-02-27,134,3,Curing inadequate,1
+384,119,2025-06-06,134,4,Work as per approved drawings,0
+385,119,2024-11-20,134,2,Curing inadequate,2
+386,120,2025-05-27,285,5,Alignment and levels verified,0
+387,120,2025-02-17,144,5,Curing inadequate,0
+388,120,2026-11-02,285,3,Painting thickness below specification at few locations,1
+389,120,2025-09-12,285,2,Work as per approved drawings,3
+390,121,2025-08-11,144,1,Site safety measures adequate,4
+391,121,2026-03-30,285,2,Material test reports pending,1
+392,121,2025-12-15,144,4,Honeycombing observed in RCC; rectification advised,0
+393,122,2026-04-07,291,3,Alignment and levels verified,1
+394,122,2025-05-19,144,2,Honeycombing observed in RCC; rectification advised,2
+395,122,2025-11-19,291,3,Alignment and levels verified,1
+396,123,2026-06-08,280,4,Site safety measures adequate,1
+397,123,2026-09-18,280,5,Welding defects observed in joints; to be redone,0
+398,123,2026-05-27,280,3,Honeycombing observed in RCC; rectification advised,1
+399,123,2026-09-16,280,4,Curing inadequate,0
+400,123,2026-03-17,280,5,Work as per approved drawings,0
+401,124,2026-04-28,162,4,Curing inadequate,0
+402,124,2026-06-04,162,5,Painting thickness below specification at few locations,0
+403,124,2026-09-24,162,4,Painting thickness below specification at few locations,0
+404,124,2026-08-10,162,5,Honeycombing observed in RCC; rectification advised,0
+405,125,2025-09-11,162,4,Quality of bricks below standard,0
+406,125,2025-06-18,163,1,Site safety measures adequate,3
+407,125,2026-02-23,162,4,Curing inadequate,0
+408,125,2025-05-15,162,3,Painting thickness below specification at few locations,2
+409,126,2026-08-31,162,4,Site safety measures adequate,0
+410,126,2025-08-18,162,5,Painting thickness below specification at few locations,0
+411,126,2025-10-28,280,4,Work as per approved drawings,0
+412,127,2025-12-16,162,4,Alignment and levels verified,0
+413,127,2025-12-08,279,5,Work as per approved drawings,1
+414,127,2025-10-20,162,4,Work as per approved drawings,0
+415,128,2025-06-16,237,5,Alignment and levels verified,0
+416,128,2025-07-28,172,3,Welding defects observed in joints; to be redone,0
+417,128,2026-05-13,237,4,Painting thickness below specification at few locations,0
+418,129,2026-03-02,177,3,Work as per approved drawings,2
+419,129,2026-05-04,177,3,Alignment and levels verified,2
+420,129,2025-09-15,172,4,Workmanship satisfactory,0
+421,130,2026-05-25,182,4,Honeycombing observed in RCC; rectification advised,0
+422,130,2026-03-02,238,4,Workmanship satisfactory,0
+423,131,2026-04-06,182,4,Welding defects observed in joints; to be redone,0
+424,131,2026-03-26,238,5,Quality of bricks below standard,0
+425,131,2026-02-10,182,4,Work as per approved drawings,0
+426,131,2026-04-06,182,3,Painting thickness below specification at few locations,0
+427,132,2026-03-16,182,2,Honeycombing observed in RCC; rectification advised,2
+428,132,2026-05-25,187,4,Curing inadequate,0
+429,132,2026-04-06,187,4,Site safety measures adequate,0
+430,132,2026-04-20,182,3,Painting thickness below specification at few locations,1
+431,133,2026-08-31,182,4,Alignment and levels verified,0
+432,133,2026-09-25,182,1,Alignment and levels verified,3
+433,133,2026-04-13,187,4,Welding defects observed in joints; to be redone,0
+434,134,2026-06-26,238,4,Alignment and levels verified,1
+435,134,2026-06-30,238,3,Material test reports pending,2
+436,134,2025-09-19,182,5,Welding defects observed in joints; to be redone,1
+437,134,2025-10-13,182,3,Welding defects observed in joints; to be redone,2
+438,134,2026-06-01,182,2,Work as per approved drawings,1
+439,135,2025-12-30,238,3,Material test reports pending,1
+440,135,2026-03-16,182,4,Workmanship satisfactory,0
+441,136,2026-04-17,279,3,Work as per approved drawings,0
+442,136,2026-05-29,162,4,Site safety measures adequate,0
+443,136,2026-05-04,279,3,Site safety measures adequate,1
+444,136,2026-09-02,279,4,Work as per approved drawings,0
+445,137,2026-10-30,279,2,Painting thickness below specification at few locations,3
+446,137,2026-10-01,279,1,Honeycombing observed in RCC; rectification advised,1
+447,137,2026-11-03,162,2,Work as per approved drawings,1
+448,137,2026-08-07,279,3,Quality of bricks below standard,0
+449,138,2026-11-16,280,4,Material test reports pending,0
+450,138,2026-11-09,280,3,Painting thickness below specification at few locations,0
+451,138,2026-09-18,280,1,Welding defects observed in joints; to be redone,1
+452,139,2026-09-09,279,3,Workmanship satisfactory,2
+453,139,2026-09-11,162,5,Alignment and levels verified,0
+454,139,2026-10-21,162,4,Curing inadequate,0
+455,139,2026-11-06,279,4,Welding defects observed in joints; to be redone,1
+456,139,2026-10-26,279,4,Painting thickness below specification at few locations,0
+457,140,2025-12-22,187,4,Quality of bricks below standard,0
+458,140,2025-12-15,187,4,Honeycombing observed in RCC; rectification advised,1
+459,140,2026-07-13,182,2,Honeycombing observed in RCC; rectification advised,1
+460,140,2025-11-03,187,4,Alignment and levels verified,0
+461,141,2025-07-31,238,5,Site safety measures adequate,0
+462,141,2025-08-13,238,5,Work as per approved drawings,0
+463,141,2026-07-27,182,5,Honeycombing observed in RCC; rectification advised,1
+464,141,2026-02-26,182,4,Quality of bricks below standard,0
+465,141,2026-04-03,238,2,Curing inadequate,1
+466,142,2025-12-18,238,2,Welding defects observed in joints; to be redone,3
+467,142,2026-06-29,238,4,Material test reports pending,1
+468,142,2025-12-29,238,4,Quality of bricks below standard,0
+469,142,2026-07-16,182,3,Work as per approved drawings,1
+470,142,2026-06-18,182,4,Workmanship satisfactory,1
+471,143,2026-06-24,200,3,Workmanship satisfactory,2
+472,143,2026-09-15,205,3,Curing inadequate,2
+473,144,2026-01-28,200,5,Alignment and levels verified,0
+474,144,2026-03-16,205,5,Honeycombing observed in RCC; rectification advised,1
+475,145,2026-02-26,200,5,Work as per approved drawings,0
+476,145,2026-05-25,201,3,Quality of bricks below standard,3
+477,146,2026-01-09,243,2,Work as per approved drawings,1
+478,146,2026-07-13,221,4,Material test reports pending,0
+479,146,2025-12-12,221,2,Alignment and levels verified,3
+480,146,2026-09-21,243,5,Painting thickness below specification at few locations,0
+481,146,2026-09-09,243,3,Site safety measures adequate,1
+482,147,2025-06-24,278,3,Material test reports pending,0
+483,147,2025-07-24,243,2,Alignment and levels verified,0
+484,148,2025-09-10,278,5,Material test reports pending,1
+485,148,2026-05-22,278,4,Material test reports pending,0
+486,148,2025-12-16,278,1,Site safety measures adequate,2
+487,148,2025-10-20,278,2,Quality of bricks below standard,1
+488,149,2025-10-20,278,4,Welding defects observed in joints; to be redone,0
+489,149,2025-05-07,278,3,Honeycombing observed in RCC; rectification advised,0
+490,149,2025-09-15,278,4,Curing inadequate,0
+491,149,2025-02-04,243,1,Honeycombing observed in RCC; rectification advised,3
+492,150,2025-07-02,243,4,Honeycombing observed in RCC; rectification advised,0
+493,150,2025-01-01,243,3,Welding defects observed in joints; to be redone,1
+494,150,2025-02-03,243,4,Site safety measures adequate,1
+495,150,2025-06-11,243,3,Material test reports pending,0
+496,151,2026-06-22,244,1,Quality of bricks below standard,1
+497,151,2026-05-08,244,4,Welding defects observed in joints; to be redone,0
+498,151,2026-08-21,244,4,Quality of bricks below standard,1
+499,151,2026-06-11,244,4,Work as per approved drawings,2
+500,152,2026-11-02,215,4,Alignment and levels verified,0
+501,152,2026-10-23,215,2,Workmanship satisfactory,2
+502,152,2026-09-10,244,4,Quality of bricks below standard,1
+503,152,2026-01-15,215,5,Workmanship satisfactory,0
+504,152,2026-03-12,244,4,Curing inadequate,0
+505,153,2026-04-30,244,5,Work as per approved drawings,1
+506,153,2026-09-14,244,3,Quality of bricks below standard,2
+507,153,2026-07-07,244,3,Painting thickness below specification at few locations,2
+508,153,2026-02-24,244,3,Site safety measures adequate,0
+509,154,2026-06-19,244,3,Curing inadequate,2
+510,154,2026-08-17,215,3,Quality of bricks below standard,3
+511,154,2026-06-01,244,1,Painting thickness below specification at few locations,6
+512,154,2026-08-31,244,3,Workmanship satisfactory,1
+513,154,2026-09-14,244,3,Quality of bricks below standard,0
+514,155,2026-03-02,221,3,Alignment and levels verified,5
+515,155,2026-10-14,221,3,Material test reports pending,0
+516,156,2026-06-11,243,4,Workmanship satisfactory,0
+517,156,2026-09-07,221,4,Curing inadequate,0
+518,156,2026-05-11,221,5,Curing inadequate,0
+519,156,2026-06-24,243,4,Welding defects observed in joints; to be redone,0
+520,156,2026-06-08,221,5,Honeycombing observed in RCC; rectification advised,0
+521,157,2026-07-14,278,5,Quality of bricks below standard,0
+522,157,2026-08-06,243,3,Welding defects observed in joints; to be redone,1
+523,158,2026-10-05,243,5,Honeycombing observed in RCC; rectification advised,0
+524,158,2026-11-02,243,5,Quality of bricks below standard,0
+525,158,2026-10-05,221,5,Site safety measures adequate,0
+526,158,2026-10-15,221,5,Alignment and levels verified,0
+527,159,2025-04-21,278,3,Curing inadequate,0
+528,159,2025-05-05,278,4,Site safety measures adequate,0
+529,160,2026-11-04,243,1,Alignment and levels verified,3
+530,160,2025-12-30,243,5,Welding defects observed in joints; to be redone,0
+531,160,2026-02-09,221,1,Workmanship satisfactory,3
+532,160,2026-10-14,221,3,Honeycombing observed in RCC; rectification advised,1
+533,161,2025-03-18,200,5,Welding defects observed in joints; to be redone,0
+534,161,2025-06-17,200,3,Site safety measures adequate,0
+535,161,2025-06-03,200,3,Alignment and levels verified,0
+536,161,2025-02-10,200,4,Painting thickness below specification at few locations,0
+537,161,2025-03-21,201,4,Site safety measures adequate,0
+538,162,2025-07-21,205,3,Workmanship satisfactory,0
+539,162,2025-04-08,200,3,Material test reports pending,0
+540,162,2025-01-28,200,4,Honeycombing observed in RCC; rectification advised,0
+541,162,2025-07-31,205,2,Work as per approved drawings,1
+542,163,2025-03-26,205,4,Site safety measures adequate,0
+543,163,2025-04-15,205,3,Quality of bricks below standard,1
+544,163,2025-01-15,200,2,Curing inadequate,3
+545,164,2025-08-07,200,4,Alignment and levels verified,0
+546,164,2025-07-31,201,5,Welding defects observed in joints; to be redone,0
+547,164,2025-05-29,201,1,Painting thickness below specification at few locations,1
+548,164,2025-02-17,200,4,Alignment and levels verified,0
+549,165,2025-07-08,200,4,Material test reports pending,0
+550,165,2025-03-26,200,3,Quality of bricks below standard,0
+551,165,2025-09-22,200,4,Workmanship satisfactory,0
+552,165,2025-11-13,200,4,Curing inadequate,0
+553,166,2026-02-17,200,3,Quality of bricks below standard,2
+554,166,2026-04-21,205,5,Site safety measures adequate,1
+555,166,2025-11-14,205,3,Painting thickness below specification at few locations,1
+556,166,2025-06-03,200,2,Work as per approved drawings,2
+557,167,2026-09-21,205,4,Work as per approved drawings,0
+558,167,2026-06-24,200,1,Site safety measures adequate,2
+559,167,2026-06-24,205,5,Painting thickness below specification at few locations,0
+560,167,2025-10-15,205,4,Work as per approved drawings,1
+561,168,2026-10-14,200,4,Workmanship satisfactory,0
+562,168,2026-01-16,205,2,Material test reports pending,2
+563,168,2026-09-14,205,1,Quality of bricks below standard,12
+564,168,2025-11-17,205,4,Honeycombing observed in RCC; rectification advised,0
+565,169,2025-03-27,244,3,Honeycombing observed in RCC; rectification advised,1
+566,169,2025-04-21,244,4,Site safety measures adequate,0
+567,169,2025-03-20,277,4,Alignment and levels verified,0
+568,169,2025-07-04,244,4,Quality of bricks below standard,0
+569,170,2025-04-25,244,4,Material test reports pending,0
+570,170,2025-08-04,277,5,Painting thickness below specification at few locations,0
+571,170,2025-07-14,244,4,Welding defects observed in joints; to be redone,0
+572,171,2025-05-02,215,4,Material test reports pending,0
+573,171,2025-03-31,244,4,Curing inadequate,0
+574,171,2024-12-16,244,3,Material test reports pending,0
+575,171,2025-01-16,215,4,Quality of bricks below standard,0
+576,171,2025-06-10,215,5,Honeycombing observed in RCC; rectification advised,0
+577,172,2025-05-12,243,3,Honeycombing observed in RCC; rectification advised,2
+578,172,2025-07-15,221,4,Quality of bricks below standard,0
+579,172,2025-12-11,221,4,Material test reports pending,0
+580,172,2026-02-26,243,4,Material test reports pending,1
+581,172,2025-12-15,243,3,Honeycombing observed in RCC; rectification advised,0
+582,173,2025-10-22,243,3,Painting thickness below specification at few locations,1
+583,173,2025-08-14,243,4,Workmanship satisfactory,0
+584,174,2026-02-03,221,5,Curing inadequate,0
+585,174,2025-11-10,221,4,Painting thickness below specification at few locations,0
+586,174,2026-01-12,221,4,Curing inadequate,0
+587,174,2025-11-03,243,2,Site safety measures adequate,3
+588,174,2025-12-18,221,2,Welding defects observed in joints; to be redone,2
+589,175,2025-07-09,221,4,Alignment and levels verified,0
+590,175,2025-12-22,221,5,Site safety measures adequate,0
+591,175,2025-07-18,243,3,Workmanship satisfactory,1
+592,176,2025-09-04,243,3,Honeycombing observed in RCC; rectification advised,2
+593,176,2026-07-20,221,4,Welding defects observed in joints; to be redone,2
+594,176,2026-05-26,243,3,Quality of bricks below standard,3
+595,176,2025-06-10,221,4,Honeycombing observed in RCC; rectification advised,0
+596,177,2025-10-27,273,3,Curing inadequate,0
+597,177,2026-06-17,275,3,Site safety measures adequate,0
+598,177,2026-03-09,273,4,Painting thickness below specification at few locations,0
+599,177,2026-06-09,275,2,Welding defects observed in joints; to be redone,1
+600,177,2026-03-10,273,4,Painting thickness below specification at few locations,0
+601,178,2026-11-02,273,3,Welding defects observed in joints; to be redone,1
+602,178,2025-11-05,273,4,Curing inadequate,0
+603,179,2025-11-07,273,5,Alignment and levels verified,0
+604,179,2026-03-20,273,4,Site safety measures adequate,0
+605,179,2026-01-12,275,2,Alignment and levels verified,1
+606,179,2026-08-19,275,4,Quality of bricks below standard,1
+607,180,2025-12-15,275,3,Honeycombing observed in RCC; rectification advised,0
+608,180,2026-03-02,275,3,Work as per approved drawings,1
+609,180,2026-08-17,275,3,Honeycombing observed in RCC; rectification advised,1
+610,180,2026-01-02,275,4,Workmanship satisfactory,0
+611,180,2025-12-22,275,4,Work as per approved drawings,0
+612,181,2026-06-08,273,1,Quality of bricks below standard,2
+613,181,2026-08-06,273,3,Material test reports pending,2
+614,181,2026-01-27,275,3,Workmanship satisfactory,0
+615,181,2026-05-04,275,2,Painting thickness below specification at few locations,1
+616,181,2025-12-24,273,3,Workmanship satisfactory,0
+617,182,2025-10-06,273,5,Quality of bricks below standard,0
+618,182,2026-03-02,273,2,Quality of bricks below standard,0
+619,182,2026-02-02,273,2,Painting thickness below specification at few locations,4
+620,183,2025-10-27,273,2,Quality of bricks below standard,2
+621,183,2025-08-11,275,4,Painting thickness below specification at few locations,1
+622,183,2025-07-23,275,5,Material test reports pending,0
+623,184,2026-03-09,275,5,Honeycombing observed in RCC; rectification advised,1
+624,184,2025-06-17,275,4,Honeycombing observed in RCC; rectification advised,0
+625,184,2026-05-25,273,4,Painting thickness below specification at few locations,1
+626,185,2025-08-05,53,4,Site safety measures adequate,1
+627,185,2025-07-18,48,4,Honeycombing observed in RCC; rectification advised,0
+628,185,2026-02-16,53,4,Work as per approved drawings,0
+629,185,2025-11-03,53,3,Quality of bricks below standard,1
+630,186,2025-02-24,53,3,Honeycombing observed in RCC; rectification advised,1
+631,186,2025-05-26,48,5,Painting thickness below specification at few locations,0
+632,186,2025-02-20,48,3,Quality of bricks below standard,1
+633,186,2025-04-28,48,2,Painting thickness below specification at few locations,2
+634,186,2025-06-19,53,4,Honeycombing observed in RCC; rectification advised,0
+635,187,2025-05-14,48,5,Alignment and levels verified,1
+636,187,2025-05-28,48,3,Work as per approved drawings,3
+637,187,2025-06-26,48,4,Honeycombing observed in RCC; rectification advised,1
+638,187,2025-04-22,48,2,Site safety measures adequate,2
+639,188,2025-12-29,53,4,Honeycombing observed in RCC; rectification advised,1
+640,188,2025-03-17,53,4,Material test reports pending,0
+641,188,2025-04-30,53,5,Site safety measures adequate,1
+642,188,2026-04-20,48,5,Material test reports pending,2
+643,188,2025-06-16,48,4,Site safety measures adequate,0
+644,189,2025-04-29,48,2,Material test reports pending,5
+645,189,2025-06-26,53,3,Quality of bricks below standard,2
+646,189,2025-06-05,53,3,Work as per approved drawings,0
+647,189,2025-07-07,53,4,Honeycombing observed in RCC; rectification advised,0
+648,190,2025-12-19,129,4,Honeycombing observed in RCC; rectification advised,0
+649,190,2025-04-21,124,5,Painting thickness below specification at few locations,1
+650,190,2025-12-24,129,2,Quality of bricks below standard,4
+651,190,2026-01-27,129,5,Welding defects observed in joints; to be redone,0
+652,191,2025-04-08,129,5,Material test reports pending,0
+653,191,2025-08-27,129,3,Painting thickness below specification at few locations,0
+654,191,2025-08-28,124,5,Alignment and levels verified,0
+655,191,2025-10-27,124,3,Welding defects observed in joints; to be redone,0
+656,192,2025-03-10,129,4,Painting thickness below specification at few locations,0
+657,192,2025-11-25,129,4,Workmanship satisfactory,0
+658,192,2025-09-26,129,4,Curing inadequate,0
+659,192,2025-12-09,129,4,Quality of bricks below standard,0
+660,193,2025-08-13,124,4,Honeycombing observed in RCC; rectification advised,1
+661,193,2025-03-07,124,3,Curing inadequate,0
+662,193,2025-09-08,129,4,Painting thickness below specification at few locations,0

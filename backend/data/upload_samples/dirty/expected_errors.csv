@@ -1,0 +1,137 @@
+file,row_number,column,error_type,bad_value
+contractors.csv,0,gstin,ALT_HEADER,GST No
+contractors.csv,3,,DUPLICATE_ROW,duplicate of row 2
+contractors.csv,4,gstin,INVALID_GSTIN,990000S7574L1ZZ
+contractors.csv,9,,DUPLICATE_ROW,duplicate of row 8
+contractors.csv,14,name,STRAY_SPACES,  Varsha Acharya Constructions (synthetic)   
+contractors.csv,19,registered_on,DATE_FORMAT_DD_MM_YYYY,07-08-2019
+contractors.csv,22,,DUPLICATE_ROW,duplicate of row 21
+contractors.csv,30,gstin,MISSING_REQUIRED,
+contractors.csv,39,pan,INVALID_PAN,oyfcj9069l
+contractors.csv,40,name,STRAY_SPACES,  Gitanjali Senapati Constructions (synthetic)   
+contractors.csv,44,registered_on,IMPOSSIBLE_DATE,30-02-2025
+contractors.csv,53,pan,INVALID_PAN,NQLCI5143
+contractors.csv,55,gstin,MISSING_REQUIRED,
+contractors.csv,57,code,MISSING_REQUIRED,
+contractors.csv,60,name,MISSING_REQUIRED,
+contractors.csv,62,code,MISSING_REQUIRED,
+contractors.csv,69,registered_on,DATE_FORMAT_DD_MM_YYYY,17-11-2020
+contractors.csv,81,,DUPLICATE_ROW,duplicate of row 80
+contractors.csv,87,pan,INVALID_PAN,kkbfa4651n
+contractors.csv,98,registered_on,DATE_FORMAT_DOTTED,16.11.2017
+contractors.csv,103,gstin,INVALID_GSTIN,27FOFFA1239A1ZQ
+contractors.csv,104,gstin,INVALID_GSTIN,99TXVPM7332T1
+contractors.csv,106,registered_on,DATE_FORMAT_DOTTED,12.01.2012
+contractors.csv,107,name,STRAY_SPACES,  Satyabrata Majhi Builders (synthetic)   
+contractors.csv,108,name,MISSING_REQUIRED,
+fund_releases.csv,0,release_no,ALT_HEADER,Release No.
+fund_releases.csv,2,project_code,STRAY_SPACES,  KP-WR-PRJ-001   
+fund_releases.csv,14,,DUPLICATE_ROW,duplicate of row 13
+fund_releases.csv,18,,DUPLICATE_ROW,duplicate of row 17
+fund_releases.csv,41,release_date,DATE_FORMAT_DD_MM_YYYY,22-09-2025
+fund_releases.csv,65,release_date,DATE_FORMAT_DOTTED,16.12.2025
+fund_releases.csv,67,release_date,DATE_FORMAT_DOTTED,15.06.2026
+fund_releases.csv,96,release_date,MISSING_REQUIRED,
+fund_releases.csv,106,project_code,STRAY_SPACES,  KP-RD-PRJ-004   
+fund_releases.csv,112,amount,TEXT_AMOUNT,"Rs. 4,36,05,000/-"
+fund_releases.csv,117,,DUPLICATE_ROW,duplicate of row 116
+fund_releases.csv,128,release_date,IMPOSSIBLE_DATE,30-02-2025
+fund_releases.csv,162,release_date,MISSING_REQUIRED,
+fund_releases.csv,165,release_date,DATE_FORMAT_DD_MM_YYYY,23-06-2026
+fund_releases.csv,182,project_code,MISSING_REQUIRED,
+fund_releases.csv,184,amount,NEGATIVE_AMOUNT,-1808000.00
+fund_releases.csv,188,project_code,STRAY_SPACES,  KP-SME-PRJ-005   
+fund_releases.csv,190,,DUPLICATE_ROW,duplicate of row 189
+fund_releases.csv,194,release_no,MISSING_REQUIRED,
+fund_releases.csv,201,amount,TEXT_AMOUNT,"Rs. 55,00,000/-"
+fund_releases.csv,208,project_code,MISSING_REQUIRED,
+fund_releases.csv,222,release_no,MISSING_REQUIRED,
+invoices.csv,0,invoice_no,ALT_HEADER,Inv No
+invoices.csv,7,contractor_code,MISSING_REQUIRED,
+invoices.csv,11,invoice_date,DATE_FORMAT_DOTTED,09.06.2025
+invoices.csv,15,invoice_date,DATE_FORMAT_DD_MM_YYYY,07-10-2026
+invoices.csv,26,,DUPLICATE_ROW,duplicate of row 25
+invoices.csv,33,invoice_no,STRAY_SPACES,  TI00217   
+invoices.csv,40,taxable_amount,NEGATIVE_AMOUNT,-22766.00
+invoices.csv,41,invoice_no,MISSING_REQUIRED,
+invoices.csv,57,invoice_no,MISSING_REQUIRED,
+invoices.csv,58,contractor_code,MISSING_REQUIRED,
+invoices.csv,70,total_amount,NEGATIVE_AMOUNT,-728303.00
+invoices.csv,87,invoice_date,MISSING_REQUIRED,
+invoices.csv,97,,DUPLICATE_ROW,duplicate of row 96
+invoices.csv,106,taxable_amount,TEXT_AMOUNT,"Rs. 8,45,049.68/-"
+invoices.csv,110,invoice_date,DATE_FORMAT_DD_MM_YYYY,09-06-2025
+invoices.csv,113,invoice_date,MISSING_REQUIRED,
+invoices.csv,121,invoice_no,STRAY_SPACES,  BILL-2026-0339   
+invoices.csv,138,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9611
+invoices.csv,181,invoice_date,DATE_FORMAT_DOTTED,07.03.2026
+invoices.csv,193,total_amount,TEXT_AMOUNT,"Rs. 4,97,628.50/-"
+invoices.csv,196,,DUPLICATE_ROW,duplicate of row 195
+invoices.csv,226,invoice_date,IMPOSSIBLE_DATE,31-04-2026
+invoices.csv,231,taxable_amount,TEXT_AMOUNT,"Rs. 64,515.73/-"
+invoices.csv,240,invoice_no,STRAY_SPACES,  SAR/25-26/00338   
+invoices.csv,244,,DUPLICATE_ROW,duplicate of row 243
+invoices.csv,279,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9716
+invoices.csv,288,total_amount,TEXT_AMOUNT,"Rs. 78,969.74/-"
+invoices.csv,304,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9071
+payments.csv,0,invoice_no,ALT_HEADER,Invoice Number
+payments.csv,32,gross_amount,TEXT_AMOUNT,"Rs. 2,30,023/-"
+payments.csv,37,payment_ref,STRAY_SPACES,  KPTR202604249335373   
+payments.csv,57,payment_date,DATE_FORMAT_DD_MM_YYYY,13-06-2025
+payments.csv,61,payment_date,IMPOSSIBLE_DATE,30-02-2025
+payments.csv,63,payment_date,DATE_FORMAT_DOTTED,23.11.2024
+payments.csv,104,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9386
+payments.csv,112,gross_amount,NEGATIVE_AMOUNT,-484200.81
+payments.csv,118,payment_ref,STRAY_SPACES,  KPTR202601221367164   
+payments.csv,131,,DUPLICATE_ROW,duplicate of row 130
+payments.csv,145,payment_date,MISSING_REQUIRED,
+payments.csv,169,net_amount,TEXT_AMOUNT,"Rs. 1,45,981.26/-"
+payments.csv,180,payment_date,MISSING_REQUIRED,
+payments.csv,188,payment_date,DATE_FORMAT_DD_MM_YYYY,10-11-2026
+payments.csv,209,,DUPLICATE_ROW,duplicate of row 208
+payments.csv,210,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9089
+payments.csv,214,net_amount,TEXT_AMOUNT,"Rs. 6,15,394.40/-"
+payments.csv,216,payment_date,DATE_FORMAT_DOTTED,19.12.2025
+payments.csv,220,invoice_no,MISSING_REQUIRED,
+payments.csv,226,,DUPLICATE_ROW,duplicate of row 225
+payments.csv,228,payment_ref,MISSING_REQUIRED,
+payments.csv,239,gross_amount,TEXT_AMOUNT,"Rs. 2,34,279.01/-"
+payments.csv,255,net_amount,NEGATIVE_AMOUNT,-44922.28
+payments.csv,267,,DUPLICATE_ROW,duplicate of row 266
+payments.csv,270,invoice_no,MISSING_REQUIRED,
+payments.csv,274,payment_ref,MISSING_REQUIRED,
+payments.csv,277,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9156
+payments.csv,296,payment_ref,STRAY_SPACES,  KPTR202509246799037   
+ra_bills.csv,0,bill_no,ALT_HEADER,Bill No.
+ra_bills.csv,12,gross_amount,TEXT_AMOUNT,"Rs. 2,30,736/-"
+ra_bills.csv,35,net_amount,TEXT_AMOUNT,"Rs. 83,488/-"
+ra_bills.csv,50,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9526
+ra_bills.csv,71,,DUPLICATE_ROW,duplicate of row 70
+ra_bills.csv,75,,DUPLICATE_ROW,duplicate of row 74
+ra_bills.csv,77,work_code,STRAY_SPACES,  KP-WD-WK-0027   
+ra_bills.csv,80,period_to,IMPOSSIBLE_DATE,2025-13-05
+ra_bills.csv,105,bill_date,DATE_FORMAT_DD_MM_YYYY,07-04-2025
+ra_bills.csv,115,period_to,DATE_FORMAT_DD_MM_YYYY,31-07-2026
+ra_bills.csv,119,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9774
+ra_bills.csv,123,gross_amount,TEXT_AMOUNT,"Rs. 1,12,44,634/-"
+ra_bills.csv,127,bill_date,DATE_FORMAT_DOTTED,07.09.2026
+ra_bills.csv,135,bill_date,DATE_FORMAT_DOTTED,08.08.2025
+ra_bills.csv,137,work_code,STRAY_SPACES,  KP-RD-WK-0026   
+ra_bills.csv,179,work_code,MISSING_REQUIRED,
+ra_bills.csv,180,net_amount,TEXT_AMOUNT,"Rs. 4,66,609/-"
+ra_bills.csv,181,gross_amount,NEGATIVE_AMOUNT,-1061160.00
+ra_bills.csv,208,bill_date,MISSING_REQUIRED,
+ra_bills.csv,222,period_to,DATE_FORMAT_DOTTED,31.05.2026
+ra_bills.csv,224,bill_date,MISSING_REQUIRED,
+ra_bills.csv,233,bill_no,MISSING_REQUIRED,
+ra_bills.csv,239,bill_date,DATE_FORMAT_DD_MM_YYYY,03-02-2025
+ra_bills.csv,241,,DUPLICATE_ROW,duplicate of row 240
+ra_bills.csv,243,bill_date,IMPOSSIBLE_DATE,31-02-2026
+ra_bills.csv,250,,DUPLICATE_ROW,duplicate of row 249
+ra_bills.csv,260,net_amount,NEGATIVE_AMOUNT,-289766.00
+ra_bills.csv,279,work_code,MISSING_REQUIRED,
+ra_bills.csv,286,bill_no,MISSING_REQUIRED,
+ra_bills.csv,290,period_to,DATE_FORMAT_DOTTED,30.04.2025
+ra_bills.csv,292,contractor_code,UNKNOWN_CONTRACTOR_CODE,KPC-9779
+ra_bills.csv,300,work_code,STRAY_SPACES,  KP-HFW-WK-0028   
+ra_bills.csv,303,period_to,DATE_FORMAT_DD_MM_YYYY,31-10-2025
